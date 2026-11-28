@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-11-28 13:20 (UTC)_
+_Last checked: 2026-11-28 21:12 (UTC)_
 
 ## Specific items
 
@@ -52,6 +52,7 @@ _Last checked: 2026-11-28 13:20 (UTC)_
 
 ### SSD
 
+- 2026-11-29 · $353.22 · [Samsung P7 1TB Portable USB4 Gen 3x2 External SSD $353.22 (RRP $699), P7 2TB $699.69 (RRP $1199) @ Amazon UK via AU](https://www.ozbargain.com.au/node/986336)
 - 2026-11-28 · $719.20 · [HP OmniDesk Desktop AMD 7 8700G 16GB 512GB SSD $719.20 Delivered @ hp eBay](https://www.ozbargain.com.au/node/986311)
 - 2026-11-28 · $189.00 · [Lexar Play X 1TB M.2 TLC PCIe 4.0 NVMe SSD $189 (Was $299) Delivered @ Amazon AU](https://www.ozbargain.com.au/node/986167)
 - 2026-11-27 · $1,574.00 · [[Refurb] HP OmniBook Ultra 14": Ryzen AI 9 HX 365, 32GB RAM, 1TB SSD, 2.2k Touch $1,574 Delivered @ HP](https://www.ozbargain.com.au/node/986142)
@@ -61,7 +62,6 @@ _Last checked: 2026-11-28 13:20 (UTC)_
 - 2026-11-20 · $725.00 · [Lexar NM790 4TB PCIe 4.0 NVMe M.2 2280 SSD $725 Delivered (SMS Coupon Code Required) @ Mwave](https://www.ozbargain.com.au/node/984546)
 - 2026-11-20 · $375.03 · [Lexar NM1090 2TB SSD PCle Gen5x4 NVMe, M.2 2280 $375.03 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/984536)
 - 2026-11-20 · $2,199.00 · [Lenovo Legion 5i 15.3" WQXGA OLED Laptop: Ultra 7 251HX, RTX 5060, 16GB RAM, 512GB SSD $2199 (RRP $2999) @ Scorptec](https://www.ozbargain.com.au/node/984400)
-- 2026-11-19 · $99.00 · [Lexar PLAY X 512GB M.2 2230 NVMe PCIe 4.0 SSD with 2280 Adapter $99 + $12-$16 Delivered @ Scorptec](https://www.ozbargain.com.au/node/984294)
 
 ### NBN (home)
 
@@ -104,6 +104,7 @@ _Last checked: 2026-11-28 13:20 (UTC)_
 
 ### Students
 
+- 2026-11-29 · $138.00 · [[Digital Code] Adobe Creative Cloud Pro Student & Teacher 1 Year Subscription $138 @ Amazon AU](https://www.ozbargain.com.au/node/986344)
 - 2026-11-21 · price n/a · [[NSW] FREE End-Of-Year Pool Party For High School Students (Friday 11/12) @ Victoria Park Pool, Camperdown, SYD](https://www.ozbargain.com.au/node/984637)
 - 2026-11-18 · $203.15 · [Shokz Openrun Pro 2 $203.15 Delivered (15% Student Beans Discount Required) @ Shokz AU](https://www.ozbargain.com.au/node/984008)
 - 2026-11-13 · $2.50 · [[Targeted] Student Edge - $2.50 Loyalty Bonus (Mobile Verification, Surname & App Required)](https://www.ozbargain.com.au/node/982849)
