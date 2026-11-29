@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-11-28 21:12 (UTC)_
+_Last checked: 2026-11-29 02:17 (UTC)_
 
 ## Specific items
 
@@ -52,6 +52,9 @@ _Last checked: 2026-11-28 21:12 (UTC)_
 
 ### SSD
 
+- 2026-11-29 · $369.00 · [Team 2TB MP44Q M.2 2280 NVMe PCIe 4.0 SSD $369 + Delivery ($0 C&C) @ MSY](https://www.ozbargain.com.au/node/986378)
+- 2026-11-29 · $399.00 · [Lexar NM990 2TB PCIe Gen 5 14000MB/s - $399 + Shipping @ Shopping Express](https://www.ozbargain.com.au/node/986357)
+- 2026-11-29 · $642.89 · [Samsung 990 EVO Plus 4TB PCIe Gen 4 M.2 NVMe SSD $642.89 Delivered @ Amazon UK via AU](https://www.ozbargain.com.au/node/986353)
 - 2026-11-29 · $353.22 · [Samsung P7 1TB Portable USB4 Gen 3x2 External SSD $353.22 (RRP $699), P7 2TB $699.69 (RRP $1199) @ Amazon UK via AU](https://www.ozbargain.com.au/node/986336)
 - 2026-11-28 · $719.20 · [HP OmniDesk Desktop AMD 7 8700G 16GB 512GB SSD $719.20 Delivered @ hp eBay](https://www.ozbargain.com.au/node/986311)
 - 2026-11-28 · $189.00 · [Lexar Play X 1TB M.2 TLC PCIe 4.0 NVMe SSD $189 (Was $299) Delivered @ Amazon AU](https://www.ozbargain.com.au/node/986167)
@@ -59,9 +62,6 @@ _Last checked: 2026-11-28 21:12 (UTC)_
 - 2026-11-24 · $979.00 · [Apple MacBook Neo 13″ Laptop (A18 Pro, 8GB RAM, 256GB SSD) $979 Delivered @ Hub by Triforce](https://www.ozbargain.com.au/node/985154)
 - 2026-11-23 · $169.00 · [Gigabyte 1TB NVMe M.2 SSD (G440E1TB) $169 + Delivery @ Shopping Express](https://www.ozbargain.com.au/node/984837)
 - 2026-11-22 · $469.00 · [Kingston Fury Renegade with Heatsink 2TB M.2 2280 NVMe PCIe 4.0 SSD $469 (Free C&C, Metro Delivery) (Was $999) @ Scorptec](https://www.ozbargain.com.au/node/984760)
-- 2026-11-20 · $725.00 · [Lexar NM790 4TB PCIe 4.0 NVMe M.2 2280 SSD $725 Delivered (SMS Coupon Code Required) @ Mwave](https://www.ozbargain.com.au/node/984546)
-- 2026-11-20 · $375.03 · [Lexar NM1090 2TB SSD PCle Gen5x4 NVMe, M.2 2280 $375.03 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/984536)
-- 2026-11-20 · $2,199.00 · [Lenovo Legion 5i 15.3" WQXGA OLED Laptop: Ultra 7 251HX, RTX 5060, 16GB RAM, 512GB SSD $2199 (RRP $2999) @ Scorptec](https://www.ozbargain.com.au/node/984400)
 
 ### NBN (home)
 
@@ -78,6 +78,8 @@ _Last checked: 2026-11-28 21:12 (UTC)_
 
 ### Games
 
+- 2026-11-29 · price n/a · [[PC, Steam] 007 First Light: Free Starter Pack @ Steam](https://www.ozbargain.com.au/node/986371)
+- 2026-11-29 · $1.45 · [Flashback 1 ($1.45) and Flashback 2 ($6.65) on GOG](https://www.ozbargain.com.au/node/986360)
 - 2026-11-28 · $117.94 · [[PS5, XSX] Grand Theft Auto VI $117.94 Delivered @ EB Games via Uber Eats](https://www.ozbargain.com.au/node/986294)
 - 2026-11-28 · $153.19 · [Japanese Pokémon Center Hiroshima Special Box (with Pikachu Promo) A$153.19 + A$22 Shipping (~A$175 Delivered) @ MintBoon](https://www.ozbargain.com.au/node/986293)
 - 2026-11-28 · price n/a · [[PC, Steam] Free - Pearls of Atlantis: The Cove @ Steam](https://www.ozbargain.com.au/node/986288)
@@ -86,8 +88,6 @@ _Last checked: 2026-11-28 21:12 (UTC)_
 - 2026-11-28 · price n/a · [[PC] Free Game: Mysterious House @ IndieGala](https://www.ozbargain.com.au/node/986192)
 - 2026-11-28 · $54.97 · [[Switch 2] Kirby Air Riders $54.97 + Delivery ($0 C&C) @ EB Games](https://www.ozbargain.com.au/node/986184)
 - 2026-11-27 · $15.58 · [Gamesir X5 Lite USB-C Mobile Gaming Controller Black US$15.58 (~A$23.63) Delivered @ GameSir Global Store AliExpress](https://www.ozbargain.com.au/node/986147)
-- 2026-11-27 · price n/a · [[PC] Free - Dead Age 2@ GOG](https://www.ozbargain.com.au/node/986133)
-- 2026-11-27 · price n/a · [[PC, Mac, Steam] Free - Vertical Drop Heroes HD (Newsletter Subscription & Unlimited Steam Account Required) @ Fanatical](https://www.ozbargain.com.au/node/986132)
 
 ### Drinks
 

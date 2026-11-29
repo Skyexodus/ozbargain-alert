@@ -313,6 +313,27 @@
   "SSD": {
     "deals": [
       {
+        "title": "Team 2TB MP44Q M.2 2280 NVMe PCIe 4.0 SSD $369 + Delivery ($0 C&C) @ MSY",
+        "link": "https://www.ozbargain.com.au/node/986378",
+        "price": 369.0,
+        "date": "2026-11-29",
+        "image": "https://files.ozbargain.com.au/n/78/986378l.jpg?h=4b23bb07"
+      },
+      {
+        "title": "Lexar NM990 2TB PCIe Gen 5 14000MB/s - $399 + Shipping @ Shopping Express",
+        "link": "https://www.ozbargain.com.au/node/986357",
+        "price": 399.0,
+        "date": "2026-11-29",
+        "image": "https://files.ozbargain.com.au/n/57/986357l.jpg?h=078c4010"
+      },
+      {
+        "title": "Samsung 990 EVO Plus 4TB PCIe Gen 4 M.2 NVMe SSD $642.89 Delivered @ Amazon UK via AU",
+        "link": "https://www.ozbargain.com.au/node/986353",
+        "price": 642.89,
+        "date": "2026-11-29",
+        "image": "https://files.ozbargain.com.au/n/53/986353l.jpg?h=c6dc47dd"
+      },
+      {
         "title": "Samsung P7 1TB Portable USB4 Gen 3x2 External SSD $353.22 (RRP $699), P7 2TB $699.69 (RRP $1199) @ Amazon UK via AU",
         "link": "https://www.ozbargain.com.au/node/986336",
         "price": 353.22,
@@ -395,27 +416,6 @@
         "price": 3298.0,
         "date": "2026-11-19",
         "image": "https://files.ozbargain.com.au/n/84/984284l.jpg?h=9291bfc4"
-      },
-      {
-        "title": "[Refurb] MacBook Pro 14\" 2021 Retina Apple M1 Pro 16GB/512GB SSD (Grade A) $803.16 @ Australian Computer Traders via Kogan First",
-        "link": "https://www.ozbargain.com.au/node/984274",
-        "price": 803.16,
-        "date": "2026-11-19",
-        "image": "https://files.ozbargain.com.au/n/74/984274l.jpg?h=cebae216"
-      },
-      {
-        "title": "HP OmniBook 7 Aero Laptop: 13.3\" WQXGA, AMD AI 7 350, 32GB RAM, 512GB SSD $1439.10 Delivered @ HP AU",
-        "link": "https://www.ozbargain.com.au/node/983919",
-        "price": 1439.1,
-        "date": "2026-11-18",
-        "image": "https://files.ozbargain.com.au/n/19/983919l.jpg?h=24a4bde0"
-      },
-      {
-        "title": "GMKtec G5S Mini PC Intel Celeron N5095 8GB LPDDR4 128GB SSD $279.14 (Was $328.40) Delivered @ GMKtec-AUS Amazon AU",
-        "link": "https://www.ozbargain.com.au/node/983787",
-        "price": 279.14,
-        "date": "2026-11-17",
-        "image": "https://files.ozbargain.com.au/n/87/983787l.jpg?h=51ab2b32"
       }
     ]
   },
@@ -531,6 +531,20 @@
   "Games": {
     "deals": [
       {
+        "title": "[PC, Steam] 007 First Light: Free Starter Pack @ Steam",
+        "link": "https://www.ozbargain.com.au/node/986371",
+        "price": null,
+        "date": "2026-11-29",
+        "image": "https://files.ozbargain.com.au/n/71/986371l.jpg?h=9b3643b0"
+      },
+      {
+        "title": "Flashback 1 ($1.45) and Flashback 2 ($6.65) on GOG",
+        "link": "https://www.ozbargain.com.au/node/986360",
+        "price": 1.45,
+        "date": "2026-11-29",
+        "image": "https://files.ozbargain.com.au/n/60/986360l.jpg?h=558981a5"
+      },
+      {
         "title": "[PS5, XSX] Grand Theft Auto VI $117.94 Delivered @ EB Games via Uber Eats",
         "link": "https://www.ozbargain.com.au/node/986294",
         "price": 117.94,
@@ -620,20 +634,6 @@
         "price": 32.6,
         "date": "2026-11-27",
         "image": "https://files.ozbargain.com.au/n/03/986003l.jpg?h=d8b40696"
-      },
-      {
-        "title": "[Steam, PC] Halo: Campaign Evolved $53.97 @ Steam",
-        "link": "https://www.ozbargain.com.au/node/985853",
-        "price": 53.97,
-        "date": "2026-11-27",
-        "image": "https://files.ozbargain.com.au/n/53/985853l.jpg?h=a5f36feb"
-      },
-      {
-        "title": "Thrustmaster T.Flight Hotas 5 Microsoft Flight Simulator Edition $149.95 (RRP $189.95) Delivered @ Amazon AU",
-        "link": "https://www.ozbargain.com.au/node/985846",
-        "price": 149.95,
-        "date": "2026-11-27",
-        "image": "https://files.ozbargain.com.au/n/46/985846l.jpg?h=131fdae0"
       }
     ]
   },
