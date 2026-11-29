@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-11-29 02:17 (UTC)_
+_Last checked: 2026-11-29 10:40 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,8 @@ _Last checked: 2026-11-29 02:17 (UTC)_
 
 ### Games
 
+- 2026-11-29 · price n/a · [Free Copy of FBC: Firebreak with Any Bundle Purchase @ Green Man Gaming](https://www.ozbargain.com.au/node/986452)
+- 2026-11-29 · price n/a · [[PC, Steam] Free: Legacy - Reawakening @ Steam](https://www.ozbargain.com.au/node/986431)
 - 2026-11-29 · price n/a · [[PC, Steam] 007 First Light: Free Starter Pack @ Steam](https://www.ozbargain.com.au/node/986371)
 - 2026-11-29 · $1.45 · [Flashback 1 ($1.45) and Flashback 2 ($6.65) on GOG](https://www.ozbargain.com.au/node/986360)
 - 2026-11-28 · $117.94 · [[PS5, XSX] Grand Theft Auto VI $117.94 Delivered @ EB Games via Uber Eats](https://www.ozbargain.com.au/node/986294)
@@ -86,8 +88,6 @@ _Last checked: 2026-11-29 02:17 (UTC)_
 - 2026-11-28 · $39.00 · [Corsair Sabre V2 PRO Ultralight Wireless Gaming Mouse $39 @ Mwave](https://www.ozbargain.com.au/node/986256)
 - 2026-11-28 · $149.99 · [Logitech G Astro A20 X Playsync Wireless Gaming Headset Black $149.99 Delivered @ Costco (Membership Required)](https://www.ozbargain.com.au/node/986252)
 - 2026-11-28 · price n/a · [[PC] Free Game: Mysterious House @ IndieGala](https://www.ozbargain.com.au/node/986192)
-- 2026-11-28 · $54.97 · [[Switch 2] Kirby Air Riders $54.97 + Delivery ($0 C&C) @ EB Games](https://www.ozbargain.com.au/node/986184)
-- 2026-11-27 · $15.58 · [Gamesir X5 Lite USB-C Mobile Gaming Controller Black US$15.58 (~A$23.63) Delivered @ GameSir Global Store AliExpress](https://www.ozbargain.com.au/node/986147)
 
 ### Drinks
 
