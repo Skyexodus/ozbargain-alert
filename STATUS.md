@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-11-29 10:40 (UTC)_
+_Last checked: 2026-11-29 18:54 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,8 @@ _Last checked: 2026-11-29 10:40 (UTC)_
 
 ### Games
 
+- 2026-11-30 · $964.95 · [Meta Quest 3 512GB $964.95 Delivered @ The Pavilion via Woolworths Everyday Market](https://www.ozbargain.com.au/node/986483)
+- 2026-11-30 · $786.95 · [Nintendo Switch 2 + Mario Kart World + 3mth Nintendo Online Bundle $786.95 + Delivery @ The Gamesmen via Everyday Market](https://www.ozbargain.com.au/node/986474)
 - 2026-11-29 · price n/a · [Free Copy of FBC: Firebreak with Any Bundle Purchase @ Green Man Gaming](https://www.ozbargain.com.au/node/986452)
 - 2026-11-29 · price n/a · [[PC, Steam] Free: Legacy - Reawakening @ Steam](https://www.ozbargain.com.au/node/986431)
 - 2026-11-29 · price n/a · [[PC, Steam] 007 First Light: Free Starter Pack @ Steam](https://www.ozbargain.com.au/node/986371)
@@ -86,8 +88,6 @@ _Last checked: 2026-11-29 10:40 (UTC)_
 - 2026-11-28 · $153.19 · [Japanese Pokémon Center Hiroshima Special Box (with Pikachu Promo) A$153.19 + A$22 Shipping (~A$175 Delivered) @ MintBoon](https://www.ozbargain.com.au/node/986293)
 - 2026-11-28 · price n/a · [[PC, Steam] Free - Pearls of Atlantis: The Cove @ Steam](https://www.ozbargain.com.au/node/986288)
 - 2026-11-28 · $39.00 · [Corsair Sabre V2 PRO Ultralight Wireless Gaming Mouse $39 @ Mwave](https://www.ozbargain.com.au/node/986256)
-- 2026-11-28 · $149.99 · [Logitech G Astro A20 X Playsync Wireless Gaming Headset Black $149.99 Delivered @ Costco (Membership Required)](https://www.ozbargain.com.au/node/986252)
-- 2026-11-28 · price n/a · [[PC] Free Game: Mysterious House @ IndieGala](https://www.ozbargain.com.au/node/986192)
 
 ### Drinks
 
