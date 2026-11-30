@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-11-30 01:10 (UTC)_
+_Last checked: 2026-11-30 09:57 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2026-11-30 01:10 (UTC)_
 
 ### Games
 
+- 2026-11-30 · $4.53 · [[Like New] UNO Flip! Card Game $4.53 + Delivery ($0 Prime/$59 Spend) @ Amazon AU Warehouse](https://www.ozbargain.com.au/node/986629)
 - 2026-11-30 · $7.50 · [[PC, Switch] Celeste $7.50 @ Nintendo eShop,  PC $7.37 @ Steam](https://www.ozbargain.com.au/node/986533)
 - 2026-11-30 · $111.20 · [1000 English Pokémon Cards (~200 Rares) $111.20 + $11 Postage ($0 NSW C&C) @ Bulk Cards](https://www.ozbargain.com.au/node/986529)
 - 2026-11-30 · $659.95 · [[eBay Plus] Nintendo Switch 2 Console with Mario Kart World and 3 Months Online Membership $659.95 Delivered @ The Gamesmen eBay](https://www.ozbargain.com.au/node/986524)
@@ -87,10 +88,10 @@ _Last checked: 2026-11-30 01:10 (UTC)_
 - 2026-11-29 · price n/a · [[PC, Steam] Free: Legacy - Reawakening @ Steam](https://www.ozbargain.com.au/node/986431)
 - 2026-11-29 · price n/a · [[PC, Steam] 007 First Light: Free Starter Pack @ Steam](https://www.ozbargain.com.au/node/986371)
 - 2026-11-29 · $1.45 · [Flashback 1 ($1.45) and Flashback 2 ($6.65) on GOG](https://www.ozbargain.com.au/node/986360)
-- 2026-11-28 · $117.94 · [[PS5, XSX] Grand Theft Auto VI $117.94 Delivered @ EB Games via Uber Eats](https://www.ozbargain.com.au/node/986294)
 
 ### Drinks
 
+- 2026-11-30 · $12.50 · [½ Price: Cobram Estate Extra Virgin Olive Oil 750mL $12.50 at Coles + 197 More @ Coles and Woolworths](https://www.ozbargain.com.au/node/986633)
 - 2026-11-24 · $15.99 · [Kirks Creamy Soda, Lemon Squash, Pasito, SF Pasito 20x 375ml $15.99 ($15.19 S&S) + Del ($0 with Prime/ $59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/985196)
 - 2026-11-24 · $1.65 · [Sunkist Orange 1.25L $1.65 + Delivery ($0 Prime/$59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/985091)
 - 2026-11-17 · $57.50 · [Monster Energy Drink Juice Bad Apple 24x 500ml $57.50 ($54.62 Sub & Save) + Delivery ($0 Prime/ $59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/983762)
@@ -100,7 +101,6 @@ _Last checked: 2026-11-30 01:10 (UTC)_
 - 2026-11-09 · $2.60 · [½ Price: Heinz Ketchup or Barbeque Sauce 500mL $2.60, Sirena Tuna & Beans 170g $2.35 @ Coles + 215 More @ Coles and Woolworths](https://www.ozbargain.com.au/node/982256)
 - 2026-11-09 · $9.93 · [Sorbent Toilet Paper 45pk $9.93, Schweppes Cans 30pk $17.25 + Delivery ($0 with $40 & Uber One) + Service Fee @ Coles Uber Eats](https://www.ozbargain.com.au/node/982199)
 - 2026-11-06 · $52.50 · [Monster Energy Drink Original Zero Sugar 24x 500ml $52.50 ($49.87 S&S) + Delivery ($0 Prime/ $59 Spend) @ Amazon AU (Excl. NT)](https://www.ozbargain.com.au/node/981960)
-- 2026-11-06 · $1.00 · [Store Brand 1.25L Soft Drinks $1 (Was $1.15) @ Coles & Woolworths](https://www.ozbargain.com.au/node/981827)
 
 ### Students
 
