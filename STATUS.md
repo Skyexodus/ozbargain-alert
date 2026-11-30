@@ -1,12 +1,12 @@
 # OzBargain watchlist
 
-_Last checked: 2026-11-29 18:54 (UTC)_
+_Last checked: 2026-11-30 01:10 (UTC)_
 
 ## Specific items
 
 | Item | 2-yr lowest | Latest price | Previous price | Deals (2 yrs) |
 |---|---|---|---|---|
-| Turtle Wax Ceramic Spray | **$24.75 (2024-11-29) [link](https://www.ozbargain.com.au/node/881336)** | $31.84 (2026-03-16) [link](https://www.ozbargain.com.au/node/951900) | $34.79 (2025-12-26) [link](https://www.ozbargain.com.au/node/941946) | 7 |
+| Turtle Wax Ceramic Spray | **$24.81 (2025-07-11) [link](https://www.ozbargain.com.au/node/915058)** | $31.84 (2026-03-16) [link](https://www.ozbargain.com.au/node/951900) | $34.79 (2025-12-26) [link](https://www.ozbargain.com.au/node/941946) | 7 |
 | Ultraboost | **$125.00 (2025-02-07) [link](https://www.ozbargain.com.au/node/892503)** | $125.00 (2025-02-07) [link](https://www.ozbargain.com.au/node/892503) | — | 1 |
 
 ## Groups
@@ -78,6 +78,9 @@ _Last checked: 2026-11-29 18:54 (UTC)_
 
 ### Games
 
+- 2026-11-30 · $7.50 · [[PC, Switch] Celeste $7.50 @ Nintendo eShop,  PC $7.37 @ Steam](https://www.ozbargain.com.au/node/986533)
+- 2026-11-30 · $111.20 · [1000 English Pokémon Cards (~200 Rares) $111.20 + $11 Postage ($0 NSW C&C) @ Bulk Cards](https://www.ozbargain.com.au/node/986529)
+- 2026-11-30 · $659.95 · [[eBay Plus] Nintendo Switch 2 Console with Mario Kart World and 3 Months Online Membership $659.95 Delivered @ The Gamesmen eBay](https://www.ozbargain.com.au/node/986524)
 - 2026-11-30 · $964.95 · [Meta Quest 3 512GB $964.95 Delivered @ The Pavilion via Woolworths Everyday Market](https://www.ozbargain.com.au/node/986483)
 - 2026-11-30 · $786.95 · [Nintendo Switch 2 + Mario Kart World + 3mth Nintendo Online Bundle $786.95 + Delivery @ The Gamesmen via Everyday Market](https://www.ozbargain.com.au/node/986474)
 - 2026-11-29 · price n/a · [Free Copy of FBC: Firebreak with Any Bundle Purchase @ Green Man Gaming](https://www.ozbargain.com.au/node/986452)
@@ -85,9 +88,6 @@ _Last checked: 2026-11-29 18:54 (UTC)_
 - 2026-11-29 · price n/a · [[PC, Steam] 007 First Light: Free Starter Pack @ Steam](https://www.ozbargain.com.au/node/986371)
 - 2026-11-29 · $1.45 · [Flashback 1 ($1.45) and Flashback 2 ($6.65) on GOG](https://www.ozbargain.com.au/node/986360)
 - 2026-11-28 · $117.94 · [[PS5, XSX] Grand Theft Auto VI $117.94 Delivered @ EB Games via Uber Eats](https://www.ozbargain.com.au/node/986294)
-- 2026-11-28 · $153.19 · [Japanese Pokémon Center Hiroshima Special Box (with Pikachu Promo) A$153.19 + A$22 Shipping (~A$175 Delivered) @ MintBoon](https://www.ozbargain.com.au/node/986293)
-- 2026-11-28 · price n/a · [[PC, Steam] Free - Pearls of Atlantis: The Cove @ Steam](https://www.ozbargain.com.au/node/986288)
-- 2026-11-28 · $39.00 · [Corsair Sabre V2 PRO Ultralight Wireless Gaming Mouse $39 @ Mwave](https://www.ozbargain.com.au/node/986256)
 
 ### Drinks
 
