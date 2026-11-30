@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-11-30 09:57 (UTC)_
+_Last checked: 2026-11-30 23:17 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2026-11-30 09:57 (UTC)_
 
 ### Games
 
+- 2026-12-01 · $27.98 · [[Steam] Silent Hill f $27.98 (-72%) or SILENT HILL f + Silent Hill 2 Dual Pack $50.73 (-65%)](https://www.ozbargain.com.au/node/986747)
 - 2026-11-30 · $4.53 · [[Like New] UNO Flip! Card Game $4.53 + Delivery ($0 Prime/$59 Spend) @ Amazon AU Warehouse](https://www.ozbargain.com.au/node/986629)
 - 2026-11-30 · $7.50 · [[PC, Switch] Celeste $7.50 @ Nintendo eShop,  PC $7.37 @ Steam](https://www.ozbargain.com.au/node/986533)
 - 2026-11-30 · $111.20 · [1000 English Pokémon Cards (~200 Rares) $111.20 + $11 Postage ($0 NSW C&C) @ Bulk Cards](https://www.ozbargain.com.au/node/986529)
@@ -87,7 +88,6 @@ _Last checked: 2026-11-30 09:57 (UTC)_
 - 2026-11-29 · price n/a · [Free Copy of FBC: Firebreak with Any Bundle Purchase @ Green Man Gaming](https://www.ozbargain.com.au/node/986452)
 - 2026-11-29 · price n/a · [[PC, Steam] Free: Legacy - Reawakening @ Steam](https://www.ozbargain.com.au/node/986431)
 - 2026-11-29 · price n/a · [[PC, Steam] 007 First Light: Free Starter Pack @ Steam](https://www.ozbargain.com.au/node/986371)
-- 2026-11-29 · $1.45 · [Flashback 1 ($1.45) and Flashback 2 ($6.65) on GOG](https://www.ozbargain.com.au/node/986360)
 
 ### Drinks
 
