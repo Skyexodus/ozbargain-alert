@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-01 11:56 (UTC)_
+_Last checked: 2026-12-02 10:38 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-01 11:56 (UTC)_
 
 ### Games
 
+- 2026-12-02 · price n/a · [[PC, VR, Steam] Free - STARVAULT VR @ Steam](https://www.ozbargain.com.au/node/987041)
 - 2026-12-01 · $107.22 · [[XSX] Grand Theft Auto VI (AU Digital Code) ~A$107.22 @ eneba](https://www.ozbargain.com.au/node/986909)
 - 2026-12-01 · price n/a · [[PC, Steam] Free - A Lost Man @ Steam](https://www.ozbargain.com.au/node/986867)
 - 2026-12-01 · $27.98 · [[Steam] Silent Hill f $27.98 (-72%) or SILENT HILL f + Silent Hill 2 Dual Pack $50.73 (-65%)](https://www.ozbargain.com.au/node/986747)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-01 11:56 (UTC)_
 - 2026-11-30 · $659.95 · [[eBay Plus] Nintendo Switch 2 Console with Mario Kart World and 3 Months Online Membership $659.95 Delivered @ The Gamesmen eBay](https://www.ozbargain.com.au/node/986524)
 - 2026-11-30 · $964.95 · [Meta Quest 3 512GB $964.95 Delivered @ The Pavilion via Woolworths Everyday Market](https://www.ozbargain.com.au/node/986483)
 - 2026-11-30 · $786.95 · [Nintendo Switch 2 + Mario Kart World + 3mth Nintendo Online Bundle $786.95 + Delivery @ The Gamesmen via Everyday Market](https://www.ozbargain.com.au/node/986474)
-- 2026-11-29 · price n/a · [Free Copy of FBC: Firebreak with Any Bundle Purchase @ Green Man Gaming](https://www.ozbargain.com.au/node/986452)
 
 ### Drinks
 
