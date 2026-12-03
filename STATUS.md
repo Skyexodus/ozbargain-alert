@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-02 10:38 (UTC)_
+_Last checked: 2026-12-03 12:54 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,9 @@ _Last checked: 2026-12-02 10:38 (UTC)_
 
 ### Games
 
+- 2026-12-03 · $22.48 · [[PC, Steam] Red Dead Redemption II $22.48 (RRP $89.95), Ultimate Edition $29.99 (RRP $149.95) @ Steam](https://www.ozbargain.com.au/node/987256)
+- 2026-12-03 · $69.99 · [NYXI Hyperion 2 Wireless Switch Controller (Hall Effect) $69.99 ($62.99 with ubank) Delivered @ NYXI OFFICIAL via Amazon AU](https://www.ozbargain.com.au/node/987238)
+- 2026-12-03 · $0.00 · [[Android, iOS] ViRaid $0 @ Apple App Store / Google Play Store](https://www.ozbargain.com.au/node/987206)
 - 2026-12-02 · price n/a · [[PC, VR, Steam] Free - STARVAULT VR @ Steam](https://www.ozbargain.com.au/node/987041)
 - 2026-12-01 · $107.22 · [[XSX] Grand Theft Auto VI (AU Digital Code) ~A$107.22 @ eneba](https://www.ozbargain.com.au/node/986909)
 - 2026-12-01 · price n/a · [[PC, Steam] Free - A Lost Man @ Steam](https://www.ozbargain.com.au/node/986867)
@@ -85,9 +88,6 @@ _Last checked: 2026-12-02 10:38 (UTC)_
 - 2026-11-30 · $4.53 · [[Like New] UNO Flip! Card Game $4.53 + Delivery ($0 Prime/$59 Spend) @ Amazon AU Warehouse](https://www.ozbargain.com.au/node/986629)
 - 2026-11-30 · $7.50 · [[PC, Switch] Celeste $7.50 @ Nintendo eShop,  PC $7.37 @ Steam](https://www.ozbargain.com.au/node/986533)
 - 2026-11-30 · $111.20 · [1000 English Pokémon Cards (~200 Rares) $111.20 + $11 Postage ($0 NSW C&C) @ Bulk Cards](https://www.ozbargain.com.au/node/986529)
-- 2026-11-30 · $659.95 · [[eBay Plus] Nintendo Switch 2 Console with Mario Kart World and 3 Months Online Membership $659.95 Delivered @ The Gamesmen eBay](https://www.ozbargain.com.au/node/986524)
-- 2026-11-30 · $964.95 · [Meta Quest 3 512GB $964.95 Delivered @ The Pavilion via Woolworths Everyday Market](https://www.ozbargain.com.au/node/986483)
-- 2026-11-30 · $786.95 · [Nintendo Switch 2 + Mario Kart World + 3mth Nintendo Online Bundle $786.95 + Delivery @ The Gamesmen via Everyday Market](https://www.ozbargain.com.au/node/986474)
 
 ### Drinks
 
