@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-03 12:54 (UTC)_
+_Last checked: 2026-12-04 08:15 (UTC)_
 
 ## Specific items
 
@@ -65,6 +65,8 @@ _Last checked: 2026-12-03 12:54 (UTC)_
 
 ### NBN (home)
 
+- 2026-12-04 · $75.00 · [Switch to an Eligible 1st Energy nbn Plan and Get a $75 Digital Gift Card After 90 Days (New Customers) @ Finder](https://www.ozbargain.com.au/node/987395)
+- 2026-12-04 · $300.00 · [Optus: Stay Connected for 90 Days, Get $300 Cashback on 5G Internet, $250 NBN, $85 Postpaid Mobile (New Customers) @ ShopBack](https://www.ozbargain.com.au/node/987380)
 - 2026-11-26 · $35.00 · [AGL Energy Customers: 50% off nbn for 3 Months: 25/10 $35/M, 100/20 or 500/50 $47/M (BYO Modem, New nbn Connections Only) @ AGL](https://www.ozbargain.com.au/node/985735)
 - 2026-11-18 · $69.00 · [nbn FTTP or HFC 500/50 $69/month for 6 Months  (New Customers, $99/Month Ongoing) @ Superloop](https://www.ozbargain.com.au/node/983857)
 - 2026-11-16 · $45.99 · [nbn 25/10 $45.99/M for 6 Months, 750/50 $80/M or 1000/100 $90/M for 12-Months, Eero 7 $0 After 18-Months (New Customer) @ Arctel](https://www.ozbargain.com.au/node/983398)
@@ -73,11 +75,10 @@ _Last checked: 2026-12-03 12:54 (UTC)_
 - 2026-11-12 · $99.00 · [nbn FTTP or HFC 1000/100 $99/Month Ongoing (New Customers) @ Superloop](https://www.ozbargain.com.au/node/982829)
 - 2026-11-10 · $250.00 · [Join Optus nbn, Stay Connected for a Minimum of 90 Days & Get $250 Cashback (Includes BYO Plans, New Optus Customers) @ ShopBack](https://www.ozbargain.com.au/node/982343)
 - 2026-11-06 · $100.00 · [Switch to an Eligible TPG nbn Plan, Stay until Feb 26 & Get a $100 Digital Visa Card @ Finder](https://www.ozbargain.com.au/node/981934)
-- 2026-11-05 · $70.00 · [nbn 100/20 or 500/50 $70/Month, 1000/100 $85/Month for 12 Months (New and Existing Customers) @ Belong](https://www.ozbargain.com.au/node/981747)
-- 2026-11-04 · $89.00 · [nbn FTTP or HFC 750/50Mbps: Carbon Network $89/Month, ABB Direct Network $95/Month @ Carbon Comms](https://www.ozbargain.com.au/node/981661)
 
 ### Games
 
+- 2026-12-04 · $21.24 · [[PC, VR, Steam] Half-Life: Alyx $21.24 @ Steam](https://www.ozbargain.com.au/node/987405)
 - 2026-12-03 · $22.48 · [[PC, Steam] Red Dead Redemption II $22.48 (RRP $89.95), Ultimate Edition $29.99 (RRP $149.95) @ Steam](https://www.ozbargain.com.au/node/987256)
 - 2026-12-03 · $69.99 · [NYXI Hyperion 2 Wireless Switch Controller (Hall Effect) $69.99 ($62.99 with ubank) Delivered @ NYXI OFFICIAL via Amazon AU](https://www.ozbargain.com.au/node/987238)
 - 2026-12-03 · $0.00 · [[Android, iOS] ViRaid $0 @ Apple App Store / Google Play Store](https://www.ozbargain.com.au/node/987206)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-03 12:54 (UTC)_
 - 2026-12-01 · $27.98 · [[Steam] Silent Hill f $27.98 (-72%) or SILENT HILL f + Silent Hill 2 Dual Pack $50.73 (-65%)](https://www.ozbargain.com.au/node/986747)
 - 2026-11-30 · $4.53 · [[Like New] UNO Flip! Card Game $4.53 + Delivery ($0 Prime/$59 Spend) @ Amazon AU Warehouse](https://www.ozbargain.com.au/node/986629)
 - 2026-11-30 · $7.50 · [[PC, Switch] Celeste $7.50 @ Nintendo eShop,  PC $7.37 @ Steam](https://www.ozbargain.com.au/node/986533)
-- 2026-11-30 · $111.20 · [1000 English Pokémon Cards (~200 Rares) $111.20 + $11 Postage ($0 NSW C&C) @ Bulk Cards](https://www.ozbargain.com.au/node/986529)
 
 ### Drinks
 

@@ -422,6 +422,20 @@
   "NBN (home)": {
     "deals": [
       {
+        "title": "Switch to an Eligible 1st Energy nbn Plan and Get a $75 Digital Gift Card After 90 Days (New Customers) @ Finder",
+        "link": "https://www.ozbargain.com.au/node/987395",
+        "price": 75.0,
+        "date": "2026-12-04",
+        "image": "https://files.ozbargain.com.au/n/95/987395l.jpg?h=9cf41e79"
+      },
+      {
+        "title": "Optus: Stay Connected for 90 Days, Get $300 Cashback on 5G Internet, $250 NBN, $85 Postpaid Mobile (New Customers) @ ShopBack",
+        "link": "https://www.ozbargain.com.au/node/987380",
+        "price": 300.0,
+        "date": "2026-12-04",
+        "image": "https://files.ozbargain.com.au/n/80/987380l.jpg?h=12add15e"
+      },
+      {
         "title": "AGL Energy Customers: 50% off nbn for 3 Months: 25/10 $35/M, 100/20 or 500/50 $47/M (BYO Modem, New nbn Connections Only) @ AGL",
         "link": "https://www.ozbargain.com.au/node/985735",
         "price": 35.0,
@@ -511,25 +525,18 @@
         "price": 59.99,
         "date": "2026-10-29",
         "image": "https://files.ozbargain.com.au/n/75/980875l.jpg?h=d263faf3"
-      },
-      {
-        "title": "Optus: $300 Cashback for 5G Home Internet, $250 Cashback for nbn Home Internet (New Optus Customers) @ ShopBack",
-        "link": "https://www.ozbargain.com.au/node/980618",
-        "price": 300.0,
-        "date": "2026-10-28",
-        "image": "https://files.ozbargain.com.au/n/18/980618l.jpg?h=12add15e"
-      },
-      {
-        "title": "Business nbn: 250/100 Bronze $87/M, 500/200 Gold $103/M, 1000/400 Gold $125/M (New & Existing Customers) & More @ Carbon Comms",
-        "link": "https://www.ozbargain.com.au/node/980497",
-        "price": 87.0,
-        "date": "2026-10-27",
-        "image": "https://files.ozbargain.com.au/n/97/980497l.jpg?h=d028eb58"
       }
     ]
   },
   "Games": {
     "deals": [
+      {
+        "title": "[PC, VR, Steam] Half-Life: Alyx $21.24 @ Steam",
+        "link": "https://www.ozbargain.com.au/node/987405",
+        "price": 21.24,
+        "date": "2026-12-04",
+        "image": "https://files.ozbargain.com.au/n/05/987405l.jpg?h=0091df64"
+      },
       {
         "title": "[PC, Steam] Red Dead Redemption II $22.48 (RRP $89.95), Ultimate Edition $29.99 (RRP $149.95) @ Steam",
         "link": "https://www.ozbargain.com.au/node/987256",
@@ -627,13 +634,6 @@
         "price": null,
         "date": "2026-11-29",
         "image": "https://files.ozbargain.com.au/n/52/986452l.jpg?h=e0769edc"
-      },
-      {
-        "title": "[PC, Steam] Free: Legacy - Reawakening @ Steam",
-        "link": "https://www.ozbargain.com.au/node/986431",
-        "price": null,
-        "date": "2026-11-29",
-        "image": "https://files.ozbargain.com.au/n/31/986431l.jpg?h=4926fc03"
       }
     ]
   },
