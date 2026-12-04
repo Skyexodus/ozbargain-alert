@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-04 17:07 (UTC)_
+_Last checked: 2026-12-04 23:55 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,8 @@ _Last checked: 2026-12-04 17:07 (UTC)_
 
 ### Games
 
+- 2026-12-05 · price n/a · [[iOS, iPadOS] Free: Grandpa’s Toy Shop (Was A$4.99) @ Apple App Store](https://www.ozbargain.com.au/node/987468)
+- 2026-12-05 · price n/a · [Free - 4 Jak and Daxter 25th Anniversary Avatars @ PlayStation](https://www.ozbargain.com.au/node/987452)
 - 2026-12-05 · $12.25 · [[PC, Steam] Monster Hunter World: Iceborne Master Edition ~A$12.25 (~US$8.09) with Code @ GamersGate](https://www.ozbargain.com.au/node/987445)
 - 2026-12-04 · $21.24 · [[PC, VR, Steam] Half-Life: Alyx $21.24 @ Steam](https://www.ozbargain.com.au/node/987405)
 - 2026-12-03 · $22.48 · [[PC, Steam] Red Dead Redemption II $22.48 (RRP $89.95), Ultimate Edition $29.99 (RRP $149.95) @ Steam](https://www.ozbargain.com.au/node/987256)
@@ -86,8 +88,6 @@ _Last checked: 2026-12-04 17:07 (UTC)_
 - 2026-12-02 · price n/a · [[PC, VR, Steam] Free - STARVAULT VR @ Steam](https://www.ozbargain.com.au/node/987041)
 - 2026-12-01 · $107.22 · [[XSX] Grand Theft Auto VI (AU Digital Code) ~A$107.22 @ eneba](https://www.ozbargain.com.au/node/986909)
 - 2026-12-01 · price n/a · [[PC, Steam] Free - A Lost Man @ Steam](https://www.ozbargain.com.au/node/986867)
-- 2026-12-01 · $27.98 · [[Steam] Silent Hill f $27.98 (-72%) or SILENT HILL f + Silent Hill 2 Dual Pack $50.73 (-65%)](https://www.ozbargain.com.au/node/986747)
-- 2026-11-30 · $4.53 · [[Like New] UNO Flip! Card Game $4.53 + Delivery ($0 Prime/$59 Spend) @ Amazon AU Warehouse](https://www.ozbargain.com.au/node/986629)
 
 ### Drinks
 

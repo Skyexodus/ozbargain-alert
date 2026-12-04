@@ -531,6 +531,20 @@
   "Games": {
     "deals": [
       {
+        "title": "[iOS, iPadOS] Free: Grandpa’s Toy Shop (Was A$4.99) @ Apple App Store",
+        "link": "https://www.ozbargain.com.au/node/987468",
+        "price": null,
+        "date": "2026-12-05",
+        "image": "https://files.ozbargain.com.au/n/68/987468l.jpg?h=725a1159"
+      },
+      {
+        "title": "Free - 4 Jak and Daxter 25th Anniversary Avatars @ PlayStation",
+        "link": "https://www.ozbargain.com.au/node/987452",
+        "price": null,
+        "date": "2026-12-05",
+        "image": "https://files.ozbargain.com.au/n/52/987452l.jpg?h=b3e47e36"
+      },
+      {
         "title": "[PC, Steam] Monster Hunter World: Iceborne Master Edition ~A$12.25 (~US$8.09) with Code @ GamersGate",
         "link": "https://www.ozbargain.com.au/node/987445",
         "price": 12.25,
@@ -620,20 +634,6 @@
         "price": 659.95,
         "date": "2026-11-30",
         "image": "https://files.ozbargain.com.au/n/24/986524l.jpg?h=67ab02a1"
-      },
-      {
-        "title": "Meta Quest 3 512GB $964.95 Delivered @ The Pavilion via Woolworths Everyday Market",
-        "link": "https://www.ozbargain.com.au/node/986483",
-        "price": 964.95,
-        "date": "2026-11-30",
-        "image": "https://files.ozbargain.com.au/n/83/986483l.jpg?h=961bac93"
-      },
-      {
-        "title": "Nintendo Switch 2 + Mario Kart World + 3mth Nintendo Online Bundle $786.95 + Delivery @ The Gamesmen via Everyday Market",
-        "link": "https://www.ozbargain.com.au/node/986474",
-        "price": 786.95,
-        "date": "2026-11-30",
-        "image": "https://files.ozbargain.com.au/n/74/986474l.jpg?h=95ebd331"
       }
     ]
   },
