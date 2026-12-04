@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-04 08:15 (UTC)_
+_Last checked: 2026-12-04 17:07 (UTC)_
 
 ## Specific items
 
@@ -52,6 +52,7 @@ _Last checked: 2026-12-04 08:15 (UTC)_
 
 ### SSD
 
+- 2026-12-04 · $779.00 · [[Refurb] Dell Precision 5560 15.6" i7 11-8000h Gen 32GB 512GB SSD RTX A2000 Win 11 Pro - $779 Delivered @ Revivo Tech](https://www.ozbargain.com.au/node/987434)
 - 2026-12-01 · $383.99 · [Fanxiang S101Q 4TB 2.5" SATA III SSD $383.99 Delivered @ fanxiang-online-store (eBay)](https://www.ozbargain.com.au/node/986895)
 - 2026-12-01 · $111.99 · [Fanxiang SSD 1TB M.2 2280 Sata SSD 550MB $111.99 + Delivery ($0 to Most Areas) @ Fanxiang-Official-Store eBay](https://www.ozbargain.com.au/node/986883)
 - 2026-11-29 · $369.00 · [Team 2TB MP44Q M.2 2280 NVMe PCIe 4.0 SSD $369 + Delivery ($0 C&C) @ MSY](https://www.ozbargain.com.au/node/986378)
@@ -61,7 +62,6 @@ _Last checked: 2026-12-04 08:15 (UTC)_
 - 2026-11-28 · $719.20 · [HP OmniDesk Desktop AMD 7 8700G 16GB 512GB SSD $719.20 Delivered @ hp eBay](https://www.ozbargain.com.au/node/986311)
 - 2026-11-28 · $189.00 · [Lexar Play X 1TB M.2 TLC PCIe 4.0 NVMe SSD $189 (Was $299) Delivered @ Amazon AU](https://www.ozbargain.com.au/node/986167)
 - 2026-11-27 · $1,574.00 · [[Refurb] HP OmniBook Ultra 14": Ryzen AI 9 HX 365, 32GB RAM, 1TB SSD, 2.2k Touch $1,574 Delivered @ HP](https://www.ozbargain.com.au/node/986142)
-- 2026-11-24 · $979.00 · [Apple MacBook Neo 13″ Laptop (A18 Pro, 8GB RAM, 256GB SSD) $979 Delivered @ Hub by Triforce](https://www.ozbargain.com.au/node/985154)
 
 ### NBN (home)
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-04 08:15 (UTC)_
 
 ### Games
 
+- 2026-12-05 · $12.25 · [[PC, Steam] Monster Hunter World: Iceborne Master Edition ~A$12.25 (~US$8.09) with Code @ GamersGate](https://www.ozbargain.com.au/node/987445)
 - 2026-12-04 · $21.24 · [[PC, VR, Steam] Half-Life: Alyx $21.24 @ Steam](https://www.ozbargain.com.au/node/987405)
 - 2026-12-03 · $22.48 · [[PC, Steam] Red Dead Redemption II $22.48 (RRP $89.95), Ultimate Edition $29.99 (RRP $149.95) @ Steam](https://www.ozbargain.com.au/node/987256)
 - 2026-12-03 · $69.99 · [NYXI Hyperion 2 Wireless Switch Controller (Hall Effect) $69.99 ($62.99 with ubank) Delivered @ NYXI OFFICIAL via Amazon AU](https://www.ozbargain.com.au/node/987238)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-04 08:15 (UTC)_
 - 2026-12-01 · price n/a · [[PC, Steam] Free - A Lost Man @ Steam](https://www.ozbargain.com.au/node/986867)
 - 2026-12-01 · $27.98 · [[Steam] Silent Hill f $27.98 (-72%) or SILENT HILL f + Silent Hill 2 Dual Pack $50.73 (-65%)](https://www.ozbargain.com.au/node/986747)
 - 2026-11-30 · $4.53 · [[Like New] UNO Flip! Card Game $4.53 + Delivery ($0 Prime/$59 Spend) @ Amazon AU Warehouse](https://www.ozbargain.com.au/node/986629)
-- 2026-11-30 · $7.50 · [[PC, Switch] Celeste $7.50 @ Nintendo eShop,  PC $7.37 @ Steam](https://www.ozbargain.com.au/node/986533)
 
 ### Drinks
 
