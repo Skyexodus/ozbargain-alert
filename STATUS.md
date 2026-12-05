@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-04 23:55 (UTC)_
+_Last checked: 2026-12-05 06:53 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-04 23:55 (UTC)_
 
 ### Games
 
+- 2026-12-05 · $13.18 · [[PC, Steam] Deep Rock Galactic $13.18 @ Steam](https://www.ozbargain.com.au/node/987521)
 - 2026-12-05 · price n/a · [[iOS, iPadOS] Free: Grandpa’s Toy Shop (Was A$4.99) @ Apple App Store](https://www.ozbargain.com.au/node/987468)
 - 2026-12-05 · price n/a · [Free - 4 Jak and Daxter 25th Anniversary Avatars @ PlayStation](https://www.ozbargain.com.au/node/987452)
 - 2026-12-05 · $12.25 · [[PC, Steam] Monster Hunter World: Iceborne Master Edition ~A$12.25 (~US$8.09) with Code @ GamersGate](https://www.ozbargain.com.au/node/987445)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-04 23:55 (UTC)_
 - 2026-12-03 · $0.00 · [[Android, iOS] ViRaid $0 @ Apple App Store / Google Play Store](https://www.ozbargain.com.au/node/987206)
 - 2026-12-02 · price n/a · [[PC, VR, Steam] Free - STARVAULT VR @ Steam](https://www.ozbargain.com.au/node/987041)
 - 2026-12-01 · $107.22 · [[XSX] Grand Theft Auto VI (AU Digital Code) ~A$107.22 @ eneba](https://www.ozbargain.com.au/node/986909)
-- 2026-12-01 · price n/a · [[PC, Steam] Free - A Lost Man @ Steam](https://www.ozbargain.com.au/node/986867)
 
 ### Drinks
 
