@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-05 06:53 (UTC)_
+_Last checked: 2026-12-05 16:11 (UTC)_
 
 ## Specific items
 
@@ -13,6 +13,7 @@ _Last checked: 2026-12-05 06:53 (UTC)_
 
 ### Whisky
 
+- 2026-12-05 · $95.00 · [Aberlour 12yo Scotch Whisky 700ml $95 + Delivery ($0 C&C) @ BWS](https://www.ozbargain.com.au/node/987544)
 - 2026-11-28 · $99.00 · [Lark Distillery Classic Cask Export Australian Single Malt Whisky 500ml $99 (Was $200)](https://www.ozbargain.com.au/node/986186)
 - 2026-11-02 · $79.99 · [[Prime] Singleton of Dufftown 15 Years Old 40% Speyside Single Malt Scotch Whisky 700ml $79.99 Delivered @ Amazon AU (Excl. NT)](https://www.ozbargain.com.au/node/981362)
 - 2026-10-29 · $108.00 · [Aberlour A'Bunadh Single Malt Scotch Whisky 700ml $108 (Member's Price) + Del ($0 C&C/ to Metro with $149 Order) @ Dan Murphy's](https://www.ozbargain.com.au/node/980873)
@@ -22,7 +23,6 @@ _Last checked: 2026-12-05 06:53 (UTC)_
 - 2026-10-18 · $220.00 · [2x Aberlour A'Bunadh Single Malt Scotch Whisky 700ml $220 (Member's Price) Delivered/C&C @ Dan Murphy's](https://www.ozbargain.com.au/node/979394)
 - 2026-10-16 · $19.95 · [[QLD] 2 Free Tickets + $19.95 Admin Fee to Whiskymofo Brisbane 16 & 17 Oct at John Reid Pavilion @ Promotix](https://www.ozbargain.com.au/node/979190)
 - 2026-10-15 · $76.00 · [Dalwhinnie 15 Years Old Single Malt Scotch Whisky 700ml $76 + Delivery ($0 C&C) @ Liquorland via Coles Online (Exc QLD, TAS, NT)](https://www.ozbargain.com.au/node/979150)
-- 2026-09-10 · price n/a · [[VIC] Free Can of Jack Daniels Southern Peach or Lemonade (Collect in-Store with Free Membership) @ Thirsty Camel](https://www.ozbargain.com.au/node/974499)
 
 ### NAS
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-05 06:53 (UTC)_
 
 ### Games
 
+- 2026-12-05 · $3.75 · [[Switch] Moving Out $3.75 @ Nintendo eShop](https://www.ozbargain.com.au/node/987541)
 - 2026-12-05 · $13.18 · [[PC, Steam] Deep Rock Galactic $13.18 @ Steam](https://www.ozbargain.com.au/node/987521)
 - 2026-12-05 · price n/a · [[iOS, iPadOS] Free: Grandpa’s Toy Shop (Was A$4.99) @ Apple App Store](https://www.ozbargain.com.au/node/987468)
 - 2026-12-05 · price n/a · [Free - 4 Jak and Daxter 25th Anniversary Avatars @ PlayStation](https://www.ozbargain.com.au/node/987452)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-05 06:53 (UTC)_
 - 2026-12-03 · $69.99 · [NYXI Hyperion 2 Wireless Switch Controller (Hall Effect) $69.99 ($62.99 with ubank) Delivered @ NYXI OFFICIAL via Amazon AU](https://www.ozbargain.com.au/node/987238)
 - 2026-12-03 · $0.00 · [[Android, iOS] ViRaid $0 @ Apple App Store / Google Play Store](https://www.ozbargain.com.au/node/987206)
 - 2026-12-02 · price n/a · [[PC, VR, Steam] Free - STARVAULT VR @ Steam](https://www.ozbargain.com.au/node/987041)
-- 2026-12-01 · $107.22 · [[XSX] Grand Theft Auto VI (AU Digital Code) ~A$107.22 @ eneba](https://www.ozbargain.com.au/node/986909)
 
 ### Drinks
 
