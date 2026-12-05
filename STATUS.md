@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-05 16:11 (UTC)_
+_Last checked: 2026-12-05 22:43 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-05 16:11 (UTC)_
 
 ### Games
 
+- 2026-12-06 · $20.95 · [[XBOX] DOOM: The Dark Ages $20.95 @ Humble Bundle via Battle.Net](https://www.ozbargain.com.au/node/987602)
 - 2026-12-05 · $3.75 · [[Switch] Moving Out $3.75 @ Nintendo eShop](https://www.ozbargain.com.au/node/987541)
 - 2026-12-05 · $13.18 · [[PC, Steam] Deep Rock Galactic $13.18 @ Steam](https://www.ozbargain.com.au/node/987521)
 - 2026-12-05 · price n/a · [[iOS, iPadOS] Free: Grandpa’s Toy Shop (Was A$4.99) @ Apple App Store](https://www.ozbargain.com.au/node/987468)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-05 16:11 (UTC)_
 - 2026-12-03 · $22.48 · [[PC, Steam] Red Dead Redemption II $22.48 (RRP $89.95), Ultimate Edition $29.99 (RRP $149.95) @ Steam](https://www.ozbargain.com.au/node/987256)
 - 2026-12-03 · $69.99 · [NYXI Hyperion 2 Wireless Switch Controller (Hall Effect) $69.99 ($62.99 with ubank) Delivered @ NYXI OFFICIAL via Amazon AU](https://www.ozbargain.com.au/node/987238)
 - 2026-12-03 · $0.00 · [[Android, iOS] ViRaid $0 @ Apple App Store / Google Play Store](https://www.ozbargain.com.au/node/987206)
-- 2026-12-02 · price n/a · [[PC, VR, Steam] Free - STARVAULT VR @ Steam](https://www.ozbargain.com.au/node/987041)
 
 ### Drinks
 
