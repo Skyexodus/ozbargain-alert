@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-05 22:43 (UTC)_
+_Last checked: 2026-12-06 03:33 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-05 22:43 (UTC)_
 
 ### Games
 
+- 2026-12-06 · $10.49 · [[XSX, XB1, PC] Sniper Elite 5 Add-Ons Season Pass One $10.49 (Was $52.45) and Season Pass Two $8.99 (Was $44.95) 80% off @ Xbox](https://www.ozbargain.com.au/node/987636)
 - 2026-12-06 · $20.95 · [[XBOX] DOOM: The Dark Ages $20.95 @ Humble Bundle via Battle.Net](https://www.ozbargain.com.au/node/987602)
 - 2026-12-05 · $3.75 · [[Switch] Moving Out $3.75 @ Nintendo eShop](https://www.ozbargain.com.au/node/987541)
 - 2026-12-05 · $13.18 · [[PC, Steam] Deep Rock Galactic $13.18 @ Steam](https://www.ozbargain.com.au/node/987521)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-05 22:43 (UTC)_
 - 2026-12-04 · $21.24 · [[PC, VR, Steam] Half-Life: Alyx $21.24 @ Steam](https://www.ozbargain.com.au/node/987405)
 - 2026-12-03 · $22.48 · [[PC, Steam] Red Dead Redemption II $22.48 (RRP $89.95), Ultimate Edition $29.99 (RRP $149.95) @ Steam](https://www.ozbargain.com.au/node/987256)
 - 2026-12-03 · $69.99 · [NYXI Hyperion 2 Wireless Switch Controller (Hall Effect) $69.99 ($62.99 with ubank) Delivered @ NYXI OFFICIAL via Amazon AU](https://www.ozbargain.com.au/node/987238)
-- 2026-12-03 · $0.00 · [[Android, iOS] ViRaid $0 @ Apple App Store / Google Play Store](https://www.ozbargain.com.au/node/987206)
 
 ### Drinks
 
