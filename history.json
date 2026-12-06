@@ -314,6 +314,13 @@
   "SSD": {
     "deals": [
       {
+        "title": "[Refurb] (B-Grade) Apple MacBook Pro 14\" M2 Pro (2023), 32GB RAM, 512GB SSD $1349 Delivered @ Australian Computer Traders",
+        "link": "https://www.ozbargain.com.au/node/987644",
+        "price": 1349.0,
+        "date": "2026-12-06",
+        "image": "https://files.ozbargain.com.au/n/44/987644l.jpg?h=e480ee79"
+      },
+      {
         "title": "[Refurb] Dell Precision 5560 15.6\" i7 11-8000h Gen 32GB 512GB SSD RTX A2000 Win 11 Pro - $779 Delivered @ Revivo Tech",
         "link": "https://www.ozbargain.com.au/node/987434",
         "price": 779.0,
@@ -410,13 +417,6 @@
         "price": 725.0,
         "date": "2026-11-20",
         "image": "https://files.ozbargain.com.au/n/46/984546l.jpg?h=9aa5111f"
-      },
-      {
-        "title": "Lexar NM1090 2TB SSD PCle Gen5x4 NVMe, M.2 2280 $375.03 Delivered @ Amazon AU",
-        "link": "https://www.ozbargain.com.au/node/984536",
-        "price": 375.03,
-        "date": "2026-11-20",
-        "image": "https://files.ozbargain.com.au/n/36/984536l.jpg?h=08179a0f"
       }
     ]
   },
@@ -532,6 +532,20 @@
   "Games": {
     "deals": [
       {
+        "title": "[Switch 2] HORI Electric Ocarina of Time $69 ($59 after $10 Newsletter Sign-up Voucher) Delivered/C&C @ Target",
+        "link": "https://www.ozbargain.com.au/node/987658",
+        "price": 69.0,
+        "date": "2026-12-06",
+        "image": "https://files.ozbargain.com.au/n/58/987658l.jpg?h=8f7eb6ae"
+      },
+      {
+        "title": "[Switch] No Gravity Games Switchmas Giveaway 2026 - 11 Free Games @ Nintendo eShop (American Region Account Required)",
+        "link": "https://www.ozbargain.com.au/node/987655",
+        "price": null,
+        "date": "2026-12-06",
+        "image": "https://files.ozbargain.com.au/n/55/987655l.jpg?h=31dd4097"
+      },
+      {
         "title": "[XSX, XB1, PC] Sniper Elite 5 Add-Ons Season Pass One $10.49 (Was $52.45) and Season Pass Two $8.99 (Was $44.95) 80% off @ Xbox",
         "link": "https://www.ozbargain.com.au/node/987636",
         "price": 10.49,
@@ -621,20 +635,6 @@
         "price": 107.22,
         "date": "2026-12-01",
         "image": "https://files.ozbargain.com.au/n/09/986909l.jpg?h=5e211799"
-      },
-      {
-        "title": "[PC, Steam] Free - A Lost Man @ Steam",
-        "link": "https://www.ozbargain.com.au/node/986867",
-        "price": null,
-        "date": "2026-12-01",
-        "image": "https://files.ozbargain.com.au/n/67/986867l.jpg?h=ea5b90a0"
-      },
-      {
-        "title": "[Steam] Silent Hill f $27.98 (-72%) or SILENT HILL f + Silent Hill 2 Dual Pack $50.73 (-65%)",
-        "link": "https://www.ozbargain.com.au/node/986747",
-        "price": 27.98,
-        "date": "2026-12-01",
-        "image": "https://files.ozbargain.com.au/n/47/986747l.jpg?h=602c640a"
       }
     ]
   },
