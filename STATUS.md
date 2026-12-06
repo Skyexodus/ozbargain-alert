@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-06 12:35 (UTC)_
+_Last checked: 2026-12-06 20:55 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-06 12:35 (UTC)_
 
 ### Games
 
+- 2026-12-07 · price n/a · [[PC, Steam] Free - Agent of Strange: Arrival @ Steam](https://www.ozbargain.com.au/node/987694)
 - 2026-12-06 · $69.00 · [[Switch 2] HORI Electric Ocarina of Time $69 ($59 after $10 Newsletter Sign-up Voucher) Delivered/C&C @ Target](https://www.ozbargain.com.au/node/987658)
 - 2026-12-06 · price n/a · [[Switch] No Gravity Games Switchmas Giveaway 2026 - 11 Free Games @ Nintendo eShop (American Region Account Required)](https://www.ozbargain.com.au/node/987655)
 - 2026-12-06 · $10.49 · [[XSX, XB1, PC] Sniper Elite 5 Add-Ons Season Pass One $10.49 (Was $52.45) and Season Pass Two $8.99 (Was $44.95) 80% off @ Xbox](https://www.ozbargain.com.au/node/987636)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-06 12:35 (UTC)_
 - 2026-12-05 · price n/a · [[iOS, iPadOS] Free: Grandpa’s Toy Shop (Was A$4.99) @ Apple App Store](https://www.ozbargain.com.au/node/987468)
 - 2026-12-05 · price n/a · [Free - 4 Jak and Daxter 25th Anniversary Avatars @ PlayStation](https://www.ozbargain.com.au/node/987452)
 - 2026-12-05 · $12.25 · [[PC, Steam] Monster Hunter World: Iceborne Master Edition ~A$12.25 (~US$8.09) with Code @ GamersGate](https://www.ozbargain.com.au/node/987445)
-- 2026-12-04 · $21.24 · [[PC, VR, Steam] Half-Life: Alyx $21.24 @ Steam](https://www.ozbargain.com.au/node/987405)
 
 ### Drinks
 
