@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-07 02:20 (UTC)_
+_Last checked: 2026-12-07 11:56 (UTC)_
 
 ## Specific items
 
@@ -39,6 +39,7 @@ _Last checked: 2026-12-07 02:20 (UTC)_
 
 ### HDD
 
+- 2026-12-07 · $849.00 · [Seagate BarraCuda 20TB 3.5" Internal Hard Drive $849 ($125 Prezzee Gift Card via Redemption) Delivered/C&C/in-Store @ Centre Com](https://www.ozbargain.com.au/node/987811)
 - 2026-11-19 · $699.15 · [Seagate STNP16000400 16TB Expansion Desktop Hard Drive MicroB to USB-C $699.15 Delivered @ Amazon DE via AU](https://www.ozbargain.com.au/node/984300)
 - 2026-11-13 · $439.98 · [Swann 3K Wired NVR + 6x Dome Cameras w/ 1TB HDD $439.98 @ Costco (Membership Required)](https://www.ozbargain.com.au/node/982848)
 - 2026-11-02 · $759.96 · [WD 20TB Elements Desktop External Hard Drive - USB 3.0, Black (International Version) $759.96 Delivered @ Amazon DE via AU](https://www.ozbargain.com.au/node/981299)
@@ -48,7 +49,6 @@ _Last checked: 2026-12-07 02:20 (UTC)_
 - 2026-10-20 · $251.78 · [fanxiang SSD 2TB 2.5" SATA III SSD 550MB $251.78 + Delivery @ eBay](https://www.ozbargain.com.au/node/979656)
 - 2026-10-17 · $439.25 · [[Prime] Western Digital WD Red Plus 8TB CMR 3.5 inch Hard Drive $439.25 (RRP $479.26) Delivered @ Amazon JP via AU](https://www.ozbargain.com.au/node/979328)
 - 2026-10-16 · $277.63 · [[Prime] WD Red Plus 4TB 3.5" SATA III NAS Hard Drive $277.63 ($252.39 with Targeted Promo) Delivered @ Amazon JP via AU](https://www.ozbargain.com.au/node/979191)
-- 2026-10-15 · $1,000.00 · [Unifi & NAS Specials under $1,000: UCG-Max $408, U7 Pro XGS $534, Synology DS225+ $598 + Shipping @ Atomic Networks](https://www.ozbargain.com.au/node/979030)
 
 ### SSD
 
@@ -65,6 +65,7 @@ _Last checked: 2026-12-07 02:20 (UTC)_
 
 ### NBN (home)
 
+- 2026-12-07 · $40.00 · [nbn 25/10 $40/M, 500/50 $60/M, 750/50 $70/M, 1000/100 $80/M for 4-Months, eero 7 $0 After 18-Months (New Customers) @ Arctel](https://www.ozbargain.com.au/node/987817)
 - 2026-12-04 · $75.00 · [Switch to an Eligible 1st Energy nbn Plan and Get a $75 Digital Gift Card After 90 Days (New Customers) @ Finder](https://www.ozbargain.com.au/node/987395)
 - 2026-12-04 · $300.00 · [Optus: Stay Connected for 90 Days, Get $300 Cashback on 5G Internet, $250 NBN, $85 Postpaid Mobile (New Customers) @ ShopBack](https://www.ozbargain.com.au/node/987380)
 - 2026-11-26 · $35.00 · [AGL Energy Customers: 50% off nbn for 3 Months: 25/10 $35/M, 100/20 or 500/50 $47/M (BYO Modem, New nbn Connections Only) @ AGL](https://www.ozbargain.com.au/node/985735)
@@ -74,10 +75,12 @@ _Last checked: 2026-12-07 02:20 (UTC)_
 - 2026-11-16 · $69.00 · [nbn FFTP/HFC: 500/50 $69/M, 1000/100 $99/M for 6 Months (New & Existing Upgrading Customers) @ Aussie Broadband](https://www.ozbargain.com.au/node/983280)
 - 2026-11-12 · $99.00 · [nbn FTTP or HFC 1000/100 $99/Month Ongoing (New Customers) @ Superloop](https://www.ozbargain.com.au/node/982829)
 - 2026-11-10 · $250.00 · [Join Optus nbn, Stay Connected for a Minimum of 90 Days & Get $250 Cashback (Includes BYO Plans, New Optus Customers) @ ShopBack](https://www.ozbargain.com.au/node/982343)
-- 2026-11-06 · $100.00 · [Switch to an Eligible TPG nbn Plan, Stay until Feb 26 & Get a $100 Digital Visa Card @ Finder](https://www.ozbargain.com.au/node/981934)
 
 ### Games
 
+- 2026-12-07 · $5.44 · [[PC, Steam] Strange Brigade (Deluxe Edition) $5.44 @ Fanatical](https://www.ozbargain.com.au/node/987834)
+- 2026-12-07 · $28.00 · [Up to 78% off RRP Gaming: Civ VII $28, Veilguard $9, Bravely Default (Switch 2) $28, Pet Bed $19 + More + Delivery @ EB Games](https://www.ozbargain.com.au/node/987800)
+- 2026-12-07 · $7.97 · [[PC, Steam] Megabonk $7.97 @ Steam](https://www.ozbargain.com.au/node/987797)
 - 2026-12-07 · $16.19 · [Bulldonkey Game $16.19 (Was $26.99) + $9.95 Delivery ($0 NSW C&C) @ Professor Plums](https://www.ozbargain.com.au/node/987750)
 - 2026-12-07 · $23.50 · [[PC, Steam] Mafia: The Old Country ~$23.50, Persona 3 Reloaded ~$26.45 + More (Service Fee Included) @ Eneba](https://www.ozbargain.com.au/node/987736)
 - 2026-12-07 · price n/a · [[PC, Steam] Free - Agent of Strange: Arrival @ Steam](https://www.ozbargain.com.au/node/987694)
@@ -85,12 +88,10 @@ _Last checked: 2026-12-07 02:20 (UTC)_
 - 2026-12-06 · price n/a · [[Switch] No Gravity Games Switchmas Giveaway 2026 - 11 Free Games @ Nintendo eShop (American Region Account Required)](https://www.ozbargain.com.au/node/987655)
 - 2026-12-06 · $10.49 · [[XSX, XB1, PC] Sniper Elite 5 Add-Ons Season Pass One $10.49 (Was $52.45) and Season Pass Two $8.99 (Was $44.95) 80% off @ Xbox](https://www.ozbargain.com.au/node/987636)
 - 2026-12-06 · $20.95 · [[XBOX] DOOM: The Dark Ages $20.95 @ Humble Bundle via Battle.Net](https://www.ozbargain.com.au/node/987602)
-- 2026-12-05 · $3.75 · [[Switch] Moving Out $3.75 @ Nintendo eShop](https://www.ozbargain.com.au/node/987541)
-- 2026-12-05 · $13.18 · [[PC, Steam] Deep Rock Galactic $13.18 @ Steam](https://www.ozbargain.com.au/node/987521)
-- 2026-12-05 · price n/a · [[iOS, iPadOS] Free: Grandpa’s Toy Shop (Was A$4.99) @ Apple App Store](https://www.ozbargain.com.au/node/987468)
 
 ### Drinks
 
+- 2026-12-07 · $8.75 · [½ Price: Monster Energy Drink 4x500mL $8.75 at Woolworths + 198 More @ Coles and Woolworths](https://www.ozbargain.com.au/node/987799)
 - 2026-11-30 · $12.50 · [½ Price: Cobram Estate Extra Virgin Olive Oil 750mL $12.50 at Coles + 197 More @ Coles and Woolworths](https://www.ozbargain.com.au/node/986633)
 - 2026-11-24 · $15.99 · [Kirks Creamy Soda, Lemon Squash, Pasito, SF Pasito 20x 375ml $15.99 ($15.19 S&S) + Del ($0 with Prime/ $59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/985196)
 - 2026-11-24 · $1.65 · [Sunkist Orange 1.25L $1.65 + Delivery ($0 Prime/$59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/985091)
@@ -100,7 +101,6 @@ _Last checked: 2026-12-07 02:20 (UTC)_
 - 2026-11-10 · $26.00 · [Pepsi Max, Sunkist, Solo, Schweppes Lemonade 30x 375ml Cans $26 ($24.70 Sub & Save) + Del ($0 with Prime/ $59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/982421)
 - 2026-11-09 · $2.60 · [½ Price: Heinz Ketchup or Barbeque Sauce 500mL $2.60, Sirena Tuna & Beans 170g $2.35 @ Coles + 215 More @ Coles and Woolworths](https://www.ozbargain.com.au/node/982256)
 - 2026-11-09 · $9.93 · [Sorbent Toilet Paper 45pk $9.93, Schweppes Cans 30pk $17.25 + Delivery ($0 with $40 & Uber One) + Service Fee @ Coles Uber Eats](https://www.ozbargain.com.au/node/982199)
-- 2026-11-06 · $52.50 · [Monster Energy Drink Original Zero Sugar 24x 500ml $52.50 ($49.87 S&S) + Delivery ($0 Prime/ $59 Spend) @ Amazon AU (Excl. NT)](https://www.ozbargain.com.au/node/981960)
 
 ### Students
 
@@ -114,6 +114,7 @@ _Last checked: 2026-12-07 02:20 (UTC)_
 
 ### Electricity
 
+- 2026-12-07 · $200.00 · [[VIC] $200 Electricity + $200 Gas Bill Credits for New and Moving VIC Customers @ EnergyAustralia](https://www.ozbargain.com.au/node/987833)
 - 2026-11-26 · $120.00 · [[NSW, VIC, QLD, SA] Refer Friend to OVO Energy Plan & Get $120 Bill Credits (Paid over 12 Months) @ OVO Energy](https://www.ozbargain.com.au/node/985760)
 - 2026-11-24 · $250.00 · [Momentum Energy Switch: up to $1,050 eGift Cards ($250 Resi Elec, $200 Resi Gas VIC, $350 SME Elec, $250 SME Gas) @ Econnex](https://www.ozbargain.com.au/node/985207)
 - 2026-11-20 · $1.00 · [Up to 15,000 Bonus Qantas Points with Qantas Red Saver Plan (New Connections) + 2 Points/$1 Paid On Time @ Red Energy](https://www.ozbargain.com.au/node/984423)
@@ -123,7 +124,6 @@ _Last checked: 2026-12-07 02:20 (UTC)_
 - 2026-11-13 · $300.00 · [Switch SME Electricity to Origin Energy and get a $300 Gift Card @ Econnex](https://www.ozbargain.com.au/node/982851)
 - 2026-11-08 · $150.00 · [[NSW, QLD, VIC] AGL $150 Bill Credits Per Fuel with Smart Saver Plan (90 Days) + $200 Prepaid GC (30 Days) @ Westpac Rewards](https://www.ozbargain.com.au/node/982084)
 - 2026-11-07 · $225.00 · [Switch to Momentum Energy, Stay 30 Days for eGift Cards: $225 for Residential Electricity, $150 for Residential Gas @ Econnex](https://www.ozbargain.com.au/node/982065)
-- 2026-11-03 · $150.00 · [[VIC, ACT, SA, NSW, QLD] Join Origin Go Variable Ongoing Plan, Stay 6 Weeks & Get $150 Bill Credit for Each Fuel @ Origin Energy](https://www.ozbargain.com.au/node/981487)
 
 ### Wine fridge
 

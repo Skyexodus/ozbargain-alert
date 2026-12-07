@@ -207,6 +207,13 @@
   "HDD": {
     "deals": [
       {
+        "title": "Seagate BarraCuda 20TB 3.5\" Internal Hard Drive $849 ($125 Prezzee Gift Card via Redemption) Delivered/C&C/in-Store @ Centre Com",
+        "link": "https://www.ozbargain.com.au/node/987811",
+        "price": 849.0,
+        "date": "2026-12-07",
+        "image": "https://files.ozbargain.com.au/n/11/987811l.jpg?h=f97176a7"
+      },
+      {
         "title": "Seagate STNP16000400 16TB Expansion Desktop Hard Drive MicroB to USB-C $699.15 Delivered @ Amazon DE via AU",
         "link": "https://www.ozbargain.com.au/node/984300",
         "price": 699.15,
@@ -302,12 +309,6 @@
         "link": "https://www.ozbargain.com.au/node/974118",
         "price": 326.5,
         "date": "2026-09-06"
-      },
-      {
-        "title": "[Used] EMC 8TB WD HUH721008ALN600 3.5\" 4Kn 7.2K SATA Enterprise HDD $225.25 ($212 eBay Plus) Delivered @ ACT eBay",
-        "link": "https://www.ozbargain.com.au/node/972765",
-        "price": 225.25,
-        "date": "2026-08-26"
       }
     ]
   },
@@ -423,6 +424,13 @@
   "NBN (home)": {
     "deals": [
       {
+        "title": "nbn 25/10 $40/M, 500/50 $60/M, 750/50 $70/M, 1000/100 $80/M for 4-Months, eero 7 $0 After 18-Months (New Customers) @ Arctel",
+        "link": "https://www.ozbargain.com.au/node/987817",
+        "price": 40.0,
+        "date": "2026-12-07",
+        "image": "https://files.ozbargain.com.au/n/17/987817l.jpg?h=60f958c7"
+      },
+      {
         "title": "Switch to an Eligible 1st Energy nbn Plan and Get a $75 Digital Gift Card After 90 Days (New Customers) @ Finder",
         "link": "https://www.ozbargain.com.au/node/987395",
         "price": 75.0,
@@ -519,18 +527,32 @@
         "price": 50.0,
         "date": "2026-11-02",
         "image": "https://files.ozbargain.com.au/n/64/981364l.jpg?h=288aa6f5"
-      },
-      {
-        "title": "nbn 500/50 $59.99/M for 6-Months Then $77.99/M for 18-Months, eero 7 Router $0 if You Stay for 24-Months + $10 Delivery @ Arctel",
-        "link": "https://www.ozbargain.com.au/node/980875",
-        "price": 59.99,
-        "date": "2026-10-29",
-        "image": "https://files.ozbargain.com.au/n/75/980875l.jpg?h=d263faf3"
       }
     ]
   },
   "Games": {
     "deals": [
+      {
+        "title": "[PC, Steam] Strange Brigade (Deluxe Edition) $5.44 @ Fanatical",
+        "link": "https://www.ozbargain.com.au/node/987834",
+        "price": 5.44,
+        "date": "2026-12-07",
+        "image": "https://files.ozbargain.com.au/n/34/987834l.jpg?h=f758963a"
+      },
+      {
+        "title": "Up to 78% off RRP Gaming: Civ VII $28, Veilguard $9, Bravely Default (Switch 2) $28, Pet Bed $19 + More + Delivery @ EB Games",
+        "link": "https://www.ozbargain.com.au/node/987800",
+        "price": 28.0,
+        "date": "2026-12-07",
+        "image": null
+      },
+      {
+        "title": "[PC, Steam] Megabonk $7.97 @ Steam",
+        "link": "https://www.ozbargain.com.au/node/987797",
+        "price": 7.97,
+        "date": "2026-12-07",
+        "image": "https://files.ozbargain.com.au/n/97/987797l.jpg?h=ca64ddd9"
+      },
       {
         "title": "Bulldonkey Game $16.19 (Was $26.99) + $9.95 Delivery ($0 NSW C&C) @ Professor Plums",
         "link": "https://www.ozbargain.com.au/node/987750",
@@ -614,32 +636,18 @@
         "price": 12.25,
         "date": "2026-12-05",
         "image": "https://files.ozbargain.com.au/n/45/987445l.jpg?h=c8a75aff"
-      },
-      {
-        "title": "[PC, VR, Steam] Half-Life: Alyx $21.24 @ Steam",
-        "link": "https://www.ozbargain.com.au/node/987405",
-        "price": 21.24,
-        "date": "2026-12-04",
-        "image": "https://files.ozbargain.com.au/n/05/987405l.jpg?h=0091df64"
-      },
-      {
-        "title": "[PC, Steam] Red Dead Redemption II $22.48 (RRP $89.95), Ultimate Edition $29.99 (RRP $149.95) @ Steam",
-        "link": "https://www.ozbargain.com.au/node/987256",
-        "price": 22.48,
-        "date": "2026-12-03",
-        "image": "https://files.ozbargain.com.au/n/56/987256l.jpg?h=fc6b7560"
-      },
-      {
-        "title": "NYXI Hyperion 2 Wireless Switch Controller (Hall Effect) $69.99 ($62.99 with ubank) Delivered @ NYXI OFFICIAL via Amazon AU",
-        "link": "https://www.ozbargain.com.au/node/987238",
-        "price": 69.99,
-        "date": "2026-12-03",
-        "image": "https://files.ozbargain.com.au/n/38/987238l.jpg?h=e7e599c1"
       }
     ]
   },
   "Drinks": {
     "deals": [
+      {
+        "title": "½ Price: Monster Energy Drink 4x500mL $8.75 at Woolworths + 198 More @ Coles and Woolworths",
+        "link": "https://www.ozbargain.com.au/node/987799",
+        "price": 8.75,
+        "date": "2026-12-07",
+        "image": "https://files.ozbargain.com.au/n/99/987799l.jpg?h=ff1e5410"
+      },
       {
         "title": "½ Price: Cobram Estate Extra Virgin Olive Oil 750mL $12.50 at Coles + 197 More @ Coles and Woolworths",
         "link": "https://www.ozbargain.com.au/node/986633",
@@ -737,13 +745,6 @@
         "price": 10.0,
         "date": "2026-11-04",
         "image": "https://files.ozbargain.com.au/n/15/981615l.jpg?h=8852d1ef"
-      },
-      {
-        "title": "1/2 Price Suntory Boss Iced Coffee Varieties 237ml 4-Pack $7.35 @ Coles",
-        "link": "https://www.ozbargain.com.au/node/981496",
-        "price": 7.35,
-        "date": "2026-11-03",
-        "image": "https://files.ozbargain.com.au/n/96/981496l.jpg?h=41d4932d"
       }
     ]
   },
@@ -859,6 +860,13 @@
   "Electricity": {
     "deals": [
       {
+        "title": "[VIC] $200 Electricity + $200 Gas Bill Credits for New and Moving VIC Customers @ EnergyAustralia",
+        "link": "https://www.ozbargain.com.au/node/987833",
+        "price": 200.0,
+        "date": "2026-12-07",
+        "image": "https://files.ozbargain.com.au/n/33/987833l.jpg?h=0ef4c024"
+      },
+      {
         "title": "[NSW, VIC, QLD, SA] Refer Friend to OVO Energy Plan & Get $120 Bill Credits (Paid over 12 Months) @ OVO Energy",
         "link": "https://www.ozbargain.com.au/node/985760",
         "price": 120.0,
@@ -955,13 +963,6 @@
         "price": 100.0,
         "date": "2026-10-20",
         "image": "https://files.ozbargain.com.au/n/80/979680.jpg?h=c14bdf84"
-      },
-      {
-        "title": "Switch to Momentum Energy: Get $225 Resi Elec, $150 Resi Gas, $350 SME Elec & $250 SME Gas in eGift Cards",
-        "link": "https://www.ozbargain.com.au/node/979010",
-        "price": 225.0,
-        "date": "2026-10-15",
-        "image": "https://files.ozbargain.com.au/n/10/979010l.jpg?h=b89d515e"
       }
     ]
   },
