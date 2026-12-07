@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-06 20:55 (UTC)_
+_Last checked: 2026-12-07 02:20 (UTC)_
 
 ## Specific items
 
@@ -52,6 +52,8 @@ _Last checked: 2026-12-06 20:55 (UTC)_
 
 ### SSD
 
+- 2026-12-07 · $15.67 · [[Business] Orico M.2 NVMe SSD Enclosure $15.67 + Delivery ($0 Prime/$59 Spend) @ ORICO via Amazon AU](https://www.ozbargain.com.au/node/987753)
+- 2026-12-07 · $551.99 · [Fanxiang 4TB M.2 NVMe PCIe 4.0 SSD $551.99 Delivered @ Fanxiang-Official-Store via eBay](https://www.ozbargain.com.au/node/987739)
 - 2026-12-06 · $1,349.00 · [[Refurb] (B-Grade) Apple MacBook Pro 14" M2 Pro (2023), 32GB RAM, 512GB SSD $1349 Delivered @ Australian Computer Traders](https://www.ozbargain.com.au/node/987644)
 - 2026-12-04 · $779.00 · [[Refurb] Dell Precision 5560 15.6" i7 11-8000h Gen 32GB 512GB SSD RTX A2000 Win 11 Pro - $779 Delivered @ Revivo Tech](https://www.ozbargain.com.au/node/987434)
 - 2026-12-01 · $383.99 · [Fanxiang S101Q 4TB 2.5" SATA III SSD $383.99 Delivered @ fanxiang-online-store (eBay)](https://www.ozbargain.com.au/node/986895)
@@ -60,8 +62,6 @@ _Last checked: 2026-12-06 20:55 (UTC)_
 - 2026-11-29 · $399.00 · [Lexar NM990 2TB PCIe Gen 5 14000MB/s - $399 + Shipping @ Shopping Express](https://www.ozbargain.com.au/node/986357)
 - 2026-11-29 · $642.89 · [Samsung 990 EVO Plus 4TB PCIe Gen 4 M.2 NVMe SSD $642.89 Delivered @ Amazon UK via AU](https://www.ozbargain.com.au/node/986353)
 - 2026-11-29 · $353.22 · [Samsung P7 1TB Portable USB4 Gen 3x2 External SSD $353.22 (RRP $699), P7 2TB $699.69 (RRP $1199) @ Amazon UK via AU](https://www.ozbargain.com.au/node/986336)
-- 2026-11-28 · $719.20 · [HP OmniDesk Desktop AMD 7 8700G 16GB 512GB SSD $719.20 Delivered @ hp eBay](https://www.ozbargain.com.au/node/986311)
-- 2026-11-28 · $189.00 · [Lexar Play X 1TB M.2 TLC PCIe 4.0 NVMe SSD $189 (Was $299) Delivered @ Amazon AU](https://www.ozbargain.com.au/node/986167)
 
 ### NBN (home)
 
@@ -78,6 +78,8 @@ _Last checked: 2026-12-06 20:55 (UTC)_
 
 ### Games
 
+- 2026-12-07 · $16.19 · [Bulldonkey Game $16.19 (Was $26.99) + $9.95 Delivery ($0 NSW C&C) @ Professor Plums](https://www.ozbargain.com.au/node/987750)
+- 2026-12-07 · $23.50 · [[PC, Steam] Mafia: The Old Country ~$23.50, Persona 3 Reloaded ~$26.45 + More (Service Fee Included) @ Eneba](https://www.ozbargain.com.au/node/987736)
 - 2026-12-07 · price n/a · [[PC, Steam] Free - Agent of Strange: Arrival @ Steam](https://www.ozbargain.com.au/node/987694)
 - 2026-12-06 · $69.00 · [[Switch 2] HORI Electric Ocarina of Time $69 ($59 after $10 Newsletter Sign-up Voucher) Delivered/C&C @ Target](https://www.ozbargain.com.au/node/987658)
 - 2026-12-06 · price n/a · [[Switch] No Gravity Games Switchmas Giveaway 2026 - 11 Free Games @ Nintendo eShop (American Region Account Required)](https://www.ozbargain.com.au/node/987655)
@@ -86,8 +88,6 @@ _Last checked: 2026-12-06 20:55 (UTC)_
 - 2026-12-05 · $3.75 · [[Switch] Moving Out $3.75 @ Nintendo eShop](https://www.ozbargain.com.au/node/987541)
 - 2026-12-05 · $13.18 · [[PC, Steam] Deep Rock Galactic $13.18 @ Steam](https://www.ozbargain.com.au/node/987521)
 - 2026-12-05 · price n/a · [[iOS, iPadOS] Free: Grandpa’s Toy Shop (Was A$4.99) @ Apple App Store](https://www.ozbargain.com.au/node/987468)
-- 2026-12-05 · price n/a · [Free - 4 Jak and Daxter 25th Anniversary Avatars @ PlayStation](https://www.ozbargain.com.au/node/987452)
-- 2026-12-05 · $12.25 · [[PC, Steam] Monster Hunter World: Iceborne Master Edition ~A$12.25 (~US$8.09) with Code @ GamersGate](https://www.ozbargain.com.au/node/987445)
 
 ### Drinks
 
