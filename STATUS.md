@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-07 11:56 (UTC)_
+_Last checked: 2026-12-08 01:46 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,8 @@ _Last checked: 2026-12-07 11:56 (UTC)_
 
 ### Games
 
+- 2026-12-08 · $28.63 · [[XSX, PS5] Resident Evil 4 XSX $28.63 (Back Order) + Delivery ($0 Prime/$59 Spend) @ Amazon AU / PS5 $26.94 @ Amazon US via AU](https://www.ozbargain.com.au/node/987872)
+- 2026-12-08 · price n/a · [[PC, Epic] Free: Julai & Zi @ Epic Games](https://www.ozbargain.com.au/node/987860)
 - 2026-12-07 · $5.44 · [[PC, Steam] Strange Brigade (Deluxe Edition) $5.44 @ Fanatical](https://www.ozbargain.com.au/node/987834)
 - 2026-12-07 · $28.00 · [Up to 78% off RRP Gaming: Civ VII $28, Veilguard $9, Bravely Default (Switch 2) $28, Pet Bed $19 + More + Delivery @ EB Games](https://www.ozbargain.com.au/node/987800)
 - 2026-12-07 · $7.97 · [[PC, Steam] Megabonk $7.97 @ Steam](https://www.ozbargain.com.au/node/987797)
@@ -86,8 +88,6 @@ _Last checked: 2026-12-07 11:56 (UTC)_
 - 2026-12-07 · price n/a · [[PC, Steam] Free - Agent of Strange: Arrival @ Steam](https://www.ozbargain.com.au/node/987694)
 - 2026-12-06 · $69.00 · [[Switch 2] HORI Electric Ocarina of Time $69 ($59 after $10 Newsletter Sign-up Voucher) Delivered/C&C @ Target](https://www.ozbargain.com.au/node/987658)
 - 2026-12-06 · price n/a · [[Switch] No Gravity Games Switchmas Giveaway 2026 - 11 Free Games @ Nintendo eShop (American Region Account Required)](https://www.ozbargain.com.au/node/987655)
-- 2026-12-06 · $10.49 · [[XSX, XB1, PC] Sniper Elite 5 Add-Ons Season Pass One $10.49 (Was $52.45) and Season Pass Two $8.99 (Was $44.95) 80% off @ Xbox](https://www.ozbargain.com.au/node/987636)
-- 2026-12-06 · $20.95 · [[XBOX] DOOM: The Dark Ages $20.95 @ Humble Bundle via Battle.Net](https://www.ozbargain.com.au/node/987602)
 
 ### Drinks
 
