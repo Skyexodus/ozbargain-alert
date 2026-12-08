@@ -533,6 +533,13 @@
   "Games": {
     "deals": [
       {
+        "title": "[PS5] Final Fantasy VII Rebirth $12.74 @ PlayStation Store",
+        "link": "https://www.ozbargain.com.au/node/987972",
+        "price": 12.74,
+        "date": "2026-12-08",
+        "image": "https://files.ozbargain.com.au/n/72/987972l.jpg?h=ec04f3ae"
+      },
+      {
         "title": "[XSX, PS5] Resident Evil 4 XSX $28.63 (Back Order) + Delivery ($0 Prime/$59 Spend) @ Amazon AU / PS5 $26.94 @ Amazon US via AU",
         "link": "https://www.ozbargain.com.au/node/987872",
         "price": 28.63,
@@ -629,18 +636,18 @@
         "price": 13.18,
         "date": "2026-12-05",
         "image": "https://files.ozbargain.com.au/n/21/987521l.jpg?h=d2d4da0c"
-      },
-      {
-        "title": "[iOS, iPadOS] Free: Grandpa’s Toy Shop (Was A$4.99) @ Apple App Store",
-        "link": "https://www.ozbargain.com.au/node/987468",
-        "price": null,
-        "date": "2026-12-05",
-        "image": "https://files.ozbargain.com.au/n/68/987468l.jpg?h=725a1159"
       }
     ]
   },
   "Drinks": {
     "deals": [
+      {
+        "title": "Aldi Brand 1.25L Soft Drinks $0.99 (Cola, Lemonade, Lemon, Orange, Soda Water, Tonic Water) @ ALDI",
+        "link": "https://www.ozbargain.com.au/node/988004",
+        "price": 0.99,
+        "date": "2026-12-08",
+        "image": "https://files.ozbargain.com.au/n/04/988004l.jpg?h=3d84547f"
+      },
       {
         "title": "½ Price: Monster Energy Drink 4x500mL $8.75 at Woolworths + 198 More @ Coles and Woolworths",
         "link": "https://www.ozbargain.com.au/node/987799",
@@ -738,13 +745,6 @@
         "price": 45.0,
         "date": "2026-11-05",
         "image": "https://files.ozbargain.com.au/n/81/981681l.jpg?h=921f1a85"
-      },
-      {
-        "title": "$10 Hungry Jacks Whopper Medium Value Meal (RRP $17.75), $10 Pizza Hut Large Pizza @ Uber Eats",
-        "link": "https://www.ozbargain.com.au/node/981615",
-        "price": 10.0,
-        "date": "2026-11-04",
-        "image": "https://files.ozbargain.com.au/n/15/981615l.jpg?h=8852d1ef"
       }
     ]
   },

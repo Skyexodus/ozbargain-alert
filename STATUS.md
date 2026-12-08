@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-08 01:46 (UTC)_
+_Last checked: 2026-12-08 12:25 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-08 01:46 (UTC)_
 
 ### Games
 
+- 2026-12-08 · $12.74 · [[PS5] Final Fantasy VII Rebirth $12.74 @ PlayStation Store](https://www.ozbargain.com.au/node/987972)
 - 2026-12-08 · $28.63 · [[XSX, PS5] Resident Evil 4 XSX $28.63 (Back Order) + Delivery ($0 Prime/$59 Spend) @ Amazon AU / PS5 $26.94 @ Amazon US via AU](https://www.ozbargain.com.au/node/987872)
 - 2026-12-08 · price n/a · [[PC, Epic] Free: Julai & Zi @ Epic Games](https://www.ozbargain.com.au/node/987860)
 - 2026-12-07 · $5.44 · [[PC, Steam] Strange Brigade (Deluxe Edition) $5.44 @ Fanatical](https://www.ozbargain.com.au/node/987834)
@@ -87,10 +88,10 @@ _Last checked: 2026-12-08 01:46 (UTC)_
 - 2026-12-07 · $23.50 · [[PC, Steam] Mafia: The Old Country ~$23.50, Persona 3 Reloaded ~$26.45 + More (Service Fee Included) @ Eneba](https://www.ozbargain.com.au/node/987736)
 - 2026-12-07 · price n/a · [[PC, Steam] Free - Agent of Strange: Arrival @ Steam](https://www.ozbargain.com.au/node/987694)
 - 2026-12-06 · $69.00 · [[Switch 2] HORI Electric Ocarina of Time $69 ($59 after $10 Newsletter Sign-up Voucher) Delivered/C&C @ Target](https://www.ozbargain.com.au/node/987658)
-- 2026-12-06 · price n/a · [[Switch] No Gravity Games Switchmas Giveaway 2026 - 11 Free Games @ Nintendo eShop (American Region Account Required)](https://www.ozbargain.com.au/node/987655)
 
 ### Drinks
 
+- 2026-12-08 · $0.99 · [Aldi Brand 1.25L Soft Drinks $0.99 (Cola, Lemonade, Lemon, Orange, Soda Water, Tonic Water) @ ALDI](https://www.ozbargain.com.au/node/988004)
 - 2026-12-07 · $8.75 · [½ Price: Monster Energy Drink 4x500mL $8.75 at Woolworths + 198 More @ Coles and Woolworths](https://www.ozbargain.com.au/node/987799)
 - 2026-11-30 · $12.50 · [½ Price: Cobram Estate Extra Virgin Olive Oil 750mL $12.50 at Coles + 197 More @ Coles and Woolworths](https://www.ozbargain.com.au/node/986633)
 - 2026-11-24 · $15.99 · [Kirks Creamy Soda, Lemon Squash, Pasito, SF Pasito 20x 375ml $15.99 ($15.19 S&S) + Del ($0 with Prime/ $59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/985196)
@@ -100,7 +101,6 @@ _Last checked: 2026-12-08 01:46 (UTC)_
 - 2026-11-14 · $4.00 · [[VIC] 2x Cheeseburgers, Small Drink & Chips for $4 @ McDonald's Ringwood/Croydon/Kilsyth/Bayswater/Boronia/Wantirna/Mooroolbark](https://www.ozbargain.com.au/node/983173)
 - 2026-11-10 · $26.00 · [Pepsi Max, Sunkist, Solo, Schweppes Lemonade 30x 375ml Cans $26 ($24.70 Sub & Save) + Del ($0 with Prime/ $59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/982421)
 - 2026-11-09 · $2.60 · [½ Price: Heinz Ketchup or Barbeque Sauce 500mL $2.60, Sirena Tuna & Beans 170g $2.35 @ Coles + 215 More @ Coles and Woolworths](https://www.ozbargain.com.au/node/982256)
-- 2026-11-09 · $9.93 · [Sorbent Toilet Paper 45pk $9.93, Schweppes Cans 30pk $17.25 + Delivery ($0 with $40 & Uber One) + Service Fee @ Coles Uber Eats](https://www.ozbargain.com.au/node/982199)
 
 ### Students
 
