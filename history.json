@@ -315,6 +315,13 @@
   "SSD": {
     "deals": [
       {
+        "title": "Apple MacBook Pro 14.2-Inch Proled XDR M5 Pro 24GB RAM 1TB SSD $4299.00 (RRP $4599) Delivered @ IITSUPPORT",
+        "link": "https://www.ozbargain.com.au/node/988031",
+        "price": 4299.0,
+        "date": "2026-12-09",
+        "image": "https://files.ozbargain.com.au/n/31/988031l.jpg?h=30d8acd6"
+      },
+      {
         "title": "[Business] Orico M.2 NVMe SSD Enclosure $15.67 + Delivery ($0 Prime/$59 Spend) @ ORICO via Amazon AU",
         "link": "https://www.ozbargain.com.au/node/987753",
         "price": 15.67,
@@ -411,13 +418,6 @@
         "price": 979.0,
         "date": "2026-11-24",
         "image": "https://files.ozbargain.com.au/n/54/985154l.jpg?h=e63caf71"
-      },
-      {
-        "title": "Gigabyte 1TB NVMe M.2 SSD (G440E1TB) $169 + Delivery @ Shopping Express",
-        "link": "https://www.ozbargain.com.au/node/984837",
-        "price": 169.0,
-        "date": "2026-11-23",
-        "image": "https://files.ozbargain.com.au/n/37/984837l.jpg?h=e449bc79"
       }
     ]
   },
@@ -533,6 +533,27 @@
   "Games": {
     "deals": [
       {
+        "title": "Nintendo Switch 2 Console $679 Delivered @ Kmart",
+        "link": "https://www.ozbargain.com.au/node/988051",
+        "price": 679.0,
+        "date": "2026-12-09",
+        "image": "https://files.ozbargain.com.au/n/51/988051l.jpg?h=61f3f767"
+      },
+      {
+        "title": "[Perks, PS5, XSX] Borderlands 4 $17.10 + Delivery ($0 C&C) @ JB Hi-Fi",
+        "link": "https://www.ozbargain.com.au/node/988038",
+        "price": 17.1,
+        "date": "2026-12-09",
+        "image": "https://files.ozbargain.com.au/n/38/988038l.jpg?h=1f0c09ba"
+      },
+      {
+        "title": "[PC, Steam] Free - Escape Initiative, Farmer Pug Dash @ Steam",
+        "link": "https://www.ozbargain.com.au/node/988035",
+        "price": null,
+        "date": "2026-12-09",
+        "image": "https://files.ozbargain.com.au/n/35/988035l.jpg?h=b7c1b682"
+      },
+      {
         "title": "[PS5] Final Fantasy VII Rebirth $12.74 @ PlayStation Store",
         "link": "https://www.ozbargain.com.au/node/987972",
         "price": 12.74,
@@ -615,27 +636,6 @@
         "price": 10.49,
         "date": "2026-12-06",
         "image": "https://files.ozbargain.com.au/n/36/987636.jpg?h=a62df225"
-      },
-      {
-        "title": "[XBOX] DOOM: The Dark Ages $20.95 @ Humble Bundle via Battle.Net",
-        "link": "https://www.ozbargain.com.au/node/987602",
-        "price": 20.95,
-        "date": "2026-12-06",
-        "image": "https://files.ozbargain.com.au/n/02/987602l.jpg?h=2ed980c9"
-      },
-      {
-        "title": "[Switch] Moving Out $3.75 @ Nintendo eShop",
-        "link": "https://www.ozbargain.com.au/node/987541",
-        "price": 3.75,
-        "date": "2026-12-05",
-        "image": "https://files.ozbargain.com.au/n/41/987541l.jpg?h=52237ca7"
-      },
-      {
-        "title": "[PC, Steam] Deep Rock Galactic $13.18 @ Steam",
-        "link": "https://www.ozbargain.com.au/node/987521",
-        "price": 13.18,
-        "date": "2026-12-05",
-        "image": "https://files.ozbargain.com.au/n/21/987521l.jpg?h=d2d4da0c"
       }
     ]
   },
