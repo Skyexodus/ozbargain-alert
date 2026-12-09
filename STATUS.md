@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-08 23:42 (UTC)_
+_Last checked: 2026-12-09 07:59 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,8 @@ _Last checked: 2026-12-08 23:42 (UTC)_
 
 ### Games
 
+- 2026-12-09 · $19.00 · [Rooftops & Alleys: The Parkour Game Dual Pack Edition Nintendo Switch $19 (Was $58) @ JB Hi-Fi](https://www.ozbargain.com.au/node/988166)
+- 2026-12-09 · $53.10 · [[Perks, Switch 2, PS5] LEGO Batman: Legacy of The Dark Knight $53.10 + Delivery ($0 C&C/in Store) @ JB Hi-Fi](https://www.ozbargain.com.au/node/988109)
 - 2026-12-09 · $679.00 · [Nintendo Switch 2 Console $679 Delivered @ Kmart](https://www.ozbargain.com.au/node/988051)
 - 2026-12-09 · $17.10 · [[Perks, PS5, XSX] Borderlands 4 $17.10 + Delivery ($0 C&C) @ JB Hi-Fi](https://www.ozbargain.com.au/node/988038)
 - 2026-12-09 · price n/a · [[PC, Steam] Free - Escape Initiative, Farmer Pug Dash @ Steam](https://www.ozbargain.com.au/node/988035)
@@ -86,8 +88,6 @@ _Last checked: 2026-12-08 23:42 (UTC)_
 - 2026-12-08 · price n/a · [[PC, Epic] Free: Julai & Zi @ Epic Games](https://www.ozbargain.com.au/node/987860)
 - 2026-12-07 · $5.44 · [[PC, Steam] Strange Brigade (Deluxe Edition) $5.44 @ Fanatical](https://www.ozbargain.com.au/node/987834)
 - 2026-12-07 · $28.00 · [Up to 78% off RRP Gaming: Civ VII $28, Veilguard $9, Bravely Default (Switch 2) $28, Pet Bed $19 + More + Delivery @ EB Games](https://www.ozbargain.com.au/node/987800)
-- 2026-12-07 · $7.97 · [[PC, Steam] Megabonk $7.97 @ Steam](https://www.ozbargain.com.au/node/987797)
-- 2026-12-07 · $16.19 · [Bulldonkey Game $16.19 (Was $26.99) + $9.95 Delivery ($0 NSW C&C) @ Professor Plums](https://www.ozbargain.com.au/node/987750)
 
 ### Drinks
 
