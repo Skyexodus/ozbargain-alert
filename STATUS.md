@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-09 07:59 (UTC)_
+_Last checked: 2026-12-09 23:21 (UTC)_
 
 ## Specific items
 
@@ -78,16 +78,16 @@ _Last checked: 2026-12-09 07:59 (UTC)_
 
 ### Games
 
+- 2026-12-10 · $55.97 · [007 First Light (Deluxe Edition) $55.97 (50% off) @ Steam](https://www.ozbargain.com.au/node/988238)
+- 2026-12-10 · $0.00 · [[PC] Passage Zero & Fainted Memories: The Third Line $0 @ itch.io](https://www.ozbargain.com.au/node/988237)
+- 2026-12-10 · $10.97 · [[Steam, Windows, MacOS, Linux] Hollow Knight $10.97 (50% off) / Hollow Knight: Silksong $22.12 (25% off) @ Steam](https://www.ozbargain.com.au/node/988236)
+- 2026-12-10 · price n/a · [[PC, Steam] Free - Call of Juarez: Gunslinger @ Steam](https://www.ozbargain.com.au/node/988234)
+- 2026-12-10 · price n/a · [[SUBS, PS Plus, PS4, PS5] PS+ Extra/Deluxe Dec: Astro Bot, Mass Effect LE, Dynasty Warriors: Origins + More @ PlayStation](https://www.ozbargain.com.au/node/988232)
 - 2026-12-09 · $19.00 · [Rooftops & Alleys: The Parkour Game Dual Pack Edition Nintendo Switch $19 (Was $58) @ JB Hi-Fi](https://www.ozbargain.com.au/node/988166)
 - 2026-12-09 · $53.10 · [[Perks, Switch 2, PS5] LEGO Batman: Legacy of The Dark Knight $53.10 + Delivery ($0 C&C/in Store) @ JB Hi-Fi](https://www.ozbargain.com.au/node/988109)
 - 2026-12-09 · $679.00 · [Nintendo Switch 2 Console $679 Delivered @ Kmart](https://www.ozbargain.com.au/node/988051)
 - 2026-12-09 · $17.10 · [[Perks, PS5, XSX] Borderlands 4 $17.10 + Delivery ($0 C&C) @ JB Hi-Fi](https://www.ozbargain.com.au/node/988038)
 - 2026-12-09 · price n/a · [[PC, Steam] Free - Escape Initiative, Farmer Pug Dash @ Steam](https://www.ozbargain.com.au/node/988035)
-- 2026-12-08 · $12.74 · [[PS5] Final Fantasy VII Rebirth $12.74 @ PlayStation Store](https://www.ozbargain.com.au/node/987972)
-- 2026-12-08 · $28.63 · [[XSX, PS5] Resident Evil 4 XSX $28.63 (Back Order) + Delivery ($0 Prime/$59 Spend) @ Amazon AU / PS5 $26.94 @ Amazon US via AU](https://www.ozbargain.com.au/node/987872)
-- 2026-12-08 · price n/a · [[PC, Epic] Free: Julai & Zi @ Epic Games](https://www.ozbargain.com.au/node/987860)
-- 2026-12-07 · $5.44 · [[PC, Steam] Strange Brigade (Deluxe Edition) $5.44 @ Fanatical](https://www.ozbargain.com.au/node/987834)
-- 2026-12-07 · $28.00 · [Up to 78% off RRP Gaming: Civ VII $28, Veilguard $9, Bravely Default (Switch 2) $28, Pet Bed $19 + More + Delivery @ EB Games](https://www.ozbargain.com.au/node/987800)
 
 ### Drinks
 
