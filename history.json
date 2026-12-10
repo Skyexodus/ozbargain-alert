@@ -315,6 +315,13 @@
   "SSD": {
     "deals": [
       {
+        "title": "Gaming PC: AMD 9800X3D, RTX 5070 Ti ProArt, B850M, 32GB C28 RAM, 1TB SSD, 850W Gold PSU $4099 + Del ($0 SYD C&C) @ UMKLOGIX",
+        "link": "https://www.ozbargain.com.au/node/988342",
+        "price": 4099.0,
+        "date": "2026-12-10",
+        "image": "https://files.ozbargain.com.au/n/42/988342l.jpg?h=294eb242"
+      },
+      {
         "title": "Apple MacBook Pro 14.2-Inch Proled XDR M5 Pro 24GB RAM 1TB SSD $4299.00 (RRP $4599) Delivered @ IITSUPPORT",
         "link": "https://www.ozbargain.com.au/node/988031",
         "price": 4299.0,
@@ -411,13 +418,6 @@
         "price": 1574.0,
         "date": "2026-11-27",
         "image": "https://files.ozbargain.com.au/n/42/986142l.jpg?h=ae4b33db"
-      },
-      {
-        "title": "Apple MacBook Neo 13″ Laptop (A18 Pro, 8GB RAM, 256GB SSD) $979 Delivered @ Hub by Triforce",
-        "link": "https://www.ozbargain.com.au/node/985154",
-        "price": 979.0,
-        "date": "2026-11-24",
-        "image": "https://files.ozbargain.com.au/n/54/985154l.jpg?h=e63caf71"
       }
     ]
   },
@@ -533,6 +533,27 @@
   "Games": {
     "deals": [
       {
+        "title": "Logitech G522 Lightspeed Wireless Gaming Headset - Black $148 (RRP $299.25) Delivered @ Amazon AU",
+        "link": "https://www.ozbargain.com.au/node/988326",
+        "price": 148.0,
+        "date": "2026-12-10",
+        "image": "https://files.ozbargain.com.au/n/26/988326l.jpg?h=1a2c1cb2"
+      },
+      {
+        "title": "Japanese ONE PIECE Card Game Premium Card Collection ONE PIECE DAY'25 ~A$158.68 + A$22 Shipping (~A$181 Delivered) @ MintBoon",
+        "link": "https://www.ozbargain.com.au/node/988323",
+        "price": 158.68,
+        "date": "2026-12-10",
+        "image": null
+      },
+      {
+        "title": "[Switch] Astroneer $3.99 @ Nintendo eShop",
+        "link": "https://www.ozbargain.com.au/node/988316",
+        "price": 3.99,
+        "date": "2026-12-10",
+        "image": "https://files.ozbargain.com.au/n/16/988316l.jpg?h=e62e860c"
+      },
+      {
         "title": "007 First Light (Deluxe Edition) $55.97 (50% off) @ Steam",
         "link": "https://www.ozbargain.com.au/node/988238",
         "price": 55.97,
@@ -615,27 +636,6 @@
         "price": 28.63,
         "date": "2026-12-08",
         "image": "https://files.ozbargain.com.au/n/72/987872l.jpg?h=5c28bf9a"
-      },
-      {
-        "title": "[PC, Epic] Free: Julai & Zi @ Epic Games",
-        "link": "https://www.ozbargain.com.au/node/987860",
-        "price": null,
-        "date": "2026-12-08",
-        "image": "https://files.ozbargain.com.au/n/60/987860l.jpg?h=bbc3a968"
-      },
-      {
-        "title": "[PC, Steam] Strange Brigade (Deluxe Edition) $5.44 @ Fanatical",
-        "link": "https://www.ozbargain.com.au/node/987834",
-        "price": 5.44,
-        "date": "2026-12-07",
-        "image": "https://files.ozbargain.com.au/n/34/987834l.jpg?h=f758963a"
-      },
-      {
-        "title": "Up to 78% off RRP Gaming: Civ VII $28, Veilguard $9, Bravely Default (Switch 2) $28, Pet Bed $19 + More + Delivery @ EB Games",
-        "link": "https://www.ozbargain.com.au/node/987800",
-        "price": 28.0,
-        "date": "2026-12-07",
-        "image": null
       }
     ]
   },

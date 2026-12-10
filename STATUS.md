@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-09 23:21 (UTC)_
+_Last checked: 2026-12-10 11:27 (UTC)_
 
 ## Specific items
 
@@ -52,6 +52,7 @@ _Last checked: 2026-12-09 23:21 (UTC)_
 
 ### SSD
 
+- 2026-12-10 · $4,099.00 · [Gaming PC: AMD 9800X3D, RTX 5070 Ti ProArt, B850M, 32GB C28 RAM, 1TB SSD, 850W Gold PSU $4099 + Del ($0 SYD C&C) @ UMKLOGIX](https://www.ozbargain.com.au/node/988342)
 - 2026-12-09 · $4,299.00 · [Apple MacBook Pro 14.2-Inch Proled XDR M5 Pro 24GB RAM 1TB SSD $4299.00 (RRP $4599) Delivered @ IITSUPPORT](https://www.ozbargain.com.au/node/988031)
 - 2026-12-07 · $15.67 · [[Business] Orico M.2 NVMe SSD Enclosure $15.67 + Delivery ($0 Prime/$59 Spend) @ ORICO via Amazon AU](https://www.ozbargain.com.au/node/987753)
 - 2026-12-07 · $551.99 · [Fanxiang 4TB M.2 NVMe PCIe 4.0 SSD $551.99 Delivered @ Fanxiang-Official-Store via eBay](https://www.ozbargain.com.au/node/987739)
@@ -61,7 +62,6 @@ _Last checked: 2026-12-09 23:21 (UTC)_
 - 2026-12-01 · $111.99 · [Fanxiang SSD 1TB M.2 2280 Sata SSD 550MB $111.99 + Delivery ($0 to Most Areas) @ Fanxiang-Official-Store eBay](https://www.ozbargain.com.au/node/986883)
 - 2026-11-29 · $369.00 · [Team 2TB MP44Q M.2 2280 NVMe PCIe 4.0 SSD $369 + Delivery ($0 C&C) @ MSY](https://www.ozbargain.com.au/node/986378)
 - 2026-11-29 · $399.00 · [Lexar NM990 2TB PCIe Gen 5 14000MB/s - $399 + Shipping @ Shopping Express](https://www.ozbargain.com.au/node/986357)
-- 2026-11-29 · $642.89 · [Samsung 990 EVO Plus 4TB PCIe Gen 4 M.2 NVMe SSD $642.89 Delivered @ Amazon UK via AU](https://www.ozbargain.com.au/node/986353)
 
 ### NBN (home)
 
@@ -78,6 +78,9 @@ _Last checked: 2026-12-09 23:21 (UTC)_
 
 ### Games
 
+- 2026-12-10 · $148.00 · [Logitech G522 Lightspeed Wireless Gaming Headset - Black $148 (RRP $299.25) Delivered @ Amazon AU](https://www.ozbargain.com.au/node/988326)
+- 2026-12-10 · $158.68 · [Japanese ONE PIECE Card Game Premium Card Collection ONE PIECE DAY'25 ~A$158.68 + A$22 Shipping (~A$181 Delivered) @ MintBoon](https://www.ozbargain.com.au/node/988323)
+- 2026-12-10 · $3.99 · [[Switch] Astroneer $3.99 @ Nintendo eShop](https://www.ozbargain.com.au/node/988316)
 - 2026-12-10 · $55.97 · [007 First Light (Deluxe Edition) $55.97 (50% off) @ Steam](https://www.ozbargain.com.au/node/988238)
 - 2026-12-10 · $0.00 · [[PC] Passage Zero & Fainted Memories: The Third Line $0 @ itch.io](https://www.ozbargain.com.au/node/988237)
 - 2026-12-10 · $10.97 · [[Steam, Windows, MacOS, Linux] Hollow Knight $10.97 (50% off) / Hollow Knight: Silksong $22.12 (25% off) @ Steam](https://www.ozbargain.com.au/node/988236)
@@ -85,9 +88,6 @@ _Last checked: 2026-12-09 23:21 (UTC)_
 - 2026-12-10 · price n/a · [[SUBS, PS Plus, PS4, PS5] PS+ Extra/Deluxe Dec: Astro Bot, Mass Effect LE, Dynasty Warriors: Origins + More @ PlayStation](https://www.ozbargain.com.au/node/988232)
 - 2026-12-09 · $19.00 · [Rooftops & Alleys: The Parkour Game Dual Pack Edition Nintendo Switch $19 (Was $58) @ JB Hi-Fi](https://www.ozbargain.com.au/node/988166)
 - 2026-12-09 · $53.10 · [[Perks, Switch 2, PS5] LEGO Batman: Legacy of The Dark Knight $53.10 + Delivery ($0 C&C/in Store) @ JB Hi-Fi](https://www.ozbargain.com.au/node/988109)
-- 2026-12-09 · $679.00 · [Nintendo Switch 2 Console $679 Delivered @ Kmart](https://www.ozbargain.com.au/node/988051)
-- 2026-12-09 · $17.10 · [[Perks, PS5, XSX] Borderlands 4 $17.10 + Delivery ($0 C&C) @ JB Hi-Fi](https://www.ozbargain.com.au/node/988038)
-- 2026-12-09 · price n/a · [[PC, Steam] Free - Escape Initiative, Farmer Pug Dash @ Steam](https://www.ozbargain.com.au/node/988035)
 
 ### Drinks
 
