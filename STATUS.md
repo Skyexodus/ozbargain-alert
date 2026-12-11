@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-11 04:39 (UTC)_
+_Last checked: 2026-12-11 21:28 (UTC)_
 
 ## Specific items
 
@@ -13,6 +13,7 @@ _Last checked: 2026-12-11 04:39 (UTC)_
 
 ### Whisky
 
+- 2026-12-11 · $125.00 · [Lagavulin 16yo 43% Single Malt Scotch Whisky 700ml $125 Express Delivered / C&C @ Liquorland (Excl. NT)](https://www.ozbargain.com.au/node/988540)
 - 2026-12-05 · $95.00 · [Aberlour 12yo Scotch Whisky 700ml $95 + Delivery ($0 C&C) @ BWS](https://www.ozbargain.com.au/node/987544)
 - 2026-11-28 · $99.00 · [Lark Distillery Classic Cask Export Australian Single Malt Whisky 500ml $99 (Was $200)](https://www.ozbargain.com.au/node/986186)
 - 2026-11-02 · $79.99 · [[Prime] Singleton of Dufftown 15 Years Old 40% Speyside Single Malt Scotch Whisky 700ml $79.99 Delivered @ Amazon AU (Excl. NT)](https://www.ozbargain.com.au/node/981362)
@@ -22,7 +23,6 @@ _Last checked: 2026-12-11 04:39 (UTC)_
 - 2026-10-20 · $40.00 · [Liquorland: Upsized 22% Cashback (Maximum $40 Cashback Per Order, Coupon Usage & Exclusions Apply) @ TopCashback](https://www.ozbargain.com.au/node/979629)
 - 2026-10-18 · $220.00 · [2x Aberlour A'Bunadh Single Malt Scotch Whisky 700ml $220 (Member's Price) Delivered/C&C @ Dan Murphy's](https://www.ozbargain.com.au/node/979394)
 - 2026-10-16 · $19.95 · [[QLD] 2 Free Tickets + $19.95 Admin Fee to Whiskymofo Brisbane 16 & 17 Oct at John Reid Pavilion @ Promotix](https://www.ozbargain.com.au/node/979190)
-- 2026-10-15 · $76.00 · [Dalwhinnie 15 Years Old Single Malt Scotch Whisky 700ml $76 + Delivery ($0 C&C) @ Liquorland via Coles Online (Exc QLD, TAS, NT)](https://www.ozbargain.com.au/node/979150)
 
 ### NAS
 
@@ -65,6 +65,7 @@ _Last checked: 2026-12-11 04:39 (UTC)_
 
 ### NBN (home)
 
+- 2026-12-12 · $200.00 · [Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $200 Electricity, $120 Gas, $150 Broadband @ TopCashback AU](https://www.ozbargain.com.au/node/988564)
 - 2026-12-07 · $40.00 · [nbn 25/10 $40/M, 500/50 $60/M, 750/50 $70/M, 1000/100 $80/M for 4-Months, eero 7 $0 After 18-Months (New Customers) @ Arctel](https://www.ozbargain.com.au/node/987817)
 - 2026-12-04 · $75.00 · [Switch to an Eligible 1st Energy nbn Plan and Get a $75 Digital Gift Card After 90 Days (New Customers) @ Finder](https://www.ozbargain.com.au/node/987395)
 - 2026-12-04 · $300.00 · [Optus: Stay Connected for 90 Days, Get $300 Cashback on 5G Internet, $250 NBN, $85 Postpaid Mobile (New Customers) @ ShopBack](https://www.ozbargain.com.au/node/987380)
@@ -74,20 +75,19 @@ _Last checked: 2026-12-11 04:39 (UTC)_
 - 2026-11-16 · $60.99 · [nbn FTTP/HFC 500/50 $60.99/Month for 6 Months ($92.99 Ongoing) + $100 Visa Gift Card (New Customers) @ Dodo via Finder](https://www.ozbargain.com.au/node/983386)
 - 2026-11-16 · $69.00 · [nbn FFTP/HFC: 500/50 $69/M, 1000/100 $99/M for 6 Months (New & Existing Upgrading Customers) @ Aussie Broadband](https://www.ozbargain.com.au/node/983280)
 - 2026-11-12 · $99.00 · [nbn FTTP or HFC 1000/100 $99/Month Ongoing (New Customers) @ Superloop](https://www.ozbargain.com.au/node/982829)
-- 2026-11-10 · $250.00 · [Join Optus nbn, Stay Connected for a Minimum of 90 Days & Get $250 Cashback (Includes BYO Plans, New Optus Customers) @ ShopBack](https://www.ozbargain.com.au/node/982343)
 
 ### Games
 
+- 2026-12-12 · $9.98 · [[Switch] Phoenix Wright: Ace Attorney Trilogy $9.98 @ Nintendo eShop](https://www.ozbargain.com.au/node/988572)
+- 2026-12-12 · $12.00 · [[Switch] Untitled Goose Game $12, Thank Goodness You're Here! $14.99, Bundle $23.99 @ Nintendo eShop](https://www.ozbargain.com.au/node/988569)
+- 2026-12-11 · price n/a · [[iOS] Free: Hold the Front: Tower Defense Full Version (Was A$4.99) via Code LIGNE2026 @ Apple App Store](https://www.ozbargain.com.au/node/988538)
+- 2026-12-11 · $19.00 · [[Pre-Order, Switch 2, PS5, XSX] Spyro: A Realm Beyond $19 With Trade-In of 2 Select Games @ EB Games](https://www.ozbargain.com.au/node/988518)
 - 2026-12-11 · price n/a · [[Switch, Switch 2] Free - Shiny Yveltal for Pokémon Legends: Z-A and Furniture for Pokémon Pokopia via in-Game Mystery Gift](https://www.ozbargain.com.au/node/988427)
 - 2026-12-10 · $148.00 · [Logitech G522 Lightspeed Wireless Gaming Headset - Black $148 (RRP $299.25) Delivered @ Amazon AU](https://www.ozbargain.com.au/node/988326)
 - 2026-12-10 · $158.68 · [Japanese ONE PIECE Card Game Premium Card Collection ONE PIECE DAY'25 ~A$158.68 + A$22 Shipping (~A$181 Delivered) @ MintBoon](https://www.ozbargain.com.au/node/988323)
 - 2026-12-10 · $3.99 · [[Switch] Astroneer $3.99 @ Nintendo eShop](https://www.ozbargain.com.au/node/988316)
 - 2026-12-10 · $55.97 · [007 First Light (Deluxe Edition) $55.97 (50% off) @ Steam](https://www.ozbargain.com.au/node/988238)
 - 2026-12-10 · $0.00 · [[PC] Passage Zero & Fainted Memories: The Third Line $0 @ itch.io](https://www.ozbargain.com.au/node/988237)
-- 2026-12-10 · $10.97 · [[Steam, Windows, MacOS, Linux] Hollow Knight $10.97 (50% off) / Hollow Knight: Silksong $22.12 (25% off) @ Steam](https://www.ozbargain.com.au/node/988236)
-- 2026-12-10 · price n/a · [[PC, Steam] Free - Call of Juarez: Gunslinger @ Steam](https://www.ozbargain.com.au/node/988234)
-- 2026-12-10 · price n/a · [[SUBS, PS Plus, PS4, PS5] PS+ Extra/Deluxe Dec: Astro Bot, Mass Effect LE, Dynasty Warriors: Origins + More @ PlayStation](https://www.ozbargain.com.au/node/988232)
-- 2026-12-09 · $19.00 · [Rooftops & Alleys: The Parkour Game Dual Pack Edition Nintendo Switch $19 (Was $58) @ JB Hi-Fi](https://www.ozbargain.com.au/node/988166)
 
 ### Drinks
 
@@ -114,6 +114,7 @@ _Last checked: 2026-12-11 04:39 (UTC)_
 
 ### Electricity
 
+- 2026-12-12 · $200.00 · [Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $200 Electricity, $120 Gas, $150 Broadband @ TopCashback AU](https://www.ozbargain.com.au/node/988564)
 - 2026-12-07 · $200.00 · [[VIC] $200 Electricity + $200 Gas Bill Credits for New and Moving VIC Customers @ EnergyAustralia](https://www.ozbargain.com.au/node/987833)
 - 2026-11-26 · $120.00 · [[NSW, VIC, QLD, SA] Refer Friend to OVO Energy Plan & Get $120 Bill Credits (Paid over 12 Months) @ OVO Energy](https://www.ozbargain.com.au/node/985760)
 - 2026-11-24 · $250.00 · [Momentum Energy Switch: up to $1,050 eGift Cards ($250 Resi Elec, $200 Resi Gas VIC, $350 SME Elec, $250 SME Gas) @ Econnex](https://www.ozbargain.com.au/node/985207)
@@ -123,7 +124,6 @@ _Last checked: 2026-12-11 04:39 (UTC)_
 - 2026-11-13 · $0.00 · [[VIC] Black Friday: Free 8kW Inverter Upgrade with 24.5kWh Home Battery, $0 Hardware + $1,800 Standard Install @ Fig Energy](https://www.ozbargain.com.au/node/982865)
 - 2026-11-13 · $300.00 · [Switch SME Electricity to Origin Energy and get a $300 Gift Card @ Econnex](https://www.ozbargain.com.au/node/982851)
 - 2026-11-08 · $150.00 · [[NSW, QLD, VIC] AGL $150 Bill Credits Per Fuel with Smart Saver Plan (90 Days) + $200 Prepaid GC (30 Days) @ Westpac Rewards](https://www.ozbargain.com.au/node/982084)
-- 2026-11-07 · $225.00 · [Switch to Momentum Energy, Stay 30 Days for eGift Cards: $225 for Residential Electricity, $150 for Residential Gas @ Econnex](https://www.ozbargain.com.au/node/982065)
 
 ### Wine fridge
 
