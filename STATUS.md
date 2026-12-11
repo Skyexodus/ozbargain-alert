@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-10 11:27 (UTC)_
+_Last checked: 2026-12-11 04:39 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-10 11:27 (UTC)_
 
 ### Games
 
+- 2026-12-11 · price n/a · [[Switch, Switch 2] Free - Shiny Yveltal for Pokémon Legends: Z-A and Furniture for Pokémon Pokopia via in-Game Mystery Gift](https://www.ozbargain.com.au/node/988427)
 - 2026-12-10 · $148.00 · [Logitech G522 Lightspeed Wireless Gaming Headset - Black $148 (RRP $299.25) Delivered @ Amazon AU](https://www.ozbargain.com.au/node/988326)
 - 2026-12-10 · $158.68 · [Japanese ONE PIECE Card Game Premium Card Collection ONE PIECE DAY'25 ~A$158.68 + A$22 Shipping (~A$181 Delivered) @ MintBoon](https://www.ozbargain.com.au/node/988323)
 - 2026-12-10 · $3.99 · [[Switch] Astroneer $3.99 @ Nintendo eShop](https://www.ozbargain.com.au/node/988316)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-10 11:27 (UTC)_
 - 2026-12-10 · price n/a · [[PC, Steam] Free - Call of Juarez: Gunslinger @ Steam](https://www.ozbargain.com.au/node/988234)
 - 2026-12-10 · price n/a · [[SUBS, PS Plus, PS4, PS5] PS+ Extra/Deluxe Dec: Astro Bot, Mass Effect LE, Dynasty Warriors: Origins + More @ PlayStation](https://www.ozbargain.com.au/node/988232)
 - 2026-12-09 · $19.00 · [Rooftops & Alleys: The Parkour Game Dual Pack Edition Nintendo Switch $19 (Was $58) @ JB Hi-Fi](https://www.ozbargain.com.au/node/988166)
-- 2026-12-09 · $53.10 · [[Perks, Switch 2, PS5] LEGO Batman: Legacy of The Dark Knight $53.10 + Delivery ($0 C&C/in Store) @ JB Hi-Fi](https://www.ozbargain.com.au/node/988109)
 
 ### Drinks
 
