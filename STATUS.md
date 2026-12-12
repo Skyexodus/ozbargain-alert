@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-11 21:28 (UTC)_
+_Last checked: 2026-12-12 11:26 (UTC)_
 
 ## Specific items
 
@@ -13,6 +13,7 @@ _Last checked: 2026-12-11 21:28 (UTC)_
 
 ### Whisky
 
+- 2026-12-12 · $209.99 · [Johnnie Walker Blue Label Whisky 700ml $209.99 + Shipping ($0 to Metro) @ Kent Street Cellars](https://www.ozbargain.com.au/node/988598)
 - 2026-12-11 · $125.00 · [Lagavulin 16yo 43% Single Malt Scotch Whisky 700ml $125 Express Delivered / C&C @ Liquorland (Excl. NT)](https://www.ozbargain.com.au/node/988540)
 - 2026-12-05 · $95.00 · [Aberlour 12yo Scotch Whisky 700ml $95 + Delivery ($0 C&C) @ BWS](https://www.ozbargain.com.au/node/987544)
 - 2026-11-28 · $99.00 · [Lark Distillery Classic Cask Export Australian Single Malt Whisky 500ml $99 (Was $200)](https://www.ozbargain.com.au/node/986186)
@@ -22,7 +23,6 @@ _Last checked: 2026-12-11 21:28 (UTC)_
 - 2026-10-23 · $79.99 · [Archie Rose Single Malt Whisky $79.99 @ ALDI (Excl. QLD, SA)](https://www.ozbargain.com.au/node/980115)
 - 2026-10-20 · $40.00 · [Liquorland: Upsized 22% Cashback (Maximum $40 Cashback Per Order, Coupon Usage & Exclusions Apply) @ TopCashback](https://www.ozbargain.com.au/node/979629)
 - 2026-10-18 · $220.00 · [2x Aberlour A'Bunadh Single Malt Scotch Whisky 700ml $220 (Member's Price) Delivered/C&C @ Dan Murphy's](https://www.ozbargain.com.au/node/979394)
-- 2026-10-16 · $19.95 · [[QLD] 2 Free Tickets + $19.95 Admin Fee to Whiskymofo Brisbane 16 & 17 Oct at John Reid Pavilion @ Promotix](https://www.ozbargain.com.au/node/979190)
 
 ### NAS
 
@@ -52,6 +52,7 @@ _Last checked: 2026-12-11 21:28 (UTC)_
 
 ### SSD
 
+- 2026-12-12 · $149.00 · [Lexar LNS100 1TB 2.5” SATA III SSD $149 + Delivery ($0 C&C) @ Centre Com & Scorptec](https://www.ozbargain.com.au/node/988620)
 - 2026-12-10 · $4,099.00 · [Gaming PC: AMD 9800X3D, RTX 5070 Ti ProArt, B850M, 32GB C28 RAM, 1TB SSD, 850W Gold PSU $4099 + Del ($0 SYD C&C) @ UMKLOGIX](https://www.ozbargain.com.au/node/988342)
 - 2026-12-09 · $4,299.00 · [Apple MacBook Pro 14.2-Inch Proled XDR M5 Pro 24GB RAM 1TB SSD $4299.00 (RRP $4599) Delivered @ IITSUPPORT](https://www.ozbargain.com.au/node/988031)
 - 2026-12-07 · $15.67 · [[Business] Orico M.2 NVMe SSD Enclosure $15.67 + Delivery ($0 Prime/$59 Spend) @ ORICO via Amazon AU](https://www.ozbargain.com.au/node/987753)
@@ -61,7 +62,6 @@ _Last checked: 2026-12-11 21:28 (UTC)_
 - 2026-12-01 · $383.99 · [Fanxiang S101Q 4TB 2.5" SATA III SSD $383.99 Delivered @ fanxiang-online-store (eBay)](https://www.ozbargain.com.au/node/986895)
 - 2026-12-01 · $111.99 · [Fanxiang SSD 1TB M.2 2280 Sata SSD 550MB $111.99 + Delivery ($0 to Most Areas) @ Fanxiang-Official-Store eBay](https://www.ozbargain.com.au/node/986883)
 - 2026-11-29 · $369.00 · [Team 2TB MP44Q M.2 2280 NVMe PCIe 4.0 SSD $369 + Delivery ($0 C&C) @ MSY](https://www.ozbargain.com.au/node/986378)
-- 2026-11-29 · $399.00 · [Lexar NM990 2TB PCIe Gen 5 14000MB/s - $399 + Shipping @ Shopping Express](https://www.ozbargain.com.au/node/986357)
 
 ### NBN (home)
 
@@ -78,16 +78,16 @@ _Last checked: 2026-12-11 21:28 (UTC)_
 
 ### Games
 
+- 2026-12-12 · $47.16 · [[PC, Steam] Assetto Corsa EVO $47.16 @ Steam](https://www.ozbargain.com.au/node/988633)
+- 2026-12-12 · price n/a · [Shift Code for All Borderlands Franchise Games - 5 Golden/Skeleton Keys @ Gearbox Software](https://www.ozbargain.com.au/node/988601)
+- 2026-12-12 · $17.99 · [[PC] Final Fantasy X/X-2 $17.99, XII: The Zodiac Age $17.65, World of Final Fantasy $18.19 & More - Up to 70% off @ GOG](https://www.ozbargain.com.au/node/988593)
+- 2026-12-12 · $9.98 · [[PC, Steam] Phoenix Wright: Ace Attorney Trilogy $9.98 @ Steam](https://www.ozbargain.com.au/node/988588)
 - 2026-12-12 · $9.98 · [[Switch] Phoenix Wright: Ace Attorney Trilogy $9.98 @ Nintendo eShop](https://www.ozbargain.com.au/node/988572)
 - 2026-12-12 · $12.00 · [[Switch] Untitled Goose Game $12, Thank Goodness You're Here! $14.99, Bundle $23.99 @ Nintendo eShop](https://www.ozbargain.com.au/node/988569)
 - 2026-12-11 · price n/a · [[iOS] Free: Hold the Front: Tower Defense Full Version (Was A$4.99) via Code LIGNE2026 @ Apple App Store](https://www.ozbargain.com.au/node/988538)
 - 2026-12-11 · $19.00 · [[Pre-Order, Switch 2, PS5, XSX] Spyro: A Realm Beyond $19 With Trade-In of 2 Select Games @ EB Games](https://www.ozbargain.com.au/node/988518)
 - 2026-12-11 · price n/a · [[Switch, Switch 2] Free - Shiny Yveltal for Pokémon Legends: Z-A and Furniture for Pokémon Pokopia via in-Game Mystery Gift](https://www.ozbargain.com.au/node/988427)
 - 2026-12-10 · $148.00 · [Logitech G522 Lightspeed Wireless Gaming Headset - Black $148 (RRP $299.25) Delivered @ Amazon AU](https://www.ozbargain.com.au/node/988326)
-- 2026-12-10 · $158.68 · [Japanese ONE PIECE Card Game Premium Card Collection ONE PIECE DAY'25 ~A$158.68 + A$22 Shipping (~A$181 Delivered) @ MintBoon](https://www.ozbargain.com.au/node/988323)
-- 2026-12-10 · $3.99 · [[Switch] Astroneer $3.99 @ Nintendo eShop](https://www.ozbargain.com.au/node/988316)
-- 2026-12-10 · $55.97 · [007 First Light (Deluxe Edition) $55.97 (50% off) @ Steam](https://www.ozbargain.com.au/node/988238)
-- 2026-12-10 · $0.00 · [[PC] Passage Zero & Fainted Memories: The Third Line $0 @ itch.io](https://www.ozbargain.com.au/node/988237)
 
 ### Drinks
 
