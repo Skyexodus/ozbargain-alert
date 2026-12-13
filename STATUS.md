@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-13 03:11 (UTC)_
+_Last checked: 2026-12-13 18:00 (UTC)_
 
 ## Specific items
 
@@ -78,16 +78,16 @@ _Last checked: 2026-12-13 03:11 (UTC)_
 
 ### Games
 
+- 2026-12-13 · $1.00 · [Xbox Game Pass Ultimate 14-Day Trial for $1 (Ongoing $25.95/Month) @ Xbox](https://www.ozbargain.com.au/node/988758)
+- 2026-12-13 · $70.00 · [Xbox Wireless Controller $70 White/Black, $75 Red/Green/Blue/Pink Delivered @ Microsoft Store](https://www.ozbargain.com.au/node/988753)
+- 2026-12-13 · price n/a · [[PC, Mac, PS5, XSX] Path of Exile 2 (1.0 Full Release) - Now Free to Play @ Path of Exile / Steam / Epic / Consoles](https://www.ozbargain.com.au/node/988748)
+- 2026-12-13 · $10.30 · [[PC, Steam] Remnant II Ultimate Edition $10.30 @ Steam](https://www.ozbargain.com.au/node/988744)
+- 2026-12-13 · price n/a · [[iOS] Free: Tank Battle: Phantom Column Full Version (Was $4.99) @ Apple App Store](https://www.ozbargain.com.au/node/988738)
 - 2026-12-13 · $7.92 · [[PC, Steam] Dying Light 2 Stay Human: Reloaded Edition for $7.92 @ Green Man Gaming](https://www.ozbargain.com.au/node/988713)
 - 2026-12-13 · $79.00 · [PlayStation DualSense Wireless Controller - Cosmic Red $79 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/988708)
 - 2026-12-13 · $8.99 · [[Android, iOS] Balatro $8.99 @ Google Play & Apple App Store](https://www.ozbargain.com.au/node/988706)
 - 2026-12-13 · $103.00 · [Slay The Spire (Board Game) $103, SETI $78, Lost Ruins of Arnak $78, Rebirth $71 + Delivery ($0 C&C) @ EB Games](https://www.ozbargain.com.au/node/988688)
 - 2026-12-12 · $47.16 · [[PC, Steam] Assetto Corsa EVO $47.16 @ Steam](https://www.ozbargain.com.au/node/988633)
-- 2026-12-12 · price n/a · [Shift Code for All Borderlands Franchise Games - 5 Golden/Skeleton Keys @ Gearbox Software](https://www.ozbargain.com.au/node/988601)
-- 2026-12-12 · $17.99 · [[PC] Final Fantasy X/X-2 $17.99, XII: The Zodiac Age $17.65, World of Final Fantasy $18.19 & More - Up to 70% off @ GOG](https://www.ozbargain.com.au/node/988593)
-- 2026-12-12 · $9.98 · [[PC, Steam] Phoenix Wright: Ace Attorney Trilogy $9.98 @ Steam](https://www.ozbargain.com.au/node/988588)
-- 2026-12-12 · $9.98 · [[Switch] Phoenix Wright: Ace Attorney Trilogy $9.98 @ Nintendo eShop](https://www.ozbargain.com.au/node/988572)
-- 2026-12-12 · $12.00 · [[Switch] Untitled Goose Game $12, Thank Goodness You're Here! $14.99, Bundle $23.99 @ Nintendo eShop](https://www.ozbargain.com.au/node/988569)
 
 ### Drinks
 
