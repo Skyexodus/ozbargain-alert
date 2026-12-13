@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-12 11:26 (UTC)_
+_Last checked: 2026-12-13 03:11 (UTC)_
 
 ## Specific items
 
@@ -52,6 +52,7 @@ _Last checked: 2026-12-12 11:26 (UTC)_
 
 ### SSD
 
+- 2026-12-13 · $179.00 · [Gigabyte 1TB NVME M.2 SSD (G440E1TB) $179 + Delivery / (Free C&C) @ JW Computers](https://www.ozbargain.com.au/node/988697)
 - 2026-12-12 · $149.00 · [Lexar LNS100 1TB 2.5” SATA III SSD $149 + Delivery ($0 C&C) @ Centre Com & Scorptec](https://www.ozbargain.com.au/node/988620)
 - 2026-12-10 · $4,099.00 · [Gaming PC: AMD 9800X3D, RTX 5070 Ti ProArt, B850M, 32GB C28 RAM, 1TB SSD, 850W Gold PSU $4099 + Del ($0 SYD C&C) @ UMKLOGIX](https://www.ozbargain.com.au/node/988342)
 - 2026-12-09 · $4,299.00 · [Apple MacBook Pro 14.2-Inch Proled XDR M5 Pro 24GB RAM 1TB SSD $4299.00 (RRP $4599) Delivered @ IITSUPPORT](https://www.ozbargain.com.au/node/988031)
@@ -61,7 +62,6 @@ _Last checked: 2026-12-12 11:26 (UTC)_
 - 2026-12-04 · $779.00 · [[Refurb] Dell Precision 5560 15.6" i7 11-8000h Gen 32GB 512GB SSD RTX A2000 Win 11 Pro - $779 Delivered @ Revivo Tech](https://www.ozbargain.com.au/node/987434)
 - 2026-12-01 · $383.99 · [Fanxiang S101Q 4TB 2.5" SATA III SSD $383.99 Delivered @ fanxiang-online-store (eBay)](https://www.ozbargain.com.au/node/986895)
 - 2026-12-01 · $111.99 · [Fanxiang SSD 1TB M.2 2280 Sata SSD 550MB $111.99 + Delivery ($0 to Most Areas) @ Fanxiang-Official-Store eBay](https://www.ozbargain.com.au/node/986883)
-- 2026-11-29 · $369.00 · [Team 2TB MP44Q M.2 2280 NVMe PCIe 4.0 SSD $369 + Delivery ($0 C&C) @ MSY](https://www.ozbargain.com.au/node/986378)
 
 ### NBN (home)
 
@@ -78,16 +78,16 @@ _Last checked: 2026-12-12 11:26 (UTC)_
 
 ### Games
 
+- 2026-12-13 · $7.92 · [[PC, Steam] Dying Light 2 Stay Human: Reloaded Edition for $7.92 @ Green Man Gaming](https://www.ozbargain.com.au/node/988713)
+- 2026-12-13 · $79.00 · [PlayStation DualSense Wireless Controller - Cosmic Red $79 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/988708)
+- 2026-12-13 · $8.99 · [[Android, iOS] Balatro $8.99 @ Google Play & Apple App Store](https://www.ozbargain.com.au/node/988706)
+- 2026-12-13 · $103.00 · [Slay The Spire (Board Game) $103, SETI $78, Lost Ruins of Arnak $78, Rebirth $71 + Delivery ($0 C&C) @ EB Games](https://www.ozbargain.com.au/node/988688)
 - 2026-12-12 · $47.16 · [[PC, Steam] Assetto Corsa EVO $47.16 @ Steam](https://www.ozbargain.com.au/node/988633)
 - 2026-12-12 · price n/a · [Shift Code for All Borderlands Franchise Games - 5 Golden/Skeleton Keys @ Gearbox Software](https://www.ozbargain.com.au/node/988601)
 - 2026-12-12 · $17.99 · [[PC] Final Fantasy X/X-2 $17.99, XII: The Zodiac Age $17.65, World of Final Fantasy $18.19 & More - Up to 70% off @ GOG](https://www.ozbargain.com.au/node/988593)
 - 2026-12-12 · $9.98 · [[PC, Steam] Phoenix Wright: Ace Attorney Trilogy $9.98 @ Steam](https://www.ozbargain.com.au/node/988588)
 - 2026-12-12 · $9.98 · [[Switch] Phoenix Wright: Ace Attorney Trilogy $9.98 @ Nintendo eShop](https://www.ozbargain.com.au/node/988572)
 - 2026-12-12 · $12.00 · [[Switch] Untitled Goose Game $12, Thank Goodness You're Here! $14.99, Bundle $23.99 @ Nintendo eShop](https://www.ozbargain.com.au/node/988569)
-- 2026-12-11 · price n/a · [[iOS] Free: Hold the Front: Tower Defense Full Version (Was A$4.99) via Code LIGNE2026 @ Apple App Store](https://www.ozbargain.com.au/node/988538)
-- 2026-12-11 · $19.00 · [[Pre-Order, Switch 2, PS5, XSX] Spyro: A Realm Beyond $19 With Trade-In of 2 Select Games @ EB Games](https://www.ozbargain.com.au/node/988518)
-- 2026-12-11 · price n/a · [[Switch, Switch 2] Free - Shiny Yveltal for Pokémon Legends: Z-A and Furniture for Pokémon Pokopia via in-Game Mystery Gift](https://www.ozbargain.com.au/node/988427)
-- 2026-12-10 · $148.00 · [Logitech G522 Lightspeed Wireless Gaming Headset - Black $148 (RRP $299.25) Delivered @ Amazon AU](https://www.ozbargain.com.au/node/988326)
 
 ### Drinks
 
