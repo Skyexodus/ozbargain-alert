@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-13 18:00 (UTC)_
+_Last checked: 2026-12-14 07:46 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,8 @@ _Last checked: 2026-12-13 18:00 (UTC)_
 
 ### Games
 
+- 2026-12-14 · $24.97 · [[PC, Steam] Barotrauma $24.97 (50% off) @ Steam](https://www.ozbargain.com.au/node/988871)
+- 2026-12-14 · $82.50 · [Mad Catz S.T.R.I.K.E. 4 Mechanical Keyboard (Cherry MX Red) + Free E.S. PRO+ Gaming Earbuds $82.50 + Delivery @ Verbatim](https://www.ozbargain.com.au/node/988870)
 - 2026-12-13 · $1.00 · [Xbox Game Pass Ultimate 14-Day Trial for $1 (Ongoing $25.95/Month) @ Xbox](https://www.ozbargain.com.au/node/988758)
 - 2026-12-13 · $70.00 · [Xbox Wireless Controller $70 White/Black, $75 Red/Green/Blue/Pink Delivered @ Microsoft Store](https://www.ozbargain.com.au/node/988753)
 - 2026-12-13 · price n/a · [[PC, Mac, PS5, XSX] Path of Exile 2 (1.0 Full Release) - Now Free to Play @ Path of Exile / Steam / Epic / Consoles](https://www.ozbargain.com.au/node/988748)
@@ -86,11 +88,11 @@ _Last checked: 2026-12-13 18:00 (UTC)_
 - 2026-12-13 · $7.92 · [[PC, Steam] Dying Light 2 Stay Human: Reloaded Edition for $7.92 @ Green Man Gaming](https://www.ozbargain.com.au/node/988713)
 - 2026-12-13 · $79.00 · [PlayStation DualSense Wireless Controller - Cosmic Red $79 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/988708)
 - 2026-12-13 · $8.99 · [[Android, iOS] Balatro $8.99 @ Google Play & Apple App Store](https://www.ozbargain.com.au/node/988706)
-- 2026-12-13 · $103.00 · [Slay The Spire (Board Game) $103, SETI $78, Lost Ruins of Arnak $78, Rebirth $71 + Delivery ($0 C&C) @ EB Games](https://www.ozbargain.com.au/node/988688)
-- 2026-12-12 · $47.16 · [[PC, Steam] Assetto Corsa EVO $47.16 @ Steam](https://www.ozbargain.com.au/node/988633)
 
 ### Drinks
 
+- 2026-12-14 · $15.00 · [½ Price: Cobram Estate Ultra-Premium Olive Oil 500mL $15.00 at Coles + 82 More](https://www.ozbargain.com.au/node/988877)
+- 2026-12-14 · price n/a · [[Prime, DashPass] 40% off One Quarter Chicken Combo + Service Fee @ Red Rooster via DoorDash](https://www.ozbargain.com.au/node/988869)
 - 2026-12-08 · $0.99 · [Aldi Brand 1.25L Soft Drinks $0.99 (Cola, Lemonade, Lemon, Orange, Soda Water, Tonic Water) @ ALDI](https://www.ozbargain.com.au/node/988004)
 - 2026-12-07 · $8.75 · [½ Price: Monster Energy Drink 4x500mL $8.75 at Woolworths + 198 More @ Coles and Woolworths](https://www.ozbargain.com.au/node/987799)
 - 2026-11-30 · $12.50 · [½ Price: Cobram Estate Extra Virgin Olive Oil 750mL $12.50 at Coles + 197 More @ Coles and Woolworths](https://www.ozbargain.com.au/node/986633)
@@ -99,8 +101,6 @@ _Last checked: 2026-12-13 18:00 (UTC)_
 - 2026-11-17 · $57.50 · [Monster Energy Drink Juice Bad Apple 24x 500ml $57.50 ($54.62 Sub & Save) + Delivery ($0 Prime/ $59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/983762)
 - 2026-11-16 · $2.85 · [½ Price: Philadelphia Cream Cheese Block 250g $2.85 @ Coles + 239 More @ Coles and Woolworths](https://www.ozbargain.com.au/node/983415)
 - 2026-11-14 · $4.00 · [[VIC] 2x Cheeseburgers, Small Drink & Chips for $4 @ McDonald's Ringwood/Croydon/Kilsyth/Bayswater/Boronia/Wantirna/Mooroolbark](https://www.ozbargain.com.au/node/983173)
-- 2026-11-10 · $26.00 · [Pepsi Max, Sunkist, Solo, Schweppes Lemonade 30x 375ml Cans $26 ($24.70 Sub & Save) + Del ($0 with Prime/ $59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/982421)
-- 2026-11-09 · $2.60 · [½ Price: Heinz Ketchup or Barbeque Sauce 500mL $2.60, Sirena Tuna & Beans 170g $2.35 @ Coles + 215 More @ Coles and Woolworths](https://www.ozbargain.com.au/node/982256)
 
 ### Students
 

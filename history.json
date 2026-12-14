@@ -535,6 +535,20 @@
   "Games": {
     "deals": [
       {
+        "title": "[PC, Steam] Barotrauma $24.97 (50% off) @ Steam",
+        "link": "https://www.ozbargain.com.au/node/988871",
+        "price": 24.97,
+        "date": "2026-12-14",
+        "image": "https://files.ozbargain.com.au/n/71/988871l.jpg?h=531f894b"
+      },
+      {
+        "title": "Mad Catz S.T.R.I.K.E. 4 Mechanical Keyboard (Cherry MX Red) + Free E.S. PRO+ Gaming Earbuds $82.50 + Delivery @ Verbatim",
+        "link": "https://www.ozbargain.com.au/node/988870",
+        "price": 82.5,
+        "date": "2026-12-14",
+        "image": "https://files.ozbargain.com.au/n/70/988870l.jpg?h=53de65f5"
+      },
+      {
         "title": "Xbox Game Pass Ultimate 14-Day Trial for $1 (Ongoing $25.95/Month) @ Xbox",
         "link": "https://www.ozbargain.com.au/node/988758",
         "price": 1.0,
@@ -624,25 +638,25 @@
         "price": 9.98,
         "date": "2026-12-12",
         "image": "https://files.ozbargain.com.au/n/88/988588l.jpg?h=4cfa5ae5"
-      },
-      {
-        "title": "[Switch] Phoenix Wright: Ace Attorney Trilogy $9.98 @ Nintendo eShop",
-        "link": "https://www.ozbargain.com.au/node/988572",
-        "price": 9.98,
-        "date": "2026-12-12",
-        "image": "https://files.ozbargain.com.au/n/72/988572l.jpg?h=d56ebe31"
-      },
-      {
-        "title": "[Switch] Untitled Goose Game $12, Thank Goodness You're Here! $14.99, Bundle $23.99 @ Nintendo eShop",
-        "link": "https://www.ozbargain.com.au/node/988569",
-        "price": 12.0,
-        "date": "2026-12-12",
-        "image": "https://files.ozbargain.com.au/n/69/988569l.jpg?h=a55ea72b"
       }
     ]
   },
   "Drinks": {
     "deals": [
+      {
+        "title": "½ Price: Cobram Estate Ultra-Premium Olive Oil 500mL $15.00 at Coles + 82 More",
+        "link": "https://www.ozbargain.com.au/node/988877",
+        "price": 15.0,
+        "date": "2026-12-14",
+        "image": null
+      },
+      {
+        "title": "[Prime, DashPass] 40% off One Quarter Chicken Combo + Service Fee @ Red Rooster via DoorDash",
+        "link": "https://www.ozbargain.com.au/node/988869",
+        "price": null,
+        "date": "2026-12-14",
+        "image": "https://files.ozbargain.com.au/n/69/988869l.jpg?h=b89d515e"
+      },
       {
         "title": "Aldi Brand 1.25L Soft Drinks $0.99 (Cola, Lemonade, Lemon, Orange, Soda Water, Tonic Water) @ ALDI",
         "link": "https://www.ozbargain.com.au/node/988004",
@@ -733,20 +747,6 @@
         "price": 1.0,
         "date": "2026-11-06",
         "image": "https://files.ozbargain.com.au/n/27/981827l.jpg?h=83dcaaf9"
-      },
-      {
-        "title": "Faction Labs Ultra Loaded Sample Pack $0 + $9.95 Shipping (Valued at $79.95) @ Faction Labs",
-        "link": "https://www.ozbargain.com.au/node/981765",
-        "price": 0.0,
-        "date": "2026-11-05",
-        "image": "https://files.ozbargain.com.au/n/65/981765l.jpg?h=2ee26cfe"
-      },
-      {
-        "title": "Pepsi Max, Sunkist or Solo Zero Sugar, Mountain Dew 24x 375ml Cans - 2 for $45 ($41.04 Subscribe & Save) Delivered @ Amazon AU",
-        "link": "https://www.ozbargain.com.au/node/981681",
-        "price": 45.0,
-        "date": "2026-11-05",
-        "image": "https://files.ozbargain.com.au/n/81/981681l.jpg?h=921f1a85"
       }
     ]
   },
