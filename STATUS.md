@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-14 07:46 (UTC)_
+_Last checked: 2026-12-15 04:06 (UTC)_
 
 ## Specific items
 
@@ -52,6 +52,9 @@ _Last checked: 2026-12-14 07:46 (UTC)_
 
 ### SSD
 
+- 2026-12-15 · $1,699.00 · [Gaming PC: Ryzen 5 9600X, RTX 5060 Ti 8GB, 16GB RAM, 1TB SSD $1699 + Free RiTONA Hoodie & Stand + $40 Del (VIC C&C) @ Radium PCs](https://www.ozbargain.com.au/node/988988)
+- 2026-12-15 · $745.00 · [HP All-in-One Desktop PC: AMD Ryzen AI 7 350, 8GB RAM, 512GB SSD, 27" FHD IPS Display $745 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/988982)
+- 2026-12-15 · $239.00 · [[Used] Toshiba Portege X30–Intel Core i7-8550U, 16GB RAM, 256GB SSD, FHD Touchscreen, Win11 $239 Delivered and More @Corporatepc](https://www.ozbargain.com.au/node/988970)
 - 2026-12-13 · $179.00 · [Gigabyte 1TB NVME M.2 SSD (G440E1TB) $179 + Delivery / (Free C&C) @ JW Computers](https://www.ozbargain.com.au/node/988697)
 - 2026-12-12 · $149.00 · [Lexar LNS100 1TB 2.5” SATA III SSD $149 + Delivery ($0 C&C) @ Centre Com & Scorptec](https://www.ozbargain.com.au/node/988620)
 - 2026-12-10 · $4,099.00 · [Gaming PC: AMD 9800X3D, RTX 5070 Ti ProArt, B850M, 32GB C28 RAM, 1TB SSD, 850W Gold PSU $4099 + Del ($0 SYD C&C) @ UMKLOGIX](https://www.ozbargain.com.au/node/988342)
@@ -59,9 +62,6 @@ _Last checked: 2026-12-14 07:46 (UTC)_
 - 2026-12-07 · $15.67 · [[Business] Orico M.2 NVMe SSD Enclosure $15.67 + Delivery ($0 Prime/$59 Spend) @ ORICO via Amazon AU](https://www.ozbargain.com.au/node/987753)
 - 2026-12-07 · $551.99 · [Fanxiang 4TB M.2 NVMe PCIe 4.0 SSD $551.99 Delivered @ Fanxiang-Official-Store via eBay](https://www.ozbargain.com.au/node/987739)
 - 2026-12-06 · $1,349.00 · [[Refurb] (B-Grade) Apple MacBook Pro 14" M2 Pro (2023), 32GB RAM, 512GB SSD $1349 Delivered @ Australian Computer Traders](https://www.ozbargain.com.au/node/987644)
-- 2026-12-04 · $779.00 · [[Refurb] Dell Precision 5560 15.6" i7 11-8000h Gen 32GB 512GB SSD RTX A2000 Win 11 Pro - $779 Delivered @ Revivo Tech](https://www.ozbargain.com.au/node/987434)
-- 2026-12-01 · $383.99 · [Fanxiang S101Q 4TB 2.5" SATA III SSD $383.99 Delivered @ fanxiang-online-store (eBay)](https://www.ozbargain.com.au/node/986895)
-- 2026-12-01 · $111.99 · [Fanxiang SSD 1TB M.2 2280 Sata SSD 550MB $111.99 + Delivery ($0 to Most Areas) @ Fanxiang-Official-Store eBay](https://www.ozbargain.com.au/node/986883)
 
 ### NBN (home)
 
@@ -78,6 +78,8 @@ _Last checked: 2026-12-14 07:46 (UTC)_
 
 ### Games
 
+- 2026-12-15 · $49.30 · [[Switch 2] Sonic Racing: CrossWorlds $49.30 + Delivery ($0 Prime/$59 Spend) @ Amazon US via AU](https://www.ozbargain.com.au/node/989000)
+- 2026-12-15 · $53.97 · [[PS5] Resident Evil Requiem $53.97 @ PlayStation Store](https://www.ozbargain.com.au/node/988993)
 - 2026-12-14 · $24.97 · [[PC, Steam] Barotrauma $24.97 (50% off) @ Steam](https://www.ozbargain.com.au/node/988871)
 - 2026-12-14 · $82.50 · [Mad Catz S.T.R.I.K.E. 4 Mechanical Keyboard (Cherry MX Red) + Free E.S. PRO+ Gaming Earbuds $82.50 + Delivery @ Verbatim](https://www.ozbargain.com.au/node/988870)
 - 2026-12-13 · $1.00 · [Xbox Game Pass Ultimate 14-Day Trial for $1 (Ongoing $25.95/Month) @ Xbox](https://www.ozbargain.com.au/node/988758)
@@ -86,8 +88,6 @@ _Last checked: 2026-12-14 07:46 (UTC)_
 - 2026-12-13 · $10.30 · [[PC, Steam] Remnant II Ultimate Edition $10.30 @ Steam](https://www.ozbargain.com.au/node/988744)
 - 2026-12-13 · price n/a · [[iOS] Free: Tank Battle: Phantom Column Full Version (Was $4.99) @ Apple App Store](https://www.ozbargain.com.au/node/988738)
 - 2026-12-13 · $7.92 · [[PC, Steam] Dying Light 2 Stay Human: Reloaded Edition for $7.92 @ Green Man Gaming](https://www.ozbargain.com.au/node/988713)
-- 2026-12-13 · $79.00 · [PlayStation DualSense Wireless Controller - Cosmic Red $79 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/988708)
-- 2026-12-13 · $8.99 · [[Android, iOS] Balatro $8.99 @ Google Play & Apple App Store](https://www.ozbargain.com.au/node/988706)
 
 ### Drinks
 

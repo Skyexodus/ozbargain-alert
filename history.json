@@ -317,6 +317,27 @@
   "SSD": {
     "deals": [
       {
+        "title": "Gaming PC: Ryzen 5 9600X, RTX 5060 Ti 8GB, 16GB RAM, 1TB SSD $1699 + Free RiTONA Hoodie & Stand + $40 Del (VIC C&C) @ Radium PCs",
+        "link": "https://www.ozbargain.com.au/node/988988",
+        "price": 1699.0,
+        "date": "2026-12-15",
+        "image": "https://files.ozbargain.com.au/n/88/988988l.jpg?h=d56753e5"
+      },
+      {
+        "title": "HP All-in-One Desktop PC: AMD Ryzen AI 7 350, 8GB RAM, 512GB SSD, 27\" FHD IPS Display $745 Delivered @ Amazon AU",
+        "link": "https://www.ozbargain.com.au/node/988982",
+        "price": 745.0,
+        "date": "2026-12-15",
+        "image": "https://files.ozbargain.com.au/n/82/988982l.jpg?h=a68505fc"
+      },
+      {
+        "title": "[Used] Toshiba Portege X30–Intel Core i7-8550U, 16GB RAM, 256GB SSD, FHD Touchscreen, Win11 $239 Delivered and More @Corporatepc",
+        "link": "https://www.ozbargain.com.au/node/988970",
+        "price": 239.0,
+        "date": "2026-12-15",
+        "image": "https://files.ozbargain.com.au/n/70/988970l.jpg?h=7f088a53"
+      },
+      {
         "title": "Gigabyte 1TB NVME M.2 SSD (G440E1TB) $179 + Delivery / (Free C&C) @ JW Computers",
         "link": "https://www.ozbargain.com.au/node/988697",
         "price": 179.0,
@@ -399,27 +420,6 @@
         "price": 399.0,
         "date": "2026-11-29",
         "image": "https://files.ozbargain.com.au/n/57/986357l.jpg?h=078c4010"
-      },
-      {
-        "title": "Samsung 990 EVO Plus 4TB PCIe Gen 4 M.2 NVMe SSD $642.89 Delivered @ Amazon UK via AU",
-        "link": "https://www.ozbargain.com.au/node/986353",
-        "price": 642.89,
-        "date": "2026-11-29",
-        "image": "https://files.ozbargain.com.au/n/53/986353l.jpg?h=c6dc47dd"
-      },
-      {
-        "title": "Samsung P7 1TB Portable USB4 Gen 3x2 External SSD $353.22 (RRP $699), P7 2TB $699.69 (RRP $1199) @ Amazon UK via AU",
-        "link": "https://www.ozbargain.com.au/node/986336",
-        "price": 353.22,
-        "date": "2026-11-29",
-        "image": "https://files.ozbargain.com.au/n/36/986336l.jpg?h=c7316e60"
-      },
-      {
-        "title": "HP OmniDesk Desktop AMD 7 8700G 16GB 512GB SSD $719.20 Delivered @ hp eBay",
-        "link": "https://www.ozbargain.com.au/node/986311",
-        "price": 719.2,
-        "date": "2026-11-28",
-        "image": "https://files.ozbargain.com.au/n/11/986311l.jpg?h=5af42a94"
       }
     ]
   },
@@ -535,6 +535,20 @@
   "Games": {
     "deals": [
       {
+        "title": "[Switch 2] Sonic Racing: CrossWorlds $49.30 + Delivery ($0 Prime/$59 Spend) @ Amazon US via AU",
+        "link": "https://www.ozbargain.com.au/node/989000",
+        "price": 49.3,
+        "date": "2026-12-15",
+        "image": "https://files.ozbargain.com.au/n/00/989000l.jpg?h=a1e9b20d"
+      },
+      {
+        "title": "[PS5] Resident Evil Requiem $53.97 @ PlayStation Store",
+        "link": "https://www.ozbargain.com.au/node/988993",
+        "price": 53.97,
+        "date": "2026-12-15",
+        "image": "https://files.ozbargain.com.au/n/93/988993l.jpg?h=769b9f83"
+      },
+      {
         "title": "[PC, Steam] Barotrauma $24.97 (50% off) @ Steam",
         "link": "https://www.ozbargain.com.au/node/988871",
         "price": 24.97,
@@ -624,20 +638,6 @@
         "price": null,
         "date": "2026-12-12",
         "image": "https://files.ozbargain.com.au/n/01/988601l.jpg?h=dc8eb0a6"
-      },
-      {
-        "title": "[PC] Final Fantasy X/X-2 $17.99, XII: The Zodiac Age $17.65, World of Final Fantasy $18.19 & More - Up to 70% off @ GOG",
-        "link": "https://www.ozbargain.com.au/node/988593",
-        "price": 17.99,
-        "date": "2026-12-12",
-        "image": "https://files.ozbargain.com.au/n/93/988593l.jpg?h=f3ddeeba"
-      },
-      {
-        "title": "[PC, Steam] Phoenix Wright: Ace Attorney Trilogy $9.98 @ Steam",
-        "link": "https://www.ozbargain.com.au/node/988588",
-        "price": 9.98,
-        "date": "2026-12-12",
-        "image": "https://files.ozbargain.com.au/n/88/988588l.jpg?h=4cfa5ae5"
       }
     ]
   },
