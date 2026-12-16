@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-16 11:48 (UTC)_
+_Last checked: 2026-12-16 20:26 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-16 11:48 (UTC)_
 
 ### Games
 
+- 2026-12-17 · $1,549.00 · [MSI Cyborg 15 Gaming Laptop (i7-13620H, RTX 4050, 16GB, 512GB, 144Hz) $1,549 Delivered + Free HyperX Headset @ Hub by Triforce](https://www.ozbargain.com.au/node/989254)
 - 2026-12-16 · $13.73 · [[PS4, PS5] Resident Evil 4 (2023) $13.73 (75% Off) @ PlayStation](https://www.ozbargain.com.au/node/989132)
 - 2026-12-16 · price n/a · [[PC, Epic] Free - Courier of the Dead @ Epic Games](https://www.ozbargain.com.au/node/989128)
 - 2026-12-16 · $6.80 · [[Android] Star Wars: KOTOR $6.80 (Was $16.99), KOTOR II $10 (Was $24.99) @ Google Play](https://www.ozbargain.com.au/node/989111)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-16 11:48 (UTC)_
 - 2026-12-14 · $24.97 · [[PC, Steam] Barotrauma $24.97 (50% off) @ Steam](https://www.ozbargain.com.au/node/988871)
 - 2026-12-14 · $82.50 · [Mad Catz S.T.R.I.K.E. 4 Mechanical Keyboard (Cherry MX Red) + Free E.S. PRO+ Gaming Earbuds $82.50 + Delivery @ Verbatim](https://www.ozbargain.com.au/node/988870)
 - 2026-12-13 · $1.00 · [Xbox Game Pass Ultimate 14-Day Trial for $1 (Ongoing $25.95/Month) @ Xbox](https://www.ozbargain.com.au/node/988758)
-- 2026-12-13 · $70.00 · [Xbox Wireless Controller $70 White/Black, $75 Red/Green/Blue/Pink Delivered @ Microsoft Store](https://www.ozbargain.com.au/node/988753)
 
 ### Drinks
 
