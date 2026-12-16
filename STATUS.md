@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-16 00:18 (UTC)_
+_Last checked: 2026-12-16 11:48 (UTC)_
 
 ## Specific items
 
@@ -39,6 +39,7 @@ _Last checked: 2026-12-16 00:18 (UTC)_
 
 ### HDD
 
+- 2026-12-16 · $4,399.00 · [HP OMEN 45L Gaming PC: Intel Core Ultra 7 265K CPU, RTX 5080 16GB GPU, 32GB RAM, 2TB SSD, 2TB HDD $4399 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989220)
 - 2026-12-07 · $849.00 · [Seagate BarraCuda 20TB 3.5" Internal Hard Drive $849 ($125 Prezzee Gift Card via Redemption) Delivered/C&C/in-Store @ Centre Com](https://www.ozbargain.com.au/node/987811)
 - 2026-11-19 · $699.15 · [Seagate STNP16000400 16TB Expansion Desktop Hard Drive MicroB to USB-C $699.15 Delivered @ Amazon DE via AU](https://www.ozbargain.com.au/node/984300)
 - 2026-11-13 · $439.98 · [Swann 3K Wired NVR + 6x Dome Cameras w/ 1TB HDD $439.98 @ Costco (Membership Required)](https://www.ozbargain.com.au/node/982848)
@@ -48,10 +49,12 @@ _Last checked: 2026-12-16 00:18 (UTC)_
 - 2026-10-23 · $609.99 · [TEAMGROUP T-Force Vulcan Z SLC Cache 3D NAND QLC 2.5 Inch SATA III Internal SSD 4TB $609.99 Delivered @ Teamgroup via Amazon AU](https://www.ozbargain.com.au/node/980030)
 - 2026-10-20 · $251.78 · [fanxiang SSD 2TB 2.5" SATA III SSD 550MB $251.78 + Delivery @ eBay](https://www.ozbargain.com.au/node/979656)
 - 2026-10-17 · $439.25 · [[Prime] Western Digital WD Red Plus 8TB CMR 3.5 inch Hard Drive $439.25 (RRP $479.26) Delivered @ Amazon JP via AU](https://www.ozbargain.com.au/node/979328)
-- 2026-10-16 · $277.63 · [[Prime] WD Red Plus 4TB 3.5" SATA III NAS Hard Drive $277.63 ($252.39 with Targeted Promo) Delivered @ Amazon JP via AU](https://www.ozbargain.com.au/node/979191)
 
 ### SSD
 
+- 2026-12-16 · $1,346.47 · [Lenovo Yoga Slim 7 14IPH11 Aura Edition Laptop: Intel Core Ultra 5, 16GB RAM, 1TB SSD $1346.47 (RRP $2499) Delivered @ Amazon AU](https://www.ozbargain.com.au/node/989225)
+- 2026-12-16 · $4,399.00 · [HP OMEN 45L Gaming PC: Intel Core Ultra 7 265K CPU, RTX 5080 16GB GPU, 32GB RAM, 2TB SSD, 2TB HDD $4399 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989220)
+- 2026-12-16 · $2,652.30 · [Apple MacBook Air 15 (2026 M5 Chip, 24GB RAM 1TB SSD, Midnight) $2,652.30 (RRP $3,249) Delivered @ Amazon AU (OW PB $2,519.69)](https://www.ozbargain.com.au/node/989213)
 - 2026-12-15 · $1,699.00 · [Gaming PC: Ryzen 5 9600X, RTX 5060 Ti 8GB, 16GB RAM, 1TB SSD $1699 + Free RiTONA Hoodie & Stand + $40 Del (VIC C&C) @ Radium PCs](https://www.ozbargain.com.au/node/988988)
 - 2026-12-15 · $745.00 · [HP All-in-One Desktop PC: AMD Ryzen AI 7 350, 8GB RAM, 512GB SSD, 27" FHD IPS Display $745 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/988982)
 - 2026-12-15 · $239.00 · [[Used] Toshiba Portege X30–Intel Core i7-8550U, 16GB RAM, 256GB SSD, FHD Touchscreen, Win11 $239 Delivered and More @Corporatepc](https://www.ozbargain.com.au/node/988970)
@@ -59,9 +62,6 @@ _Last checked: 2026-12-16 00:18 (UTC)_
 - 2026-12-12 · $149.00 · [Lexar LNS100 1TB 2.5” SATA III SSD $149 + Delivery ($0 C&C) @ Centre Com & Scorptec](https://www.ozbargain.com.au/node/988620)
 - 2026-12-10 · $4,099.00 · [Gaming PC: AMD 9800X3D, RTX 5070 Ti ProArt, B850M, 32GB C28 RAM, 1TB SSD, 850W Gold PSU $4099 + Del ($0 SYD C&C) @ UMKLOGIX](https://www.ozbargain.com.au/node/988342)
 - 2026-12-09 · $4,299.00 · [Apple MacBook Pro 14.2-Inch Proled XDR M5 Pro 24GB RAM 1TB SSD $4299.00 (RRP $4599) Delivered @ IITSUPPORT](https://www.ozbargain.com.au/node/988031)
-- 2026-12-07 · $15.67 · [[Business] Orico M.2 NVMe SSD Enclosure $15.67 + Delivery ($0 Prime/$59 Spend) @ ORICO via Amazon AU](https://www.ozbargain.com.au/node/987753)
-- 2026-12-07 · $551.99 · [Fanxiang 4TB M.2 NVMe PCIe 4.0 SSD $551.99 Delivered @ Fanxiang-Official-Store via eBay](https://www.ozbargain.com.au/node/987739)
-- 2026-12-06 · $1,349.00 · [[Refurb] (B-Grade) Apple MacBook Pro 14" M2 Pro (2023), 32GB RAM, 512GB SSD $1349 Delivered @ Australian Computer Traders](https://www.ozbargain.com.au/node/987644)
 
 ### NBN (home)
 
@@ -91,6 +91,8 @@ _Last checked: 2026-12-16 00:18 (UTC)_
 
 ### Drinks
 
+- 2026-12-16 · $39.99 · [[NSW, ACT] 1/2 Price: Wagyu Porterhouse $39.99/kg, Kettle Chips $2.99, Arnott's Shapes $1.99, Cold Power 2L $11.99 @ Supabarn](https://www.ozbargain.com.au/node/989214)
+- 2026-12-16 · $2.00 · [½ Price: Arnott’s Shapes Crackers 160-190g $2.00 @ Woolworths + 87 More](https://www.ozbargain.com.au/node/989190)
 - 2026-12-14 · $15.00 · [½ Price: Cobram Estate Ultra-Premium Olive Oil 500mL $15.00 at Coles + 82 More](https://www.ozbargain.com.au/node/988877)
 - 2026-12-14 · price n/a · [[Prime, DashPass] 40% off One Quarter Chicken Combo + Service Fee @ Red Rooster via DoorDash](https://www.ozbargain.com.au/node/988869)
 - 2026-12-08 · $0.99 · [Aldi Brand 1.25L Soft Drinks $0.99 (Cola, Lemonade, Lemon, Orange, Soda Water, Tonic Water) @ ALDI](https://www.ozbargain.com.au/node/988004)
@@ -99,8 +101,6 @@ _Last checked: 2026-12-16 00:18 (UTC)_
 - 2026-11-24 · $15.99 · [Kirks Creamy Soda, Lemon Squash, Pasito, SF Pasito 20x 375ml $15.99 ($15.19 S&S) + Del ($0 with Prime/ $59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/985196)
 - 2026-11-24 · $1.65 · [Sunkist Orange 1.25L $1.65 + Delivery ($0 Prime/$59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/985091)
 - 2026-11-17 · $57.50 · [Monster Energy Drink Juice Bad Apple 24x 500ml $57.50 ($54.62 Sub & Save) + Delivery ($0 Prime/ $59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/983762)
-- 2026-11-16 · $2.85 · [½ Price: Philadelphia Cream Cheese Block 250g $2.85 @ Coles + 239 More @ Coles and Woolworths](https://www.ozbargain.com.au/node/983415)
-- 2026-11-14 · $4.00 · [[VIC] 2x Cheeseburgers, Small Drink & Chips for $4 @ McDonald's Ringwood/Croydon/Kilsyth/Bayswater/Boronia/Wantirna/Mooroolbark](https://www.ozbargain.com.au/node/983173)
 
 ### Students
 

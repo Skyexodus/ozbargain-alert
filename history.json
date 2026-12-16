@@ -209,6 +209,13 @@
   "HDD": {
     "deals": [
       {
+        "title": "HP OMEN 45L Gaming PC: Intel Core Ultra 7 265K CPU, RTX 5080 16GB GPU, 32GB RAM, 2TB SSD, 2TB HDD $4399 Delivered @ HP eBay",
+        "link": "https://www.ozbargain.com.au/node/989220",
+        "price": 4399.0,
+        "date": "2026-12-16",
+        "image": "https://files.ozbargain.com.au/n/20/989220l.jpg?h=32c73496"
+      },
+      {
         "title": "Seagate BarraCuda 20TB 3.5\" Internal Hard Drive $849 ($125 Prezzee Gift Card via Redemption) Delivered/C&C/in-Store @ Centre Com",
         "link": "https://www.ozbargain.com.au/node/987811",
         "price": 849.0,
@@ -305,17 +312,32 @@
         "price": 874.27,
         "date": "2026-10-06",
         "image": "https://files.ozbargain.com.au/n/97/977897l.jpg?h=01f6c64e"
-      },
-      {
-        "title": "Seagate Skyhawk 8TB 3.5\" SATA Hard Drive $326.50 (RRP $407.16) Delivered @ Amazon DE via AU",
-        "link": "https://www.ozbargain.com.au/node/974118",
-        "price": 326.5,
-        "date": "2026-09-06"
       }
     ]
   },
   "SSD": {
     "deals": [
+      {
+        "title": "Lenovo Yoga Slim 7 14IPH11 Aura Edition Laptop: Intel Core Ultra 5, 16GB RAM, 1TB SSD $1346.47 (RRP $2499) Delivered @ Amazon AU",
+        "link": "https://www.ozbargain.com.au/node/989225",
+        "price": 1346.47,
+        "date": "2026-12-16",
+        "image": "https://files.ozbargain.com.au/n/25/989225l.jpg?h=542e1d57"
+      },
+      {
+        "title": "HP OMEN 45L Gaming PC: Intel Core Ultra 7 265K CPU, RTX 5080 16GB GPU, 32GB RAM, 2TB SSD, 2TB HDD $4399 Delivered @ HP eBay",
+        "link": "https://www.ozbargain.com.au/node/989220",
+        "price": 4399.0,
+        "date": "2026-12-16",
+        "image": "https://files.ozbargain.com.au/n/20/989220l.jpg?h=32c73496"
+      },
+      {
+        "title": "Apple MacBook Air 15 (2026 M5 Chip, 24GB RAM 1TB SSD, Midnight) $2,652.30 (RRP $3,249) Delivered @ Amazon AU (OW PB $2,519.69)",
+        "link": "https://www.ozbargain.com.au/node/989213",
+        "price": 2652.3,
+        "date": "2026-12-16",
+        "image": "https://files.ozbargain.com.au/n/13/989213l.jpg?h=1ab7f7c1"
+      },
       {
         "title": "Gaming PC: Ryzen 5 9600X, RTX 5060 Ti 8GB, 16GB RAM, 1TB SSD $1699 + Free RiTONA Hoodie & Stand + $40 Del (VIC C&C) @ Radium PCs",
         "link": "https://www.ozbargain.com.au/node/988988",
@@ -399,27 +421,6 @@
         "price": 383.99,
         "date": "2026-12-01",
         "image": "https://files.ozbargain.com.au/n/95/986895l.jpg?h=63bc8abc"
-      },
-      {
-        "title": "Fanxiang SSD 1TB M.2 2280 Sata SSD 550MB $111.99 + Delivery ($0 to Most Areas) @ Fanxiang-Official-Store eBay",
-        "link": "https://www.ozbargain.com.au/node/986883",
-        "price": 111.99,
-        "date": "2026-12-01",
-        "image": "https://files.ozbargain.com.au/n/83/986883l.jpg?h=d4d4dad3"
-      },
-      {
-        "title": "Team 2TB MP44Q M.2 2280 NVMe PCIe 4.0 SSD $369 + Delivery ($0 C&C) @ MSY",
-        "link": "https://www.ozbargain.com.au/node/986378",
-        "price": 369.0,
-        "date": "2026-11-29",
-        "image": "https://files.ozbargain.com.au/n/78/986378l.jpg?h=4b23bb07"
-      },
-      {
-        "title": "Lexar NM990 2TB PCIe Gen 5 14000MB/s - $399 + Shipping @ Shopping Express",
-        "link": "https://www.ozbargain.com.au/node/986357",
-        "price": 399.0,
-        "date": "2026-11-29",
-        "image": "https://files.ozbargain.com.au/n/57/986357l.jpg?h=078c4010"
       }
     ]
   },
@@ -644,6 +645,20 @@
   "Drinks": {
     "deals": [
       {
+        "title": "[NSW, ACT] 1/2 Price: Wagyu Porterhouse $39.99/kg, Kettle Chips $2.99, Arnott's Shapes $1.99, Cold Power 2L $11.99 @ Supabarn",
+        "link": "https://www.ozbargain.com.au/node/989214",
+        "price": 39.99,
+        "date": "2026-12-16",
+        "image": "https://files.ozbargain.com.au/n/14/989214l.jpg?h=078def98"
+      },
+      {
+        "title": "½ Price: Arnott’s Shapes Crackers 160-190g $2.00 @ Woolworths + 87 More",
+        "link": "https://www.ozbargain.com.au/node/989190",
+        "price": 2.0,
+        "date": "2026-12-16",
+        "image": "https://files.ozbargain.com.au/n/90/989190l.jpg?h=08a3bb50"
+      },
+      {
         "title": "½ Price: Cobram Estate Ultra-Premium Olive Oil 500mL $15.00 at Coles + 82 More",
         "link": "https://www.ozbargain.com.au/node/988877",
         "price": 15.0,
@@ -733,20 +748,6 @@
         "price": 9.93,
         "date": "2026-11-09",
         "image": "https://files.ozbargain.com.au/n/99/982199l.jpg?h=7d4760db"
-      },
-      {
-        "title": "Monster Energy Drink Original Zero Sugar 24x 500ml $52.50 ($49.87 S&S) + Delivery ($0 Prime/ $59 Spend) @ Amazon AU (Excl. NT)",
-        "link": "https://www.ozbargain.com.au/node/981960",
-        "price": 52.5,
-        "date": "2026-11-06",
-        "image": "https://files.ozbargain.com.au/n/60/981960l.jpg?h=e87b9691"
-      },
-      {
-        "title": "Store Brand 1.25L Soft Drinks $1 (Was $1.15) @ Coles & Woolworths",
-        "link": "https://www.ozbargain.com.au/node/981827",
-        "price": 1.0,
-        "date": "2026-11-06",
-        "image": "https://files.ozbargain.com.au/n/27/981827l.jpg?h=83dcaaf9"
       }
     ]
   },
