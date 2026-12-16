@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-15 04:06 (UTC)_
+_Last checked: 2026-12-16 00:18 (UTC)_
 
 ## Specific items
 
@@ -65,6 +65,7 @@ _Last checked: 2026-12-15 04:06 (UTC)_
 
 ### NBN (home)
 
+- 2026-12-15 · $51.99 · [Further Discount on 12 Month NBN Plans in December (e.g. Up to $25.81 off 25/10 $51.99 Plan for 1 Month) @ ARCTEL](https://www.ozbargain.com.au/node/989083)
 - 2026-12-12 · $200.00 · [Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $200 Electricity, $120 Gas, $150 Broadband @ TopCashback AU](https://www.ozbargain.com.au/node/988564)
 - 2026-12-07 · $40.00 · [nbn 25/10 $40/M, 500/50 $60/M, 750/50 $70/M, 1000/100 $80/M for 4-Months, eero 7 $0 After 18-Months (New Customers) @ Arctel](https://www.ozbargain.com.au/node/987817)
 - 2026-12-04 · $75.00 · [Switch to an Eligible 1st Energy nbn Plan and Get a $75 Digital Gift Card After 90 Days (New Customers) @ Finder](https://www.ozbargain.com.au/node/987395)
@@ -74,20 +75,19 @@ _Last checked: 2026-12-15 04:06 (UTC)_
 - 2026-11-16 · $45.99 · [nbn 25/10 $45.99/M for 6 Months, 750/50 $80/M or 1000/100 $90/M for 12-Months, Eero 7 $0 After 18-Months (New Customer) @ Arctel](https://www.ozbargain.com.au/node/983398)
 - 2026-11-16 · $60.99 · [nbn FTTP/HFC 500/50 $60.99/Month for 6 Months ($92.99 Ongoing) + $100 Visa Gift Card (New Customers) @ Dodo via Finder](https://www.ozbargain.com.au/node/983386)
 - 2026-11-16 · $69.00 · [nbn FFTP/HFC: 500/50 $69/M, 1000/100 $99/M for 6 Months (New & Existing Upgrading Customers) @ Aussie Broadband](https://www.ozbargain.com.au/node/983280)
-- 2026-11-12 · $99.00 · [nbn FTTP or HFC 1000/100 $99/Month Ongoing (New Customers) @ Superloop](https://www.ozbargain.com.au/node/982829)
 
 ### Games
 
+- 2026-12-16 · $13.73 · [[PS4, PS5] Resident Evil 4 (2023) $13.73 (75% Off) @ PlayStation](https://www.ozbargain.com.au/node/989132)
+- 2026-12-16 · price n/a · [[PC, Epic] Free - Courier of the Dead @ Epic Games](https://www.ozbargain.com.au/node/989128)
+- 2026-12-16 · $6.80 · [[Android] Star Wars: KOTOR $6.80 (Was $16.99), KOTOR II $10 (Was $24.99) @ Google Play](https://www.ozbargain.com.au/node/989111)
+- 2026-12-15 · $619.25 · [Nintendo Switch 2 $619.25 Delivered @ Mwave](https://www.ozbargain.com.au/node/989101)
 - 2026-12-15 · $49.30 · [[Switch 2] Sonic Racing: CrossWorlds $49.30 + Delivery ($0 Prime/$59 Spend) @ Amazon US via AU](https://www.ozbargain.com.au/node/989000)
 - 2026-12-15 · $53.97 · [[PS5] Resident Evil Requiem $53.97 @ PlayStation Store](https://www.ozbargain.com.au/node/988993)
 - 2026-12-14 · $24.97 · [[PC, Steam] Barotrauma $24.97 (50% off) @ Steam](https://www.ozbargain.com.au/node/988871)
 - 2026-12-14 · $82.50 · [Mad Catz S.T.R.I.K.E. 4 Mechanical Keyboard (Cherry MX Red) + Free E.S. PRO+ Gaming Earbuds $82.50 + Delivery @ Verbatim](https://www.ozbargain.com.au/node/988870)
 - 2026-12-13 · $1.00 · [Xbox Game Pass Ultimate 14-Day Trial for $1 (Ongoing $25.95/Month) @ Xbox](https://www.ozbargain.com.au/node/988758)
 - 2026-12-13 · $70.00 · [Xbox Wireless Controller $70 White/Black, $75 Red/Green/Blue/Pink Delivered @ Microsoft Store](https://www.ozbargain.com.au/node/988753)
-- 2026-12-13 · price n/a · [[PC, Mac, PS5, XSX] Path of Exile 2 (1.0 Full Release) - Now Free to Play @ Path of Exile / Steam / Epic / Consoles](https://www.ozbargain.com.au/node/988748)
-- 2026-12-13 · $10.30 · [[PC, Steam] Remnant II Ultimate Edition $10.30 @ Steam](https://www.ozbargain.com.au/node/988744)
-- 2026-12-13 · price n/a · [[iOS] Free: Tank Battle: Phantom Column Full Version (Was $4.99) @ Apple App Store](https://www.ozbargain.com.au/node/988738)
-- 2026-12-13 · $7.92 · [[PC, Steam] Dying Light 2 Stay Human: Reloaded Edition for $7.92 @ Green Man Gaming](https://www.ozbargain.com.au/node/988713)
 
 ### Drinks
 

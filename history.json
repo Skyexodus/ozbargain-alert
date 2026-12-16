@@ -426,6 +426,13 @@
   "NBN (home)": {
     "deals": [
       {
+        "title": "Further Discount on 12 Month NBN Plans in December (e.g. Up to $25.81 off 25/10 $51.99 Plan for 1 Month) @ ARCTEL",
+        "link": "https://www.ozbargain.com.au/node/989083",
+        "price": 51.99,
+        "date": "2026-12-15",
+        "image": "https://files.ozbargain.com.au/n/83/989083l.jpg?h=ed1ac6aa"
+      },
+      {
         "title": "Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $200 Electricity, $120 Gas, $150 Broadband @ TopCashback AU",
         "link": "https://www.ozbargain.com.au/node/988564",
         "price": 200.0,
@@ -522,18 +529,39 @@
         "price": 89.0,
         "date": "2026-11-04",
         "image": null
-      },
-      {
-        "title": "50% off Telstra nbn for 4 Months (500/50 $49/Mth, 750/50 $59/Mth, 1000/100 $64/Mth, New Services Only) @ Telstra",
-        "link": "https://www.ozbargain.com.au/node/981368",
-        "price": 49.0,
-        "date": "2026-11-03",
-        "image": "https://files.ozbargain.com.au/n/68/981368l.jpg?h=fbd71d05"
       }
     ]
   },
   "Games": {
     "deals": [
+      {
+        "title": "[PS4, PS5] Resident Evil 4 (2023) $13.73 (75% Off) @ PlayStation",
+        "link": "https://www.ozbargain.com.au/node/989132",
+        "price": 13.73,
+        "date": "2026-12-16",
+        "image": "https://files.ozbargain.com.au/n/32/989132l.jpg?h=53ef1608"
+      },
+      {
+        "title": "[PC, Epic] Free - Courier of the Dead @ Epic Games",
+        "link": "https://www.ozbargain.com.au/node/989128",
+        "price": null,
+        "date": "2026-12-16",
+        "image": "https://files.ozbargain.com.au/n/28/989128l.jpg?h=69e87db7"
+      },
+      {
+        "title": "[Android] Star Wars: KOTOR $6.80 (Was $16.99), KOTOR II $10 (Was $24.99) @ Google Play",
+        "link": "https://www.ozbargain.com.au/node/989111",
+        "price": 6.8,
+        "date": "2026-12-16",
+        "image": "https://files.ozbargain.com.au/n/11/989111l.jpg?h=105c171e"
+      },
+      {
+        "title": "Nintendo Switch 2 $619.25 Delivered @ Mwave",
+        "link": "https://www.ozbargain.com.au/node/989101",
+        "price": 619.25,
+        "date": "2026-12-15",
+        "image": "https://files.ozbargain.com.au/n/01/989101l.jpg?h=90dd529e"
+      },
       {
         "title": "[Switch 2] Sonic Racing: CrossWorlds $49.30 + Delivery ($0 Prime/$59 Spend) @ Amazon US via AU",
         "link": "https://www.ozbargain.com.au/node/989000",
@@ -610,34 +638,6 @@
         "price": 79.0,
         "date": "2026-12-13",
         "image": "https://files.ozbargain.com.au/n/08/988708l.jpg?h=afc59637"
-      },
-      {
-        "title": "[Android, iOS] Balatro $8.99 @ Google Play & Apple App Store",
-        "link": "https://www.ozbargain.com.au/node/988706",
-        "price": 8.99,
-        "date": "2026-12-13",
-        "image": "https://files.ozbargain.com.au/n/06/988706l.jpg?h=359722cd"
-      },
-      {
-        "title": "Slay The Spire (Board Game) $103, SETI $78, Lost Ruins of Arnak $78, Rebirth $71 + Delivery ($0 C&C) @ EB Games",
-        "link": "https://www.ozbargain.com.au/node/988688",
-        "price": 103.0,
-        "date": "2026-12-13",
-        "image": "https://files.ozbargain.com.au/n/88/988688l.jpg?h=2f670f9a"
-      },
-      {
-        "title": "[PC, Steam] Assetto Corsa EVO $47.16 @ Steam",
-        "link": "https://www.ozbargain.com.au/node/988633",
-        "price": 47.16,
-        "date": "2026-12-12",
-        "image": "https://files.ozbargain.com.au/n/33/988633l.jpg?h=08439ed9"
-      },
-      {
-        "title": "Shift Code for All Borderlands Franchise Games - 5 Golden/Skeleton Keys @ Gearbox Software",
-        "link": "https://www.ozbargain.com.au/node/988601",
-        "price": null,
-        "date": "2026-12-12",
-        "image": "https://files.ozbargain.com.au/n/01/988601l.jpg?h=dc8eb0a6"
       }
     ]
   },
