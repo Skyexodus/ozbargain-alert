@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-16 20:26 (UTC)_
+_Last checked: 2026-12-17 01:33 (UTC)_
 
 ## Specific items
 
@@ -39,6 +39,7 @@ _Last checked: 2026-12-16 20:26 (UTC)_
 
 ### HDD
 
+- 2026-12-17 · $1,264.00 · [Seagate Exos X24 20TB 3.5" Enterprise SATA HDD $1,264 + Delivery ($0 WA C&C) @ PLE](https://www.ozbargain.com.au/node/989294)
 - 2026-12-16 · $4,399.00 · [HP OMEN 45L Gaming PC: Intel Core Ultra 7 265K CPU, RTX 5080 16GB GPU, 32GB RAM, 2TB SSD, 2TB HDD $4399 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989220)
 - 2026-12-07 · $849.00 · [Seagate BarraCuda 20TB 3.5" Internal Hard Drive $849 ($125 Prezzee Gift Card via Redemption) Delivered/C&C/in-Store @ Centre Com](https://www.ozbargain.com.au/node/987811)
 - 2026-11-19 · $699.15 · [Seagate STNP16000400 16TB Expansion Desktop Hard Drive MicroB to USB-C $699.15 Delivered @ Amazon DE via AU](https://www.ozbargain.com.au/node/984300)
@@ -48,20 +49,19 @@ _Last checked: 2026-12-16 20:26 (UTC)_
 - 2026-10-23 · $363.18 · [Crucial P310 2280 PCIe Gen4 3D NAND NVMe M.2 Internal SSD 2TB $363.18 Delivered @ Amazon UK via AU](https://www.ozbargain.com.au/node/980031)
 - 2026-10-23 · $609.99 · [TEAMGROUP T-Force Vulcan Z SLC Cache 3D NAND QLC 2.5 Inch SATA III Internal SSD 4TB $609.99 Delivered @ Teamgroup via Amazon AU](https://www.ozbargain.com.au/node/980030)
 - 2026-10-20 · $251.78 · [fanxiang SSD 2TB 2.5" SATA III SSD 550MB $251.78 + Delivery @ eBay](https://www.ozbargain.com.au/node/979656)
-- 2026-10-17 · $439.25 · [[Prime] Western Digital WD Red Plus 8TB CMR 3.5 inch Hard Drive $439.25 (RRP $479.26) Delivered @ Amazon JP via AU](https://www.ozbargain.com.au/node/979328)
 
 ### SSD
 
+- 2026-12-17 · $855.00 · [HP OmniBook 5 Laptop 14" 2K OLED Intel 5 320 16GB 512GB SSD $855 @ eBay Australia](https://www.ozbargain.com.au/node/989327)
+- 2026-12-17 · $3,499.20 · [HP Omen Gaming Laptop 14" 3K OLED Intel Ultra 9 285H 64GB 1TB SSD RTX 5070 $3499.20 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989321)
+- 2026-12-17 · $1,249.00 · [Dell XPS 13 13.4" Laptop: Intel Core 5, 16GB RAM, 512GB SSD $1249 ($1239 Price Check) + Delivery (C&C/ in-Store) @ The Good Guys](https://www.ozbargain.com.au/node/989312)
+- 2026-12-17 · $1,797.00 · [Microsoft Surface Laptop 13.8" (8th Gen) Snapdragon X2 Elite, 16GB RAM, 512GB SSD $1797 Delivered @ Officeworks](https://www.ozbargain.com.au/node/989274)
 - 2026-12-16 · $1,346.47 · [Lenovo Yoga Slim 7 14IPH11 Aura Edition Laptop: Intel Core Ultra 5, 16GB RAM, 1TB SSD $1346.47 (RRP $2499) Delivered @ Amazon AU](https://www.ozbargain.com.au/node/989225)
 - 2026-12-16 · $4,399.00 · [HP OMEN 45L Gaming PC: Intel Core Ultra 7 265K CPU, RTX 5080 16GB GPU, 32GB RAM, 2TB SSD, 2TB HDD $4399 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989220)
 - 2026-12-16 · $2,652.30 · [Apple MacBook Air 15 (2026 M5 Chip, 24GB RAM 1TB SSD, Midnight) $2,652.30 (RRP $3,249) Delivered @ Amazon AU (OW PB $2,519.69)](https://www.ozbargain.com.au/node/989213)
 - 2026-12-15 · $1,699.00 · [Gaming PC: Ryzen 5 9600X, RTX 5060 Ti 8GB, 16GB RAM, 1TB SSD $1699 + Free RiTONA Hoodie & Stand + $40 Del (VIC C&C) @ Radium PCs](https://www.ozbargain.com.au/node/988988)
 - 2026-12-15 · $745.00 · [HP All-in-One Desktop PC: AMD Ryzen AI 7 350, 8GB RAM, 512GB SSD, 27" FHD IPS Display $745 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/988982)
 - 2026-12-15 · $239.00 · [[Used] Toshiba Portege X30–Intel Core i7-8550U, 16GB RAM, 256GB SSD, FHD Touchscreen, Win11 $239 Delivered and More @Corporatepc](https://www.ozbargain.com.au/node/988970)
-- 2026-12-13 · $179.00 · [Gigabyte 1TB NVME M.2 SSD (G440E1TB) $179 + Delivery / (Free C&C) @ JW Computers](https://www.ozbargain.com.au/node/988697)
-- 2026-12-12 · $149.00 · [Lexar LNS100 1TB 2.5” SATA III SSD $149 + Delivery ($0 C&C) @ Centre Com & Scorptec](https://www.ozbargain.com.au/node/988620)
-- 2026-12-10 · $4,099.00 · [Gaming PC: AMD 9800X3D, RTX 5070 Ti ProArt, B850M, 32GB C28 RAM, 1TB SSD, 850W Gold PSU $4099 + Del ($0 SYD C&C) @ UMKLOGIX](https://www.ozbargain.com.au/node/988342)
-- 2026-12-09 · $4,299.00 · [Apple MacBook Pro 14.2-Inch Proled XDR M5 Pro 24GB RAM 1TB SSD $4299.00 (RRP $4599) Delivered @ IITSUPPORT](https://www.ozbargain.com.au/node/988031)
 
 ### NBN (home)
 
@@ -78,6 +78,9 @@ _Last checked: 2026-12-16 20:26 (UTC)_
 
 ### Games
 
+- 2026-12-17 · $79.00 · [PlayStation 5 DualSense Wireless Controllers $79 + Delivery ($0 C&C/In-store) @ JB Hi-Fi](https://www.ozbargain.com.au/node/989316)
+- 2026-12-17 · $44.00 · [[PS5] SAROS $44 + Delivery ($0 with Prime/$59 Spend) @ Amazon AU | + Delivery ($0 C&C/In-Store) @ JB Hi-Fi](https://www.ozbargain.com.au/node/989299)
+- 2026-12-17 · $47.00 · [[Switch 2] Diablo IV: Age of Hatred Collection $47 + Delivery ($0 C&C/In-Store) @ JB Hi-Fi](https://www.ozbargain.com.au/node/989275)
 - 2026-12-17 · $1,549.00 · [MSI Cyborg 15 Gaming Laptop (i7-13620H, RTX 4050, 16GB, 512GB, 144Hz) $1,549 Delivered + Free HyperX Headset @ Hub by Triforce](https://www.ozbargain.com.au/node/989254)
 - 2026-12-16 · $13.73 · [[PS4, PS5] Resident Evil 4 (2023) $13.73 (75% Off) @ PlayStation](https://www.ozbargain.com.au/node/989132)
 - 2026-12-16 · price n/a · [[PC, Epic] Free - Courier of the Dead @ Epic Games](https://www.ozbargain.com.au/node/989128)
@@ -85,9 +88,6 @@ _Last checked: 2026-12-16 20:26 (UTC)_
 - 2026-12-15 · $619.25 · [Nintendo Switch 2 $619.25 Delivered @ Mwave](https://www.ozbargain.com.au/node/989101)
 - 2026-12-15 · $49.30 · [[Switch 2] Sonic Racing: CrossWorlds $49.30 + Delivery ($0 Prime/$59 Spend) @ Amazon US via AU](https://www.ozbargain.com.au/node/989000)
 - 2026-12-15 · $53.97 · [[PS5] Resident Evil Requiem $53.97 @ PlayStation Store](https://www.ozbargain.com.au/node/988993)
-- 2026-12-14 · $24.97 · [[PC, Steam] Barotrauma $24.97 (50% off) @ Steam](https://www.ozbargain.com.au/node/988871)
-- 2026-12-14 · $82.50 · [Mad Catz S.T.R.I.K.E. 4 Mechanical Keyboard (Cherry MX Red) + Free E.S. PRO+ Gaming Earbuds $82.50 + Delivery @ Verbatim](https://www.ozbargain.com.au/node/988870)
-- 2026-12-13 · $1.00 · [Xbox Game Pass Ultimate 14-Day Trial for $1 (Ongoing $25.95/Month) @ Xbox](https://www.ozbargain.com.au/node/988758)
 
 ### Drinks
 

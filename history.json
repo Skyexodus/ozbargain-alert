@@ -209,6 +209,13 @@
   "HDD": {
     "deals": [
       {
+        "title": "Seagate Exos X24 20TB 3.5\" Enterprise SATA HDD $1,264 + Delivery ($0 WA C&C) @ PLE",
+        "link": "https://www.ozbargain.com.au/node/989294",
+        "price": 1264.0,
+        "date": "2026-12-17",
+        "image": "https://files.ozbargain.com.au/n/94/989294l.jpg?h=95c9fcea"
+      },
+      {
         "title": "HP OMEN 45L Gaming PC: Intel Core Ultra 7 265K CPU, RTX 5080 16GB GPU, 32GB RAM, 2TB SSD, 2TB HDD $4399 Delivered @ HP eBay",
         "link": "https://www.ozbargain.com.au/node/989220",
         "price": 4399.0,
@@ -305,18 +312,39 @@
         "price": 164.78,
         "date": "2026-10-06",
         "image": "https://files.ozbargain.com.au/n/33/977933l.jpg?h=b47302ed"
-      },
-      {
-        "title": "[Prime] Seagate Expansion Desktop 24TB External Hard Drive $874.27 Delivered @ Amazon UK via AU",
-        "link": "https://www.ozbargain.com.au/node/977897",
-        "price": 874.27,
-        "date": "2026-10-06",
-        "image": "https://files.ozbargain.com.au/n/97/977897l.jpg?h=01f6c64e"
       }
     ]
   },
   "SSD": {
     "deals": [
+      {
+        "title": "HP OmniBook 5 Laptop 14\" 2K OLED Intel 5 320 16GB 512GB SSD $855 @ eBay Australia",
+        "link": "https://www.ozbargain.com.au/node/989327",
+        "price": 855.0,
+        "date": "2026-12-17",
+        "image": "https://files.ozbargain.com.au/n/27/989327l.jpg?h=4148ec9d"
+      },
+      {
+        "title": "HP Omen Gaming Laptop 14\" 3K OLED Intel Ultra 9 285H 64GB 1TB SSD RTX 5070 $3499.20 Delivered @ HP eBay",
+        "link": "https://www.ozbargain.com.au/node/989321",
+        "price": 3499.2,
+        "date": "2026-12-17",
+        "image": "https://files.ozbargain.com.au/n/21/989321l.jpg?h=d4bd4500"
+      },
+      {
+        "title": "Dell XPS 13 13.4\" Laptop: Intel Core 5, 16GB RAM, 512GB SSD $1249 ($1239 Price Check) + Delivery (C&C/ in-Store) @ The Good Guys",
+        "link": "https://www.ozbargain.com.au/node/989312",
+        "price": 1249.0,
+        "date": "2026-12-17",
+        "image": "https://files.ozbargain.com.au/n/12/989312l.jpg?h=dcf53ab2"
+      },
+      {
+        "title": "Microsoft Surface Laptop 13.8\" (8th Gen) Snapdragon X2 Elite, 16GB RAM, 512GB SSD $1797 Delivered @ Officeworks",
+        "link": "https://www.ozbargain.com.au/node/989274",
+        "price": 1797.0,
+        "date": "2026-12-17",
+        "image": "https://files.ozbargain.com.au/n/74/989274l.jpg?h=9e3d480a"
+      },
       {
         "title": "Lenovo Yoga Slim 7 14IPH11 Aura Edition Laptop: Intel Core Ultra 5, 16GB RAM, 1TB SSD $1346.47 (RRP $2499) Delivered @ Amazon AU",
         "link": "https://www.ozbargain.com.au/node/989225",
@@ -393,34 +421,6 @@
         "price": 15.67,
         "date": "2026-12-07",
         "image": "https://files.ozbargain.com.au/n/53/987753l.jpg?h=6ed7d071"
-      },
-      {
-        "title": "Fanxiang 4TB M.2 NVMe PCIe 4.0 SSD $551.99 Delivered @ Fanxiang-Official-Store via eBay",
-        "link": "https://www.ozbargain.com.au/node/987739",
-        "price": 551.99,
-        "date": "2026-12-07",
-        "image": "https://files.ozbargain.com.au/n/39/987739l.jpg?h=78bec2ad"
-      },
-      {
-        "title": "[Refurb] (B-Grade) Apple MacBook Pro 14\" M2 Pro (2023), 32GB RAM, 512GB SSD $1349 Delivered @ Australian Computer Traders",
-        "link": "https://www.ozbargain.com.au/node/987644",
-        "price": 1349.0,
-        "date": "2026-12-06",
-        "image": "https://files.ozbargain.com.au/n/44/987644l.jpg?h=e480ee79"
-      },
-      {
-        "title": "[Refurb] Dell Precision 5560 15.6\" i7 11-8000h Gen 32GB 512GB SSD RTX A2000 Win 11 Pro - $779 Delivered @ Revivo Tech",
-        "link": "https://www.ozbargain.com.au/node/987434",
-        "price": 779.0,
-        "date": "2026-12-04",
-        "image": "https://files.ozbargain.com.au/n/34/987434l.jpg?h=517f2be6"
-      },
-      {
-        "title": "Fanxiang S101Q 4TB 2.5\" SATA III SSD $383.99 Delivered @ fanxiang-online-store (eBay)",
-        "link": "https://www.ozbargain.com.au/node/986895",
-        "price": 383.99,
-        "date": "2026-12-01",
-        "image": "https://files.ozbargain.com.au/n/95/986895l.jpg?h=63bc8abc"
       }
     ]
   },
@@ -536,6 +536,27 @@
   "Games": {
     "deals": [
       {
+        "title": "PlayStation 5 DualSense Wireless Controllers $79 + Delivery ($0 C&C/In-store) @ JB Hi-Fi",
+        "link": "https://www.ozbargain.com.au/node/989316",
+        "price": 79.0,
+        "date": "2026-12-17",
+        "image": "https://files.ozbargain.com.au/n/16/989316l.jpg?h=588d9e97"
+      },
+      {
+        "title": "[PS5] SAROS $44 + Delivery ($0 with Prime/$59 Spend) @ Amazon AU | + Delivery ($0 C&C/In-Store) @ JB Hi-Fi",
+        "link": "https://www.ozbargain.com.au/node/989299",
+        "price": 44.0,
+        "date": "2026-12-17",
+        "image": "https://files.ozbargain.com.au/n/99/989299l.jpg?h=2312436c"
+      },
+      {
+        "title": "[Switch 2] Diablo IV: Age of Hatred Collection $47 + Delivery ($0 C&C/In-Store) @ JB Hi-Fi",
+        "link": "https://www.ozbargain.com.au/node/989275",
+        "price": 47.0,
+        "date": "2026-12-17",
+        "image": "https://files.ozbargain.com.au/n/75/989275l.jpg?h=e4e4738b"
+      },
+      {
         "title": "MSI Cyborg 15 Gaming Laptop (i7-13620H, RTX 4050, 16GB, 512GB, 144Hz) $1,549 Delivered + Free HyperX Headset @ Hub by Triforce",
         "link": "https://www.ozbargain.com.au/node/989254",
         "price": 1549.0,
@@ -618,27 +639,6 @@
         "price": null,
         "date": "2026-12-13",
         "image": "https://files.ozbargain.com.au/n/48/988748l.jpg?h=07a17d87"
-      },
-      {
-        "title": "[PC, Steam] Remnant II Ultimate Edition $10.30 @ Steam",
-        "link": "https://www.ozbargain.com.au/node/988744",
-        "price": 10.3,
-        "date": "2026-12-13",
-        "image": "https://files.ozbargain.com.au/n/44/988744l.jpg?h=f2d8d052"
-      },
-      {
-        "title": "[iOS] Free: Tank Battle: Phantom Column Full Version (Was $4.99) @ Apple App Store",
-        "link": "https://www.ozbargain.com.au/node/988738",
-        "price": null,
-        "date": "2026-12-13",
-        "image": "https://files.ozbargain.com.au/n/38/988738l.jpg?h=aa2562bf"
-      },
-      {
-        "title": "[PC, Steam] Dying Light 2 Stay Human: Reloaded Edition for $7.92 @ Green Man Gaming",
-        "link": "https://www.ozbargain.com.au/node/988713",
-        "price": 7.92,
-        "date": "2026-12-13",
-        "image": "https://files.ozbargain.com.au/n/13/988713l.jpg?h=3f23835c"
       }
     ]
   },
