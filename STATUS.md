@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-17 07:45 (UTC)_
+_Last checked: 2026-12-17 19:22 (UTC)_
 
 ## Specific items
 
@@ -65,6 +65,7 @@ _Last checked: 2026-12-17 07:45 (UTC)_
 
 ### NBN (home)
 
+- 2026-12-17 · $79.99 · [nbn FTTP/HFC 500/50 $79.99/M for 24-M, 50% off for 2-Months, 750/50 Until 31/1 (Existing Exetel & Superloop Customers) @ Arctel](https://www.ozbargain.com.au/node/989396)
 - 2026-12-15 · $51.99 · [Further Discount on 12 Month NBN Plans in December (e.g. Up to $25.81 off 25/10 $51.99 Plan for 1 Month) @ ARCTEL](https://www.ozbargain.com.au/node/989083)
 - 2026-12-12 · $200.00 · [Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $200 Electricity, $120 Gas, $150 Broadband @ TopCashback AU](https://www.ozbargain.com.au/node/988564)
 - 2026-12-07 · $40.00 · [nbn 25/10 $40/M, 500/50 $60/M, 750/50 $70/M, 1000/100 $80/M for 4-Months, eero 7 $0 After 18-Months (New Customers) @ Arctel](https://www.ozbargain.com.au/node/987817)
@@ -74,20 +75,19 @@ _Last checked: 2026-12-17 07:45 (UTC)_
 - 2026-11-18 · $69.00 · [nbn FTTP or HFC 500/50 $69/month for 6 Months  (New Customers, $99/Month Ongoing) @ Superloop](https://www.ozbargain.com.au/node/983857)
 - 2026-11-16 · $45.99 · [nbn 25/10 $45.99/M for 6 Months, 750/50 $80/M or 1000/100 $90/M for 12-Months, Eero 7 $0 After 18-Months (New Customer) @ Arctel](https://www.ozbargain.com.au/node/983398)
 - 2026-11-16 · $60.99 · [nbn FTTP/HFC 500/50 $60.99/Month for 6 Months ($92.99 Ongoing) + $100 Visa Gift Card (New Customers) @ Dodo via Finder](https://www.ozbargain.com.au/node/983386)
-- 2026-11-16 · $69.00 · [nbn FFTP/HFC: 500/50 $69/M, 1000/100 $99/M for 6 Months (New & Existing Upgrading Customers) @ Aussie Broadband](https://www.ozbargain.com.au/node/983280)
 
 ### Games
 
+- 2026-12-18 · price n/a · [[PC, Steam] Free - Train Simulator Classic & The Holiday Express DLC @ Steam](https://www.ozbargain.com.au/node/989422)
+- 2026-12-18 · $11.25 · [[Switch] Boomerang Fu $11.25, Golf Story $2.25, Ys Origin $3, Streets of Rage 4 $7.50, Trine: UC $8.99 @ Nintendo eShop](https://www.ozbargain.com.au/node/989421)
+- 2026-12-18 · $13.99 · [[Switch 2] Final Fantasy VII Remake Intergrade $13.99, Final Fantasy VII Rebirth $12.74 @ Nintendo eShop](https://www.ozbargain.com.au/node/989419)
+- 2026-12-18 · price n/a · [[Android, Epic] Free - The Dark Meadow @ Epic Games](https://www.ozbargain.com.au/node/989417)
+- 2026-12-18 · price n/a · [[PC, Epic] Free - My Time at Sandrock @ Epic Games](https://www.ozbargain.com.au/node/989416)
+- 2026-12-17 · $59.56 · [[Switch 2] Metaphor: ReFantazio $59.56 + Delivery ($0 Prime/$59 Spend) @ Amazon US via AU](https://www.ozbargain.com.au/node/989407)
+- 2026-12-17 · $8.24 · [Xbox Kingdom Come Deliverance Royal Edition (Including All DLCs) $8.24 OR Free Play With Ads On Cloud. Digital Download @ Xbox](https://www.ozbargain.com.au/node/989384)
 - 2026-12-17 · $349.95 · [TheA1200 by Retro Games Ltd. (Replica Amiga 1200) $349.95 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/989370)
 - 2026-12-17 · $39.00 · [[PS5] Marvel Tōkon: Fighting Souls $39 (RRP $109.95) + Delivery ($0 Prime/$59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/989362)
 - 2026-12-17 · price n/a · [[PC, Linux, Steam] Free - Dark Hill Museum of Death @ Steam](https://www.ozbargain.com.au/node/989350)
-- 2026-12-17 · $0.49 · [[Android, iOS] The Room $0.49, 2 $0.79, 3 & 4 $1.59 @ Google Play | The Room $0.49, 2 $0.99, 3 & 4 $1.99 @ Apple App Store](https://www.ozbargain.com.au/node/989343)
-- 2026-12-17 · $649.00 · [Nintendo Switch 2 Console $649 Delivered @ Amazon AU (Excl. NT)](https://www.ozbargain.com.au/node/989340)
-- 2026-12-17 · $79.00 · [PlayStation 5 DualSense Wireless Controllers $79 + Delivery ($0 C&C/In-store) @ JB Hi-Fi](https://www.ozbargain.com.au/node/989316)
-- 2026-12-17 · $44.00 · [[PS5] SAROS $44 + Delivery ($0 with Prime/$59 Spend) @ Amazon AU | + Delivery ($0 C&C/In-Store) @ JB Hi-Fi](https://www.ozbargain.com.au/node/989299)
-- 2026-12-17 · $47.00 · [[Switch 2] Diablo IV: Age of Hatred Collection $47 + Delivery ($0 C&C/In-Store) @ JB Hi-Fi](https://www.ozbargain.com.au/node/989275)
-- 2026-12-17 · $1,549.00 · [MSI Cyborg 15 Gaming Laptop (i7-13620H, RTX 4050, 16GB, 512GB, 144Hz) $1,549 Delivered + Free HyperX Headset @ Hub by Triforce](https://www.ozbargain.com.au/node/989254)
-- 2026-12-16 · $13.73 · [[PS4, PS5] Resident Evil 4 (2023) $13.73 (75% Off) @ PlayStation](https://www.ozbargain.com.au/node/989132)
 
 ### Drinks
 

@@ -428,6 +428,13 @@
   "NBN (home)": {
     "deals": [
       {
+        "title": "nbn FTTP/HFC 500/50 $79.99/M for 24-M, 50% off for 2-Months, 750/50 Until 31/1 (Existing Exetel & Superloop Customers) @ Arctel",
+        "link": "https://www.ozbargain.com.au/node/989396",
+        "price": 79.99,
+        "date": "2026-12-17",
+        "image": "https://files.ozbargain.com.au/n/96/989396l.jpg?h=2be5dfd1"
+      },
+      {
         "title": "Further Discount on 12 Month NBN Plans in December (e.g. Up to $25.81 off 25/10 $51.99 Plan for 1 Month) @ ARCTEL",
         "link": "https://www.ozbargain.com.au/node/989083",
         "price": 51.99,
@@ -524,18 +531,60 @@
         "price": 70.0,
         "date": "2026-11-05",
         "image": "https://files.ozbargain.com.au/n/47/981747l.jpg?h=63077e29"
-      },
-      {
-        "title": "nbn FTTP or HFC 750/50Mbps: Carbon Network $89/Month, ABB Direct Network $95/Month @ Carbon Comms",
-        "link": "https://www.ozbargain.com.au/node/981661",
-        "price": 89.0,
-        "date": "2026-11-04",
-        "image": null
       }
     ]
   },
   "Games": {
     "deals": [
+      {
+        "title": "[PC, Steam] Free - Train Simulator Classic & The Holiday Express DLC @ Steam",
+        "link": "https://www.ozbargain.com.au/node/989422",
+        "price": null,
+        "date": "2026-12-18",
+        "image": "https://files.ozbargain.com.au/n/22/989422l.jpg?h=01c1a8ca"
+      },
+      {
+        "title": "[Switch] Boomerang Fu $11.25, Golf Story $2.25, Ys Origin $3, Streets of Rage 4 $7.50, Trine: UC $8.99 @ Nintendo eShop",
+        "link": "https://www.ozbargain.com.au/node/989421",
+        "price": 11.25,
+        "date": "2026-12-18",
+        "image": "https://files.ozbargain.com.au/n/21/989421l.jpg?h=8db66c5b"
+      },
+      {
+        "title": "[Switch 2] Final Fantasy VII Remake Intergrade $13.99, Final Fantasy VII Rebirth $12.74 @ Nintendo eShop",
+        "link": "https://www.ozbargain.com.au/node/989419",
+        "price": 13.99,
+        "date": "2026-12-18",
+        "image": "https://files.ozbargain.com.au/n/19/989419l.jpg?h=c2c7205d"
+      },
+      {
+        "title": "[Android, Epic] Free - The Dark Meadow @ Epic Games",
+        "link": "https://www.ozbargain.com.au/node/989417",
+        "price": null,
+        "date": "2026-12-18",
+        "image": "https://files.ozbargain.com.au/n/17/989417l.jpg?h=ec8508e5"
+      },
+      {
+        "title": "[PC, Epic] Free - My Time at Sandrock @ Epic Games",
+        "link": "https://www.ozbargain.com.au/node/989416",
+        "price": null,
+        "date": "2026-12-18",
+        "image": "https://files.ozbargain.com.au/n/16/989416l.jpg?h=323fb7b5"
+      },
+      {
+        "title": "[Switch 2] Metaphor: ReFantazio $59.56 + Delivery ($0 Prime/$59 Spend) @ Amazon US via AU",
+        "link": "https://www.ozbargain.com.au/node/989407",
+        "price": 59.56,
+        "date": "2026-12-17",
+        "image": "https://files.ozbargain.com.au/n/07/989407l.jpg?h=5b3dc4a3"
+      },
+      {
+        "title": "Xbox Kingdom Come Deliverance Royal Edition (Including All DLCs) $8.24 OR Free Play With Ads On Cloud. Digital Download @ Xbox",
+        "link": "https://www.ozbargain.com.au/node/989384",
+        "price": 8.24,
+        "date": "2026-12-17",
+        "image": "https://files.ozbargain.com.au/n/84/989384l.jpg?h=1c862e00"
+      },
       {
         "title": "TheA1200 by Retro Games Ltd. (Replica Amiga 1200) $349.95 Delivered @ Amazon AU",
         "link": "https://www.ozbargain.com.au/node/989370",
@@ -591,55 +640,6 @@
         "price": 47.0,
         "date": "2026-12-17",
         "image": "https://files.ozbargain.com.au/n/75/989275l.jpg?h=e4e4738b"
-      },
-      {
-        "title": "MSI Cyborg 15 Gaming Laptop (i7-13620H, RTX 4050, 16GB, 512GB, 144Hz) $1,549 Delivered + Free HyperX Headset @ Hub by Triforce",
-        "link": "https://www.ozbargain.com.au/node/989254",
-        "price": 1549.0,
-        "date": "2026-12-17",
-        "image": "https://files.ozbargain.com.au/n/54/989254l.jpg?h=32d9995f"
-      },
-      {
-        "title": "[PS4, PS5] Resident Evil 4 (2023) $13.73 (75% Off) @ PlayStation",
-        "link": "https://www.ozbargain.com.au/node/989132",
-        "price": 13.73,
-        "date": "2026-12-16",
-        "image": "https://files.ozbargain.com.au/n/32/989132l.jpg?h=53ef1608"
-      },
-      {
-        "title": "[PC, Epic] Free - Courier of the Dead @ Epic Games",
-        "link": "https://www.ozbargain.com.au/node/989128",
-        "price": null,
-        "date": "2026-12-16",
-        "image": "https://files.ozbargain.com.au/n/28/989128l.jpg?h=69e87db7"
-      },
-      {
-        "title": "[Android] Star Wars: KOTOR $6.80 (Was $16.99), KOTOR II $10 (Was $24.99) @ Google Play",
-        "link": "https://www.ozbargain.com.au/node/989111",
-        "price": 6.8,
-        "date": "2026-12-16",
-        "image": "https://files.ozbargain.com.au/n/11/989111l.jpg?h=105c171e"
-      },
-      {
-        "title": "Nintendo Switch 2 $619.25 Delivered @ Mwave",
-        "link": "https://www.ozbargain.com.au/node/989101",
-        "price": 619.25,
-        "date": "2026-12-15",
-        "image": "https://files.ozbargain.com.au/n/01/989101l.jpg?h=90dd529e"
-      },
-      {
-        "title": "[Switch 2] Sonic Racing: CrossWorlds $49.30 + Delivery ($0 Prime/$59 Spend) @ Amazon US via AU",
-        "link": "https://www.ozbargain.com.au/node/989000",
-        "price": 49.3,
-        "date": "2026-12-15",
-        "image": "https://files.ozbargain.com.au/n/00/989000l.jpg?h=a1e9b20d"
-      },
-      {
-        "title": "[PS5] Resident Evil Requiem $53.97 @ PlayStation Store",
-        "link": "https://www.ozbargain.com.au/node/988993",
-        "price": 53.97,
-        "date": "2026-12-15",
-        "image": "https://files.ozbargain.com.au/n/93/988993l.jpg?h=769b9f83"
       }
     ]
   },
