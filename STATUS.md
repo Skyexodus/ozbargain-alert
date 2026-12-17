@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-17 01:33 (UTC)_
+_Last checked: 2026-12-17 07:45 (UTC)_
 
 ## Specific items
 
@@ -13,6 +13,7 @@ _Last checked: 2026-12-17 01:33 (UTC)_
 
 ### Whisky
 
+- 2026-12-17 · $79.99 · [[Back Order] Laphroaig 10 Year Old Islay Single Malt Scotch Whiskey 700ml $79.99 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/989352)
 - 2026-12-12 · $209.99 · [Johnnie Walker Blue Label Whisky 700ml $209.99 + Shipping ($0 to Metro) @ Kent Street Cellars](https://www.ozbargain.com.au/node/988598)
 - 2026-12-11 · $125.00 · [Lagavulin 16yo 43% Single Malt Scotch Whisky 700ml $125 Express Delivered / C&C @ Liquorland (Excl. NT)](https://www.ozbargain.com.au/node/988540)
 - 2026-12-05 · $95.00 · [Aberlour 12yo Scotch Whisky 700ml $95 + Delivery ($0 C&C) @ BWS](https://www.ozbargain.com.au/node/987544)
@@ -22,7 +23,6 @@ _Last checked: 2026-12-17 01:33 (UTC)_
 - 2026-10-29 · $84.99 · [[Prime] Singleton of Dufftown 15 Years Old 40.0% Speyside Single Malt Scotch Whisky 700ml $84.99 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/980782)
 - 2026-10-23 · $79.99 · [Archie Rose Single Malt Whisky $79.99 @ ALDI (Excl. QLD, SA)](https://www.ozbargain.com.au/node/980115)
 - 2026-10-20 · $40.00 · [Liquorland: Upsized 22% Cashback (Maximum $40 Cashback Per Order, Coupon Usage & Exclusions Apply) @ TopCashback](https://www.ozbargain.com.au/node/979629)
-- 2026-10-18 · $220.00 · [2x Aberlour A'Bunadh Single Malt Scotch Whisky 700ml $220 (Member's Price) Delivered/C&C @ Dan Murphy's](https://www.ozbargain.com.au/node/979394)
 
 ### NAS
 
@@ -52,6 +52,7 @@ _Last checked: 2026-12-17 01:33 (UTC)_
 
 ### SSD
 
+- 2026-12-17 · $4,399.00 · [HP OMEN 35L Gaming Desktop: Intel Ultra 7 270K, 32GB RAM, 2TB SSD, RTX 5080 $4399 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989338)
 - 2026-12-17 · $855.00 · [HP OmniBook 5 Laptop 14" 2K OLED Intel 5 320 16GB 512GB SSD $855 @ eBay Australia](https://www.ozbargain.com.au/node/989327)
 - 2026-12-17 · $3,499.20 · [HP Omen Gaming Laptop 14" 3K OLED Intel Ultra 9 285H 64GB 1TB SSD RTX 5070 $3499.20 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989321)
 - 2026-12-17 · $1,249.00 · [Dell XPS 13 13.4" Laptop: Intel Core 5, 16GB RAM, 512GB SSD $1249 ($1239 Price Check) + Delivery (C&C/ in-Store) @ The Good Guys](https://www.ozbargain.com.au/node/989312)
@@ -61,7 +62,6 @@ _Last checked: 2026-12-17 01:33 (UTC)_
 - 2026-12-16 · $2,652.30 · [Apple MacBook Air 15 (2026 M5 Chip, 24GB RAM 1TB SSD, Midnight) $2,652.30 (RRP $3,249) Delivered @ Amazon AU (OW PB $2,519.69)](https://www.ozbargain.com.au/node/989213)
 - 2026-12-15 · $1,699.00 · [Gaming PC: Ryzen 5 9600X, RTX 5060 Ti 8GB, 16GB RAM, 1TB SSD $1699 + Free RiTONA Hoodie & Stand + $40 Del (VIC C&C) @ Radium PCs](https://www.ozbargain.com.au/node/988988)
 - 2026-12-15 · $745.00 · [HP All-in-One Desktop PC: AMD Ryzen AI 7 350, 8GB RAM, 512GB SSD, 27" FHD IPS Display $745 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/988982)
-- 2026-12-15 · $239.00 · [[Used] Toshiba Portege X30–Intel Core i7-8550U, 16GB RAM, 256GB SSD, FHD Touchscreen, Win11 $239 Delivered and More @Corporatepc](https://www.ozbargain.com.au/node/988970)
 
 ### NBN (home)
 
@@ -78,19 +78,20 @@ _Last checked: 2026-12-17 01:33 (UTC)_
 
 ### Games
 
+- 2026-12-17 · $349.95 · [TheA1200 by Retro Games Ltd. (Replica Amiga 1200) $349.95 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/989370)
+- 2026-12-17 · $39.00 · [[PS5] Marvel Tōkon: Fighting Souls $39 (RRP $109.95) + Delivery ($0 Prime/$59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/989362)
+- 2026-12-17 · price n/a · [[PC, Linux, Steam] Free - Dark Hill Museum of Death @ Steam](https://www.ozbargain.com.au/node/989350)
+- 2026-12-17 · $0.49 · [[Android, iOS] The Room $0.49, 2 $0.79, 3 & 4 $1.59 @ Google Play | The Room $0.49, 2 $0.99, 3 & 4 $1.99 @ Apple App Store](https://www.ozbargain.com.au/node/989343)
+- 2026-12-17 · $649.00 · [Nintendo Switch 2 Console $649 Delivered @ Amazon AU (Excl. NT)](https://www.ozbargain.com.au/node/989340)
 - 2026-12-17 · $79.00 · [PlayStation 5 DualSense Wireless Controllers $79 + Delivery ($0 C&C/In-store) @ JB Hi-Fi](https://www.ozbargain.com.au/node/989316)
 - 2026-12-17 · $44.00 · [[PS5] SAROS $44 + Delivery ($0 with Prime/$59 Spend) @ Amazon AU | + Delivery ($0 C&C/In-Store) @ JB Hi-Fi](https://www.ozbargain.com.au/node/989299)
 - 2026-12-17 · $47.00 · [[Switch 2] Diablo IV: Age of Hatred Collection $47 + Delivery ($0 C&C/In-Store) @ JB Hi-Fi](https://www.ozbargain.com.au/node/989275)
 - 2026-12-17 · $1,549.00 · [MSI Cyborg 15 Gaming Laptop (i7-13620H, RTX 4050, 16GB, 512GB, 144Hz) $1,549 Delivered + Free HyperX Headset @ Hub by Triforce](https://www.ozbargain.com.au/node/989254)
 - 2026-12-16 · $13.73 · [[PS4, PS5] Resident Evil 4 (2023) $13.73 (75% Off) @ PlayStation](https://www.ozbargain.com.au/node/989132)
-- 2026-12-16 · price n/a · [[PC, Epic] Free - Courier of the Dead @ Epic Games](https://www.ozbargain.com.au/node/989128)
-- 2026-12-16 · $6.80 · [[Android] Star Wars: KOTOR $6.80 (Was $16.99), KOTOR II $10 (Was $24.99) @ Google Play](https://www.ozbargain.com.au/node/989111)
-- 2026-12-15 · $619.25 · [Nintendo Switch 2 $619.25 Delivered @ Mwave](https://www.ozbargain.com.au/node/989101)
-- 2026-12-15 · $49.30 · [[Switch 2] Sonic Racing: CrossWorlds $49.30 + Delivery ($0 Prime/$59 Spend) @ Amazon US via AU](https://www.ozbargain.com.au/node/989000)
-- 2026-12-15 · $53.97 · [[PS5] Resident Evil Requiem $53.97 @ PlayStation Store](https://www.ozbargain.com.au/node/988993)
 
 ### Drinks
 
+- 2026-12-17 · $10.00 · [Free Reg Chips & 375ml Drink with $10 Spend @ Oporto (App and Account Required)](https://www.ozbargain.com.au/node/989351)
 - 2026-12-16 · $39.99 · [[NSW, ACT] 1/2 Price: Wagyu Porterhouse $39.99/kg, Kettle Chips $2.99, Arnott's Shapes $1.99, Cold Power 2L $11.99 @ Supabarn](https://www.ozbargain.com.au/node/989214)
 - 2026-12-16 · $2.00 · [½ Price: Arnott’s Shapes Crackers 160-190g $2.00 @ Woolworths + 87 More](https://www.ozbargain.com.au/node/989190)
 - 2026-12-14 · $15.00 · [½ Price: Cobram Estate Ultra-Premium Olive Oil 500mL $15.00 at Coles + 82 More](https://www.ozbargain.com.au/node/988877)
@@ -100,7 +101,6 @@ _Last checked: 2026-12-17 01:33 (UTC)_
 - 2026-11-30 · $12.50 · [½ Price: Cobram Estate Extra Virgin Olive Oil 750mL $12.50 at Coles + 197 More @ Coles and Woolworths](https://www.ozbargain.com.au/node/986633)
 - 2026-11-24 · $15.99 · [Kirks Creamy Soda, Lemon Squash, Pasito, SF Pasito 20x 375ml $15.99 ($15.19 S&S) + Del ($0 with Prime/ $59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/985196)
 - 2026-11-24 · $1.65 · [Sunkist Orange 1.25L $1.65 + Delivery ($0 Prime/$59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/985091)
-- 2026-11-17 · $57.50 · [Monster Energy Drink Juice Bad Apple 24x 500ml $57.50 ($54.62 Sub & Save) + Delivery ($0 Prime/ $59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/983762)
 
 ### Students
 
