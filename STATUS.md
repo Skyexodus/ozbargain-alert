@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-17 19:22 (UTC)_
+_Last checked: 2026-12-17 22:58 (UTC)_
 
 ## Specific items
 
@@ -13,6 +13,7 @@ _Last checked: 2026-12-17 19:22 (UTC)_
 
 ### Whisky
 
+- 2026-12-18 · $99.00 · [Starward Fortis Single Malt Whisky 700 ml $99 (RRP $150.99) Delivered @ Amazon AU Amazon](https://www.ozbargain.com.au/node/989454)
 - 2026-12-17 · $79.99 · [[Back Order] Laphroaig 10 Year Old Islay Single Malt Scotch Whiskey 700ml $79.99 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/989352)
 - 2026-12-12 · $209.99 · [Johnnie Walker Blue Label Whisky 700ml $209.99 + Shipping ($0 to Metro) @ Kent Street Cellars](https://www.ozbargain.com.au/node/988598)
 - 2026-12-11 · $125.00 · [Lagavulin 16yo 43% Single Malt Scotch Whisky 700ml $125 Express Delivered / C&C @ Liquorland (Excl. NT)](https://www.ozbargain.com.au/node/988540)
@@ -22,7 +23,6 @@ _Last checked: 2026-12-17 19:22 (UTC)_
 - 2026-10-29 · $108.00 · [Aberlour A'Bunadh Single Malt Scotch Whisky 700ml $108 (Member's Price) + Del ($0 C&C/ to Metro with $149 Order) @ Dan Murphy's](https://www.ozbargain.com.au/node/980873)
 - 2026-10-29 · $84.99 · [[Prime] Singleton of Dufftown 15 Years Old 40.0% Speyside Single Malt Scotch Whisky 700ml $84.99 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/980782)
 - 2026-10-23 · $79.99 · [Archie Rose Single Malt Whisky $79.99 @ ALDI (Excl. QLD, SA)](https://www.ozbargain.com.au/node/980115)
-- 2026-10-20 · $40.00 · [Liquorland: Upsized 22% Cashback (Maximum $40 Cashback Per Order, Coupon Usage & Exclusions Apply) @ TopCashback](https://www.ozbargain.com.au/node/979629)
 
 ### NAS
 
@@ -78,16 +78,16 @@ _Last checked: 2026-12-17 19:22 (UTC)_
 
 ### Games
 
-- 2026-12-18 · price n/a · [[PC, Steam] Free - Train Simulator Classic & The Holiday Express DLC @ Steam](https://www.ozbargain.com.au/node/989422)
-- 2026-12-18 · $11.25 · [[Switch] Boomerang Fu $11.25, Golf Story $2.25, Ys Origin $3, Streets of Rage 4 $7.50, Trine: UC $8.99 @ Nintendo eShop](https://www.ozbargain.com.au/node/989421)
-- 2026-12-18 · $13.99 · [[Switch 2] Final Fantasy VII Remake Intergrade $13.99, Final Fantasy VII Rebirth $12.74 @ Nintendo eShop](https://www.ozbargain.com.au/node/989419)
-- 2026-12-18 · price n/a · [[Android, Epic] Free - The Dark Meadow @ Epic Games](https://www.ozbargain.com.au/node/989417)
-- 2026-12-18 · price n/a · [[PC, Epic] Free - My Time at Sandrock @ Epic Games](https://www.ozbargain.com.au/node/989416)
-- 2026-12-17 · $59.56 · [[Switch 2] Metaphor: ReFantazio $59.56 + Delivery ($0 Prime/$59 Spend) @ Amazon US via AU](https://www.ozbargain.com.au/node/989407)
-- 2026-12-17 · $8.24 · [Xbox Kingdom Come Deliverance Royal Edition (Including All DLCs) $8.24 OR Free Play With Ads On Cloud. Digital Download @ Xbox](https://www.ozbargain.com.au/node/989384)
-- 2026-12-17 · $349.95 · [TheA1200 by Retro Games Ltd. (Replica Amiga 1200) $349.95 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/989370)
-- 2026-12-17 · $39.00 · [[PS5] Marvel Tōkon: Fighting Souls $39 (RRP $109.95) + Delivery ($0 Prime/$59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/989362)
-- 2026-12-17 · price n/a · [[PC, Linux, Steam] Free - Dark Hill Museum of Death @ Steam](https://www.ozbargain.com.au/node/989350)
+- 2026-12-18 · $2.49 · [[PC] Yakuza Kiwami 2 $2.49 @ Steam](https://www.ozbargain.com.au/node/989452)
+- 2026-12-18 · $26.25 · [[Switch 2] Middle-Earth: Shadow Bundle $26.25 ATL @Nintendo eShop](https://www.ozbargain.com.au/node/989448)
+- 2026-12-18 · $59.00 · [[PS5] Call of Duty: Modern Warfare 4 $59 + Delivery @ Target, Officeworks, Kmart](https://www.ozbargain.com.au/node/989438)
+- 2026-12-18 · price n/a · [[Steam] Free - 3 Steam Stickers for Going Through Your Steam Discovery Queue (Steam Winter Sale 2026) @ Steam](https://www.ozbargain.com.au/node/989437)
+- 2026-12-18 · $22.12 · [[Switch, Switch 2] Hollow Knight: Silksong $22.12 (Was $29.50) @ Nintendo eShop](https://www.ozbargain.com.au/node/989436)
+- 2026-12-18 · $39.00 · [[PS5] Saros $39 + Delivery ($0 with OnePass/$60 Spend/C&C) @ Target](https://www.ozbargain.com.au/node/989434)
+- 2026-12-18 · $2.65 · [[Steam] Dome Keeper $2.65 @ Steam](https://www.ozbargain.com.au/node/989430)
+- 2026-12-18 · price n/a · [SHiFT Code for All Borderlands Franchise Games - 5 Golden/Skeleton Keys @ Gearbox Software](https://www.ozbargain.com.au/node/989429)
+- 2026-12-18 · $31.48 · [[Switch 2] Daemon X Machina: Titanic Scion $31.48 @ Nintendo eShop](https://www.ozbargain.com.au/node/989428)
+- 2026-12-18 · $17.00 · [[Steam] The Nugget (Outback Gold Mining Sim, 1.0 Launch, PC/Mac) $17.00 (20% off) @ Steam](https://www.ozbargain.com.au/node/989427)
 
 ### Drinks
 
@@ -114,6 +114,7 @@ _Last checked: 2026-12-17 19:22 (UTC)_
 
 ### Electricity
 
+- 2026-12-18 · $220.00 · [Switch with Econnex (Stay Connected 45 Days) for Cashback: $220 Electricity @ TopCashback AU](https://www.ozbargain.com.au/node/989442)
 - 2026-12-12 · $200.00 · [Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $200 Electricity, $120 Gas, $150 Broadband @ TopCashback AU](https://www.ozbargain.com.au/node/988564)
 - 2026-12-07 · $200.00 · [[VIC] $200 Electricity + $200 Gas Bill Credits for New and Moving VIC Customers @ EnergyAustralia](https://www.ozbargain.com.au/node/987833)
 - 2026-11-26 · $120.00 · [[NSW, VIC, QLD, SA] Refer Friend to OVO Energy Plan & Get $120 Bill Credits (Paid over 12 Months) @ OVO Energy](https://www.ozbargain.com.au/node/985760)
@@ -123,7 +124,6 @@ _Last checked: 2026-12-17 19:22 (UTC)_
 - 2026-11-14 · $300.00 · [[QLD] Sign up for Electricity and Get $300 Credit after 6 Months @ Sumo](https://www.ozbargain.com.au/node/983052)
 - 2026-11-13 · $0.00 · [[VIC] Black Friday: Free 8kW Inverter Upgrade with 24.5kWh Home Battery, $0 Hardware + $1,800 Standard Install @ Fig Energy](https://www.ozbargain.com.au/node/982865)
 - 2026-11-13 · $300.00 · [Switch SME Electricity to Origin Energy and get a $300 Gift Card @ Econnex](https://www.ozbargain.com.au/node/982851)
-- 2026-11-08 · $150.00 · [[NSW, QLD, VIC] AGL $150 Bill Credits Per Fuel with Smart Saver Plan (90 Days) + $200 Prepaid GC (30 Days) @ Westpac Rewards](https://www.ozbargain.com.au/node/982084)
 
 ### Wine fridge
 
