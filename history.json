@@ -320,6 +320,13 @@
   "SSD": {
     "deals": [
       {
+        "title": "[Refurb] Lenovo ThinkCentre M70q Tiny PC (i5-10400t, 16GB RAM, 256GB NVMe SSD, Win 11 Pro) $240 Delivered @ Bufferstock",
+        "link": "https://www.ozbargain.com.au/node/989491",
+        "price": 240.0,
+        "date": "2026-12-18",
+        "image": "https://files.ozbargain.com.au/n/91/989491l.jpg?h=ccab5ba1"
+      },
+      {
         "title": "HP OMEN 35L Gaming Desktop: Intel Ultra 7 270K, 32GB RAM, 2TB SSD, RTX 5080 $4399 Delivered @ HP eBay",
         "link": "https://www.ozbargain.com.au/node/989338",
         "price": 4399.0,
@@ -416,18 +423,18 @@
         "price": 4099.0,
         "date": "2026-12-10",
         "image": "https://files.ozbargain.com.au/n/42/988342l.jpg?h=294eb242"
-      },
-      {
-        "title": "Apple MacBook Pro 14.2-Inch Proled XDR M5 Pro 24GB RAM 1TB SSD $4299.00 (RRP $4599) Delivered @ IITSUPPORT",
-        "link": "https://www.ozbargain.com.au/node/988031",
-        "price": 4299.0,
-        "date": "2026-12-09",
-        "image": "https://files.ozbargain.com.au/n/31/988031l.jpg?h=30d8acd6"
       }
     ]
   },
   "NBN (home)": {
     "deals": [
+      {
+        "title": "Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $120 Broadband, $340 Electricity+Gas @ TopCashback AU",
+        "link": "https://www.ozbargain.com.au/node/989512",
+        "price": 120.0,
+        "date": "2026-12-18",
+        "image": "https://files.ozbargain.com.au/n/12/989512l.jpg?h=e1ea34a2"
+      },
       {
         "title": "nbn FTTP/HFC 500/50 $79.99/M for 24-M, 50% off for 2-Months, 750/50 Until 31/1 (Existing Exetel & Superloop Customers) @ Arctel",
         "link": "https://www.ozbargain.com.au/node/989396",
@@ -525,18 +532,46 @@
         "price": 100.0,
         "date": "2026-11-06",
         "image": "https://files.ozbargain.com.au/n/34/981934l.jpg?h=56d0a818"
-      },
-      {
-        "title": "nbn 100/20 or 500/50 $70/Month, 1000/100 $85/Month for 12 Months (New and Existing Customers) @ Belong",
-        "link": "https://www.ozbargain.com.au/node/981747",
-        "price": 70.0,
-        "date": "2026-11-05",
-        "image": "https://files.ozbargain.com.au/n/47/981747l.jpg?h=63077e29"
       }
     ]
   },
   "Games": {
     "deals": [
+      {
+        "title": "[PC, Steam] A Plague Tale: Innocence $6.49 @ Steam",
+        "link": "https://www.ozbargain.com.au/node/989521",
+        "price": 6.49,
+        "date": "2026-12-18",
+        "image": "https://files.ozbargain.com.au/n/21/989521l.jpg?h=9a713c2a"
+      },
+      {
+        "title": "[Switch] Hollow Knight $8.75, GRIS $3.49, The Messenger $5.25, Loop Hero $3.75, Immortals Fenyx Rising $5.99 @ Nintendo eShop",
+        "link": "https://www.ozbargain.com.au/node/989520",
+        "price": 8.75,
+        "date": "2026-12-18",
+        "image": "https://files.ozbargain.com.au/n/20/989520l.jpg?h=ade4e018"
+      },
+      {
+        "title": "[PC, Steam] Command & Conquer Remastered Collection $2.99, Command & Conquer The Ultimate Collection $11.28 @ Steam",
+        "link": "https://www.ozbargain.com.au/node/989517",
+        "price": 2.99,
+        "date": "2026-12-18",
+        "image": "https://files.ozbargain.com.au/n/17/989517l.jpg?h=cd8123e7"
+      },
+      {
+        "title": "SHiFT Code for Borderlands 4 - \"Bad Augury\" Weapon Skin @ Gearbox Software",
+        "link": "https://www.ozbargain.com.au/node/989514",
+        "price": null,
+        "date": "2026-12-18",
+        "image": null
+      },
+      {
+        "title": "Backbone One Gen 2 (Lightning) Mobile Gaming Controller for iPhone $35 + Delivery ($0 C&C) @ JB Hi-Fi",
+        "link": "https://www.ozbargain.com.au/node/989508",
+        "price": 35.0,
+        "date": "2026-12-18",
+        "image": "https://files.ozbargain.com.au/n/08/989508l.jpg?h=e43a824f"
+      },
       {
         "title": "[PC] Minecraft: Java & Bedrock for PC: Standard Edition $35.21 @ Minecraft",
         "link": "https://www.ozbargain.com.au/node/989479",
@@ -606,41 +641,6 @@
         "price": 39.0,
         "date": "2026-12-18",
         "image": "https://files.ozbargain.com.au/n/34/989434l.jpg?h=bfc5bed0"
-      },
-      {
-        "title": "[Steam] Dome Keeper $2.65 @ Steam",
-        "link": "https://www.ozbargain.com.au/node/989430",
-        "price": 2.65,
-        "date": "2026-12-18",
-        "image": "https://files.ozbargain.com.au/n/30/989430l.jpg?h=da3e6119"
-      },
-      {
-        "title": "SHiFT Code for All Borderlands Franchise Games - 5 Golden/Skeleton Keys @ Gearbox Software",
-        "link": "https://www.ozbargain.com.au/node/989429",
-        "price": null,
-        "date": "2026-12-18",
-        "image": "https://files.ozbargain.com.au/n/29/989429l.jpg?h=dc8eb0a6"
-      },
-      {
-        "title": "[Switch 2] Daemon X Machina: Titanic Scion $31.48 @ Nintendo eShop",
-        "link": "https://www.ozbargain.com.au/node/989428",
-        "price": 31.48,
-        "date": "2026-12-18",
-        "image": "https://files.ozbargain.com.au/n/28/989428l.jpg?h=e13d8d46"
-      },
-      {
-        "title": "[Steam] The Nugget (Outback Gold Mining Sim, 1.0 Launch, PC/Mac) $17.00 (20% off) @ Steam",
-        "link": "https://www.ozbargain.com.au/node/989427",
-        "price": 17.0,
-        "date": "2026-12-18",
-        "image": "https://files.ozbargain.com.au/n/27/989427l.jpg?h=600d0e89"
-      },
-      {
-        "title": "[Switch 2] Sonic Racing: CrossWorlds $29.97 @ Nintendo eShop",
-        "link": "https://www.ozbargain.com.au/node/989426",
-        "price": 29.97,
-        "date": "2026-12-18",
-        "image": "https://files.ozbargain.com.au/n/26/989426l.jpg?h=fc86a540"
       }
     ]
   },
@@ -865,6 +865,13 @@
   "Electricity": {
     "deals": [
       {
+        "title": "Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $120 Broadband, $340 Electricity+Gas @ TopCashback AU",
+        "link": "https://www.ozbargain.com.au/node/989512",
+        "price": 120.0,
+        "date": "2026-12-18",
+        "image": "https://files.ozbargain.com.au/n/12/989512l.jpg?h=e1ea34a2"
+      },
+      {
         "title": "Switch with Econnex (Stay Connected 45 Days) for Cashback: $220 Electricity @ TopCashback AU",
         "link": "https://www.ozbargain.com.au/node/989442",
         "price": 220.0,
@@ -961,13 +968,6 @@
         "price": 50.0,
         "date": "2026-11-03",
         "image": "https://files.ozbargain.com.au/n/85/981485l.jpg?h=2c0afc63"
-      },
-      {
-        "title": "[NSW] Sign up for Electricity and Get $120 Credit after 6 Months @ Sumo",
-        "link": "https://www.ozbargain.com.au/node/981265",
-        "price": 120.0,
-        "date": "2026-11-02",
-        "image": "https://files.ozbargain.com.au/n/65/981265l.jpg?h=54565623"
       }
     ]
   },

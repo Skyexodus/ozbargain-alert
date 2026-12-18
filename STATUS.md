@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-18 02:04 (UTC)_
+_Last checked: 2026-12-18 08:07 (UTC)_
 
 ## Specific items
 
@@ -52,6 +52,7 @@ _Last checked: 2026-12-18 02:04 (UTC)_
 
 ### SSD
 
+- 2026-12-18 · $240.00 · [[Refurb] Lenovo ThinkCentre M70q Tiny PC (i5-10400t, 16GB RAM, 256GB NVMe SSD, Win 11 Pro) $240 Delivered @ Bufferstock](https://www.ozbargain.com.au/node/989491)
 - 2026-12-17 · $4,399.00 · [HP OMEN 35L Gaming Desktop: Intel Ultra 7 270K, 32GB RAM, 2TB SSD, RTX 5080 $4399 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989338)
 - 2026-12-17 · $855.00 · [HP OmniBook 5 Laptop 14" 2K OLED Intel 5 320 16GB 512GB SSD $855 @ eBay Australia](https://www.ozbargain.com.au/node/989327)
 - 2026-12-17 · $3,499.20 · [HP Omen Gaming Laptop 14" 3K OLED Intel Ultra 9 285H 64GB 1TB SSD RTX 5070 $3499.20 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989321)
@@ -61,10 +62,10 @@ _Last checked: 2026-12-18 02:04 (UTC)_
 - 2026-12-16 · $4,399.00 · [HP OMEN 45L Gaming PC: Intel Core Ultra 7 265K CPU, RTX 5080 16GB GPU, 32GB RAM, 2TB SSD, 2TB HDD $4399 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989220)
 - 2026-12-16 · $2,652.30 · [Apple MacBook Air 15 (2026 M5 Chip, 24GB RAM 1TB SSD, Midnight) $2,652.30 (RRP $3,249) Delivered @ Amazon AU (OW PB $2,519.69)](https://www.ozbargain.com.au/node/989213)
 - 2026-12-15 · $1,699.00 · [Gaming PC: Ryzen 5 9600X, RTX 5060 Ti 8GB, 16GB RAM, 1TB SSD $1699 + Free RiTONA Hoodie & Stand + $40 Del (VIC C&C) @ Radium PCs](https://www.ozbargain.com.au/node/988988)
-- 2026-12-15 · $745.00 · [HP All-in-One Desktop PC: AMD Ryzen AI 7 350, 8GB RAM, 512GB SSD, 27" FHD IPS Display $745 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/988982)
 
 ### NBN (home)
 
+- 2026-12-18 · $120.00 · [Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $120 Broadband, $340 Electricity+Gas @ TopCashback AU](https://www.ozbargain.com.au/node/989512)
 - 2026-12-17 · $79.99 · [nbn FTTP/HFC 500/50 $79.99/M for 24-M, 50% off for 2-Months, 750/50 Until 31/1 (Existing Exetel & Superloop Customers) @ Arctel](https://www.ozbargain.com.au/node/989396)
 - 2026-12-15 · $51.99 · [Further Discount on 12 Month NBN Plans in December (e.g. Up to $25.81 off 25/10 $51.99 Plan for 1 Month) @ ARCTEL](https://www.ozbargain.com.au/node/989083)
 - 2026-12-12 · $200.00 · [Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $200 Electricity, $120 Gas, $150 Broadband @ TopCashback AU](https://www.ozbargain.com.au/node/988564)
@@ -74,20 +75,19 @@ _Last checked: 2026-12-18 02:04 (UTC)_
 - 2026-11-26 · $35.00 · [AGL Energy Customers: 50% off nbn for 3 Months: 25/10 $35/M, 100/20 or 500/50 $47/M (BYO Modem, New nbn Connections Only) @ AGL](https://www.ozbargain.com.au/node/985735)
 - 2026-11-18 · $69.00 · [nbn FTTP or HFC 500/50 $69/month for 6 Months  (New Customers, $99/Month Ongoing) @ Superloop](https://www.ozbargain.com.au/node/983857)
 - 2026-11-16 · $45.99 · [nbn 25/10 $45.99/M for 6 Months, 750/50 $80/M or 1000/100 $90/M for 12-Months, Eero 7 $0 After 18-Months (New Customer) @ Arctel](https://www.ozbargain.com.au/node/983398)
-- 2026-11-16 · $60.99 · [nbn FTTP/HFC 500/50 $60.99/Month for 6 Months ($92.99 Ongoing) + $100 Visa Gift Card (New Customers) @ Dodo via Finder](https://www.ozbargain.com.au/node/983386)
 
 ### Games
 
+- 2026-12-18 · $6.49 · [[PC, Steam] A Plague Tale: Innocence $6.49 @ Steam](https://www.ozbargain.com.au/node/989521)
+- 2026-12-18 · $8.75 · [[Switch] Hollow Knight $8.75, GRIS $3.49, The Messenger $5.25, Loop Hero $3.75, Immortals Fenyx Rising $5.99 @ Nintendo eShop](https://www.ozbargain.com.au/node/989520)
+- 2026-12-18 · $2.99 · [[PC, Steam] Command & Conquer Remastered Collection $2.99, Command & Conquer The Ultimate Collection $11.28 @ Steam](https://www.ozbargain.com.au/node/989517)
+- 2026-12-18 · price n/a · [SHiFT Code for Borderlands 4 - "Bad Augury" Weapon Skin @ Gearbox Software](https://www.ozbargain.com.au/node/989514)
+- 2026-12-18 · $35.00 · [Backbone One Gen 2 (Lightning) Mobile Gaming Controller for iPhone $35 + Delivery ($0 C&C) @ JB Hi-Fi](https://www.ozbargain.com.au/node/989508)
 - 2026-12-18 · $35.21 · [[PC] Minecraft: Java & Bedrock for PC: Standard Edition $35.21 @ Minecraft](https://www.ozbargain.com.au/node/989479)
 - 2026-12-18 · $21.98 · [[Switch 1] NieR:Automata The End of YoRHa Edition $21.98 @ Nintendo eShop AU](https://www.ozbargain.com.au/node/989477)
 - 2026-12-18 · $29.97 · [Magic: The Gathering Marvel Super Heroes Collector Booster $29.97, Gift Bundle $72 + Delivery ($0 C&C) @ EB Games](https://www.ozbargain.com.au/node/989476)
 - 2026-12-18 · $29.98 · [[Switch 2] Red Dead Redemption: Nintendo Switch 2 Edition $29.98 @ Nintendo eShop](https://www.ozbargain.com.au/node/989474)
 - 2026-12-18 · $2.49 · [[PC] Yakuza Kiwami 2 $2.49 @ Steam](https://www.ozbargain.com.au/node/989452)
-- 2026-12-18 · $26.25 · [[Switch 2] Middle-Earth: Shadow Bundle $26.25 ATL @Nintendo eShop](https://www.ozbargain.com.au/node/989448)
-- 2026-12-18 · $59.00 · [[PS5] Call of Duty: Modern Warfare 4 $59 + Delivery @ Target, Officeworks, Kmart](https://www.ozbargain.com.au/node/989438)
-- 2026-12-18 · price n/a · [[Steam] Free - 3 Steam Stickers for Going Through Your Steam Discovery Queue (Steam Winter Sale 2026) @ Steam](https://www.ozbargain.com.au/node/989437)
-- 2026-12-18 · $22.12 · [[Switch, Switch 2] Hollow Knight: Silksong $22.12 (Was $29.50) @ Nintendo eShop](https://www.ozbargain.com.au/node/989436)
-- 2026-12-18 · $39.00 · [[PS5] Saros $39 + Delivery ($0 with OnePass/$60 Spend/C&C) @ Target](https://www.ozbargain.com.au/node/989434)
 
 ### Drinks
 
@@ -114,6 +114,7 @@ _Last checked: 2026-12-18 02:04 (UTC)_
 
 ### Electricity
 
+- 2026-12-18 · $120.00 · [Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $120 Broadband, $340 Electricity+Gas @ TopCashback AU](https://www.ozbargain.com.au/node/989512)
 - 2026-12-18 · $220.00 · [Switch with Econnex (Stay Connected 45 Days) for Cashback: $220 Electricity @ TopCashback AU](https://www.ozbargain.com.au/node/989442)
 - 2026-12-12 · $200.00 · [Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $200 Electricity, $120 Gas, $150 Broadband @ TopCashback AU](https://www.ozbargain.com.au/node/988564)
 - 2026-12-07 · $200.00 · [[VIC] $200 Electricity + $200 Gas Bill Credits for New and Moving VIC Customers @ EnergyAustralia](https://www.ozbargain.com.au/node/987833)
@@ -123,7 +124,6 @@ _Last checked: 2026-12-18 02:04 (UTC)_
 - 2026-11-16 · $4,284.00 · [[VIC, NSW] GreenVolt Pro 24.5kWh Home Battery Installed from $4,284 + Free 8kW Inverter Upgrade @ Green ESS](https://www.ozbargain.com.au/node/983321)
 - 2026-11-14 · $300.00 · [[QLD] Sign up for Electricity and Get $300 Credit after 6 Months @ Sumo](https://www.ozbargain.com.au/node/983052)
 - 2026-11-13 · $0.00 · [[VIC] Black Friday: Free 8kW Inverter Upgrade with 24.5kWh Home Battery, $0 Hardware + $1,800 Standard Install @ Fig Energy](https://www.ozbargain.com.au/node/982865)
-- 2026-11-13 · $300.00 · [Switch SME Electricity to Origin Energy and get a $300 Gift Card @ Econnex](https://www.ozbargain.com.au/node/982851)
 
 ### Wine fridge
 
