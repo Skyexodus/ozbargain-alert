@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-17 22:58 (UTC)_
+_Last checked: 2026-12-18 02:04 (UTC)_
 
 ## Specific items
 
@@ -78,16 +78,16 @@ _Last checked: 2026-12-17 22:58 (UTC)_
 
 ### Games
 
+- 2026-12-18 · $35.21 · [[PC] Minecraft: Java & Bedrock for PC: Standard Edition $35.21 @ Minecraft](https://www.ozbargain.com.au/node/989479)
+- 2026-12-18 · $21.98 · [[Switch 1] NieR:Automata The End of YoRHa Edition $21.98 @ Nintendo eShop AU](https://www.ozbargain.com.au/node/989477)
+- 2026-12-18 · $29.97 · [Magic: The Gathering Marvel Super Heroes Collector Booster $29.97, Gift Bundle $72 + Delivery ($0 C&C) @ EB Games](https://www.ozbargain.com.au/node/989476)
+- 2026-12-18 · $29.98 · [[Switch 2] Red Dead Redemption: Nintendo Switch 2 Edition $29.98 @ Nintendo eShop](https://www.ozbargain.com.au/node/989474)
 - 2026-12-18 · $2.49 · [[PC] Yakuza Kiwami 2 $2.49 @ Steam](https://www.ozbargain.com.au/node/989452)
 - 2026-12-18 · $26.25 · [[Switch 2] Middle-Earth: Shadow Bundle $26.25 ATL @Nintendo eShop](https://www.ozbargain.com.au/node/989448)
 - 2026-12-18 · $59.00 · [[PS5] Call of Duty: Modern Warfare 4 $59 + Delivery @ Target, Officeworks, Kmart](https://www.ozbargain.com.au/node/989438)
 - 2026-12-18 · price n/a · [[Steam] Free - 3 Steam Stickers for Going Through Your Steam Discovery Queue (Steam Winter Sale 2026) @ Steam](https://www.ozbargain.com.au/node/989437)
 - 2026-12-18 · $22.12 · [[Switch, Switch 2] Hollow Knight: Silksong $22.12 (Was $29.50) @ Nintendo eShop](https://www.ozbargain.com.au/node/989436)
 - 2026-12-18 · $39.00 · [[PS5] Saros $39 + Delivery ($0 with OnePass/$60 Spend/C&C) @ Target](https://www.ozbargain.com.au/node/989434)
-- 2026-12-18 · $2.65 · [[Steam] Dome Keeper $2.65 @ Steam](https://www.ozbargain.com.au/node/989430)
-- 2026-12-18 · price n/a · [SHiFT Code for All Borderlands Franchise Games - 5 Golden/Skeleton Keys @ Gearbox Software](https://www.ozbargain.com.au/node/989429)
-- 2026-12-18 · $31.48 · [[Switch 2] Daemon X Machina: Titanic Scion $31.48 @ Nintendo eShop](https://www.ozbargain.com.au/node/989428)
-- 2026-12-18 · $17.00 · [[Steam] The Nugget (Outback Gold Mining Sim, 1.0 Launch, PC/Mac) $17.00 (20% off) @ Steam](https://www.ozbargain.com.au/node/989427)
 
 ### Drinks
 
