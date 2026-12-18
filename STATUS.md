@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-18 19:40 (UTC)_
+_Last checked: 2026-12-18 23:06 (UTC)_
 
 ## Specific items
 
@@ -13,6 +13,7 @@ _Last checked: 2026-12-18 19:40 (UTC)_
 
 ### Whisky
 
+- 2026-12-19 · $99.00 · [Kilchoman Sanaig Islay Single Malt 700mL $99 (Was $152) + Delivery ($0 C&C) @ Liquorland + Up to 8% Cashback](https://www.ozbargain.com.au/node/989571)
 - 2026-12-18 · $99.00 · [Starward Fortis Single Malt Whisky 700 ml $99 (RRP $150.99) Delivered @ Amazon AU Amazon](https://www.ozbargain.com.au/node/989454)
 - 2026-12-17 · $79.99 · [[Back Order] Laphroaig 10 Year Old Islay Single Malt Scotch Whiskey 700ml $79.99 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/989352)
 - 2026-12-12 · $209.99 · [Johnnie Walker Blue Label Whisky 700ml $209.99 + Shipping ($0 to Metro) @ Kent Street Cellars](https://www.ozbargain.com.au/node/988598)
@@ -22,7 +23,6 @@ _Last checked: 2026-12-18 19:40 (UTC)_
 - 2026-11-02 · $79.99 · [[Prime] Singleton of Dufftown 15 Years Old 40% Speyside Single Malt Scotch Whisky 700ml $79.99 Delivered @ Amazon AU (Excl. NT)](https://www.ozbargain.com.au/node/981362)
 - 2026-10-29 · $108.00 · [Aberlour A'Bunadh Single Malt Scotch Whisky 700ml $108 (Member's Price) + Del ($0 C&C/ to Metro with $149 Order) @ Dan Murphy's](https://www.ozbargain.com.au/node/980873)
 - 2026-10-29 · $84.99 · [[Prime] Singleton of Dufftown 15 Years Old 40.0% Speyside Single Malt Scotch Whisky 700ml $84.99 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/980782)
-- 2026-10-23 · $79.99 · [Archie Rose Single Malt Whisky $79.99 @ ALDI (Excl. QLD, SA)](https://www.ozbargain.com.au/node/980115)
 
 ### NAS
 
@@ -52,6 +52,7 @@ _Last checked: 2026-12-18 19:40 (UTC)_
 
 ### SSD
 
+- 2026-12-19 · $639.20 · [HP OmniDesk Desktop AMD Ryzen 5 8500G, 1x16GB DDR5, 256GB SSD $639.20 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989570)
 - 2026-12-18 · $240.00 · [[Refurb] Lenovo ThinkCentre M70q Tiny PC (i5-10400t, 16GB RAM, 256GB NVMe SSD, Win 11 Pro) $240 Delivered @ Bufferstock](https://www.ozbargain.com.au/node/989491)
 - 2026-12-17 · $4,399.00 · [HP OMEN 35L Gaming Desktop: Intel Ultra 7 270K, 32GB RAM, 2TB SSD, RTX 5080 $4399 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989338)
 - 2026-12-17 · $855.00 · [HP OmniBook 5 Laptop 14" 2K OLED Intel 5 320 16GB 512GB SSD $855 @ eBay Australia](https://www.ozbargain.com.au/node/989327)
@@ -61,7 +62,6 @@ _Last checked: 2026-12-18 19:40 (UTC)_
 - 2026-12-16 · $1,346.47 · [Lenovo Yoga Slim 7 14IPH11 Aura Edition Laptop: Intel Core Ultra 5, 16GB RAM, 1TB SSD $1346.47 (RRP $2499) Delivered @ Amazon AU](https://www.ozbargain.com.au/node/989225)
 - 2026-12-16 · $4,399.00 · [HP OMEN 45L Gaming PC: Intel Core Ultra 7 265K CPU, RTX 5080 16GB GPU, 32GB RAM, 2TB SSD, 2TB HDD $4399 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989220)
 - 2026-12-16 · $2,652.30 · [Apple MacBook Air 15 (2026 M5 Chip, 24GB RAM 1TB SSD, Midnight) $2,652.30 (RRP $3,249) Delivered @ Amazon AU (OW PB $2,519.69)](https://www.ozbargain.com.au/node/989213)
-- 2026-12-15 · $1,699.00 · [Gaming PC: Ryzen 5 9600X, RTX 5060 Ti 8GB, 16GB RAM, 1TB SSD $1699 + Free RiTONA Hoodie & Stand + $40 Del (VIC C&C) @ Radium PCs](https://www.ozbargain.com.au/node/988988)
 
 ### NBN (home)
 
