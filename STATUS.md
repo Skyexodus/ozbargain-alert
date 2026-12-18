@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-18 14:59 (UTC)_
+_Last checked: 2026-12-18 19:40 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,9 @@ _Last checked: 2026-12-18 14:59 (UTC)_
 
 ### Games
 
+- 2026-12-19 · price n/a · [[PC, Mac, Steam] Free DLC: HITMAN WOA - The Undying Pack (Base Game Required) @ Steam](https://www.ozbargain.com.au/node/989566)
+- 2026-12-19 · price n/a · [[PC, Steam] Free - Vampire Party @ Steam](https://www.ozbargain.com.au/node/989564)
+- 2026-12-19 · price n/a · [[PC, Epic] Free - PlateUp! @ Epic Games](https://www.ozbargain.com.au/node/989562)
 - 2026-12-19 · price n/a · [[PC] Free - Circle Empires @ GOG](https://www.ozbargain.com.au/node/989560)
 - 2026-12-18 · $58.46 · [[PC, Steam] Baldur's Gate 3 $58.46 (35% off) @ Steam](https://www.ozbargain.com.au/node/989544)
 - 2026-12-18 · price n/a · [[PC, Steam] Free - Breathedge (Newsletter Subscription & Unlimited Steam Account Required) @ Fanatical](https://www.ozbargain.com.au/node/989542)
@@ -85,9 +88,6 @@ _Last checked: 2026-12-18 14:59 (UTC)_
 - 2026-12-18 · $6.49 · [[PC, Steam] A Plague Tale: Innocence $6.49 @ Steam](https://www.ozbargain.com.au/node/989521)
 - 2026-12-18 · $8.75 · [[Switch] Hollow Knight $8.75, GRIS $3.49, The Messenger $5.25, Loop Hero $3.75, Immortals Fenyx Rising $5.99 @ Nintendo eShop](https://www.ozbargain.com.au/node/989520)
 - 2026-12-18 · $2.99 · [[PC, Steam] Command & Conquer Remastered Collection $2.99, Command & Conquer The Ultimate Collection $11.28 @ Steam](https://www.ozbargain.com.au/node/989517)
-- 2026-12-18 · price n/a · [SHiFT Code for Borderlands 4 - "Bad Augury" Weapon Skin @ Gearbox Software](https://www.ozbargain.com.au/node/989514)
-- 2026-12-18 · $35.00 · [Backbone One Gen 2 (Lightning) Mobile Gaming Controller for iPhone $35 + Delivery ($0 C&C) @ JB Hi-Fi](https://www.ozbargain.com.au/node/989508)
-- 2026-12-18 · $35.21 · [[PC] Minecraft: Java & Bedrock for PC: Standard Edition $35.21 @ Minecraft](https://www.ozbargain.com.au/node/989479)
 
 ### Drinks
 
