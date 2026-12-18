@@ -538,6 +538,34 @@
   "Games": {
     "deals": [
       {
+        "title": "[PC] Free - Circle Empires @ GOG",
+        "link": "https://www.ozbargain.com.au/node/989560",
+        "price": null,
+        "date": "2026-12-19",
+        "image": "https://files.ozbargain.com.au/n/60/989560l.jpg?h=b07956e7"
+      },
+      {
+        "title": "[PC, Steam] Baldur's Gate 3 $58.46 (35% off) @ Steam",
+        "link": "https://www.ozbargain.com.au/node/989544",
+        "price": 58.46,
+        "date": "2026-12-18",
+        "image": "https://files.ozbargain.com.au/n/44/989544l.jpg?h=6837ddc5"
+      },
+      {
+        "title": "[PC, Steam] Free - Breathedge (Newsletter Subscription & Unlimited Steam Account Required) @ Fanatical",
+        "link": "https://www.ozbargain.com.au/node/989542",
+        "price": null,
+        "date": "2026-12-18",
+        "image": "https://files.ozbargain.com.au/n/42/989542l.jpg?h=71e8f4e4"
+      },
+      {
+        "title": "[PC, Steam] Banishers: Ghosts of New Eden Complete Edition $6.69 (92% off) @ Steam",
+        "link": "https://www.ozbargain.com.au/node/989533",
+        "price": 6.69,
+        "date": "2026-12-18",
+        "image": "https://files.ozbargain.com.au/n/33/989533l.jpg?h=8dc56625"
+      },
+      {
         "title": "[PC, Steam] A Plague Tale: Innocence $6.49 @ Steam",
         "link": "https://www.ozbargain.com.au/node/989521",
         "price": 6.49,
@@ -613,34 +641,6 @@
         "price": 26.25,
         "date": "2026-12-18",
         "image": "https://files.ozbargain.com.au/n/48/989448l.jpg?h=19827065"
-      },
-      {
-        "title": "[PS5] Call of Duty: Modern Warfare 4 $59 + Delivery @ Target, Officeworks, Kmart",
-        "link": "https://www.ozbargain.com.au/node/989438",
-        "price": 59.0,
-        "date": "2026-12-18",
-        "image": "https://files.ozbargain.com.au/n/38/989438l.jpg?h=74cbec7d"
-      },
-      {
-        "title": "[Steam] Free - 3 Steam Stickers for Going Through Your Steam Discovery Queue (Steam Winter Sale 2026) @ Steam",
-        "link": "https://www.ozbargain.com.au/node/989437",
-        "price": null,
-        "date": "2026-12-18",
-        "image": "https://files.ozbargain.com.au/n/37/989437l.jpg?h=886d4232"
-      },
-      {
-        "title": "[Switch, Switch 2] Hollow Knight: Silksong $22.12 (Was $29.50) @ Nintendo eShop",
-        "link": "https://www.ozbargain.com.au/node/989436",
-        "price": 22.12,
-        "date": "2026-12-18",
-        "image": "https://files.ozbargain.com.au/n/36/989436l.jpg?h=66089f99"
-      },
-      {
-        "title": "[PS5] Saros $39 + Delivery ($0 with OnePass/$60 Spend/C&C) @ Target",
-        "link": "https://www.ozbargain.com.au/node/989434",
-        "price": 39.0,
-        "date": "2026-12-18",
-        "image": "https://files.ozbargain.com.au/n/34/989434l.jpg?h=bfc5bed0"
       }
     ]
   },
