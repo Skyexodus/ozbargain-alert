@@ -539,6 +539,20 @@
   "Games": {
     "deals": [
       {
+        "title": "[Switch] Death's Door $5.25 @ Nintendo eShop",
+        "link": "https://www.ozbargain.com.au/node/989596",
+        "price": 5.25,
+        "date": "2026-12-19",
+        "image": "https://files.ozbargain.com.au/n/96/989596l.jpg?h=132c7100"
+      },
+      {
+        "title": "[PC, Steam] Mirror's Edge Catalyst $1.49 @ Steam",
+        "link": "https://www.ozbargain.com.au/node/989588",
+        "price": 1.49,
+        "date": "2026-12-19",
+        "image": "https://files.ozbargain.com.au/n/88/989588l.jpg?h=23c144bc"
+      },
+      {
         "title": "[PC, Mac, Steam] Free DLC: HITMAN WOA - The Undying Pack (Base Game Required) @ Steam",
         "link": "https://www.ozbargain.com.au/node/989566",
         "price": null,
@@ -628,20 +642,6 @@
         "price": 35.21,
         "date": "2026-12-18",
         "image": "https://files.ozbargain.com.au/n/79/989479l.jpg?h=7b78b154"
-      },
-      {
-        "title": "[Switch 1] NieR:Automata The End of YoRHa Edition $21.98 @ Nintendo eShop AU",
-        "link": "https://www.ozbargain.com.au/node/989477",
-        "price": 21.98,
-        "date": "2026-12-18",
-        "image": "https://files.ozbargain.com.au/n/77/989477l.jpg?h=2ea2bc89"
-      },
-      {
-        "title": "Magic: The Gathering Marvel Super Heroes Collector Booster $29.97, Gift Bundle $72 + Delivery ($0 C&C) @ EB Games",
-        "link": "https://www.ozbargain.com.au/node/989476",
-        "price": 29.97,
-        "date": "2026-12-18",
-        "image": "https://files.ozbargain.com.au/n/76/989476l.jpg?h=04d348df"
       }
     ]
   },

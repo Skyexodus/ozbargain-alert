@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-18 23:06 (UTC)_
+_Last checked: 2026-12-19 02:05 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,8 @@ _Last checked: 2026-12-18 23:06 (UTC)_
 
 ### Games
 
+- 2026-12-19 · $5.25 · [[Switch] Death's Door $5.25 @ Nintendo eShop](https://www.ozbargain.com.au/node/989596)
+- 2026-12-19 · $1.49 · [[PC, Steam] Mirror's Edge Catalyst $1.49 @ Steam](https://www.ozbargain.com.au/node/989588)
 - 2026-12-19 · price n/a · [[PC, Mac, Steam] Free DLC: HITMAN WOA - The Undying Pack (Base Game Required) @ Steam](https://www.ozbargain.com.au/node/989566)
 - 2026-12-19 · price n/a · [[PC, Steam] Free - Vampire Party @ Steam](https://www.ozbargain.com.au/node/989564)
 - 2026-12-19 · price n/a · [[PC, Epic] Free - PlateUp! @ Epic Games](https://www.ozbargain.com.au/node/989562)
@@ -86,8 +88,6 @@ _Last checked: 2026-12-18 23:06 (UTC)_
 - 2026-12-18 · price n/a · [[PC, Steam] Free - Breathedge (Newsletter Subscription & Unlimited Steam Account Required) @ Fanatical](https://www.ozbargain.com.au/node/989542)
 - 2026-12-18 · $6.69 · [[PC, Steam] Banishers: Ghosts of New Eden Complete Edition $6.69 (92% off) @ Steam](https://www.ozbargain.com.au/node/989533)
 - 2026-12-18 · $6.49 · [[PC, Steam] A Plague Tale: Innocence $6.49 @ Steam](https://www.ozbargain.com.au/node/989521)
-- 2026-12-18 · $8.75 · [[Switch] Hollow Knight $8.75, GRIS $3.49, The Messenger $5.25, Loop Hero $3.75, Immortals Fenyx Rising $5.99 @ Nintendo eShop](https://www.ozbargain.com.au/node/989520)
-- 2026-12-18 · $2.99 · [[PC, Steam] Command & Conquer Remastered Collection $2.99, Command & Conquer The Ultimate Collection $11.28 @ Steam](https://www.ozbargain.com.au/node/989517)
 
 ### Drinks
 
