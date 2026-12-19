@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-19 07:49 (UTC)_
+_Last checked: 2026-12-19 13:40 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-19 07:49 (UTC)_
 
 ### Games
 
+- 2026-12-19 · $39.31 · [[PC, Steam] Ghost of Tsushima Director's Cut A$39.31 @ GameBillet](https://www.ozbargain.com.au/node/989671)
 - 2026-12-19 · $33.56 · [[Switch 2, Steam] Godzilla: Destroy All Monsters Melee Remastered $33.56 @ Nintendo eShop / Steam](https://www.ozbargain.com.au/node/989650)
 - 2026-12-19 · $14.45 · [MONOMOON $14.45 @ Steam](https://www.ozbargain.com.au/node/989621)
 - 2026-12-19 · $68.97 · [[Switch 2] Kingdom Hearts Collection [I-III] $68.97 @ Nintendo eShop](https://www.ozbargain.com.au/node/989603)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-19 07:49 (UTC)_
 - 2026-12-19 · price n/a · [[PC, Mac, Steam] Free DLC: HITMAN WOA - The Undying Pack (Base Game Required) @ Steam](https://www.ozbargain.com.au/node/989566)
 - 2026-12-19 · price n/a · [[PC, Steam] Free - Vampire Party @ Steam](https://www.ozbargain.com.au/node/989564)
 - 2026-12-19 · price n/a · [[PC, Epic] Free - PlateUp! @ Epic Games](https://www.ozbargain.com.au/node/989562)
-- 2026-12-19 · price n/a · [[PC] Free - Circle Empires @ GOG](https://www.ozbargain.com.au/node/989560)
 
 ### Drinks
 
