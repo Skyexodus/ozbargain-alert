@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-19 02:05 (UTC)_
+_Last checked: 2026-12-19 07:49 (UTC)_
 
 ## Specific items
 
@@ -78,16 +78,16 @@ _Last checked: 2026-12-19 02:05 (UTC)_
 
 ### Games
 
+- 2026-12-19 · $33.56 · [[Switch 2, Steam] Godzilla: Destroy All Monsters Melee Remastered $33.56 @ Nintendo eShop / Steam](https://www.ozbargain.com.au/node/989650)
+- 2026-12-19 · $14.45 · [MONOMOON $14.45 @ Steam](https://www.ozbargain.com.au/node/989621)
+- 2026-12-19 · $68.97 · [[Switch 2] Kingdom Hearts Collection [I-III] $68.97 @ Nintendo eShop](https://www.ozbargain.com.au/node/989603)
+- 2026-12-19 · $20.99 · [[PC, Steam] Assassin's Creed: Valhalla 90% Off, Complete $20.99, Ragnarök $14.99, Deluxe $11.99, Base $8.99 @ Steam](https://www.ozbargain.com.au/node/989601)
 - 2026-12-19 · $5.25 · [[Switch] Death's Door $5.25 @ Nintendo eShop](https://www.ozbargain.com.au/node/989596)
 - 2026-12-19 · $1.49 · [[PC, Steam] Mirror's Edge Catalyst $1.49 @ Steam](https://www.ozbargain.com.au/node/989588)
 - 2026-12-19 · price n/a · [[PC, Mac, Steam] Free DLC: HITMAN WOA - The Undying Pack (Base Game Required) @ Steam](https://www.ozbargain.com.au/node/989566)
 - 2026-12-19 · price n/a · [[PC, Steam] Free - Vampire Party @ Steam](https://www.ozbargain.com.au/node/989564)
 - 2026-12-19 · price n/a · [[PC, Epic] Free - PlateUp! @ Epic Games](https://www.ozbargain.com.au/node/989562)
 - 2026-12-19 · price n/a · [[PC] Free - Circle Empires @ GOG](https://www.ozbargain.com.au/node/989560)
-- 2026-12-18 · $58.46 · [[PC, Steam] Baldur's Gate 3 $58.46 (35% off) @ Steam](https://www.ozbargain.com.au/node/989544)
-- 2026-12-18 · price n/a · [[PC, Steam] Free - Breathedge (Newsletter Subscription & Unlimited Steam Account Required) @ Fanatical](https://www.ozbargain.com.au/node/989542)
-- 2026-12-18 · $6.69 · [[PC, Steam] Banishers: Ghosts of New Eden Complete Edition $6.69 (92% off) @ Steam](https://www.ozbargain.com.au/node/989533)
-- 2026-12-18 · $6.49 · [[PC, Steam] A Plague Tale: Innocence $6.49 @ Steam](https://www.ozbargain.com.au/node/989521)
 
 ### Drinks
 
