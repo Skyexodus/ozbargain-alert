@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-20 04:13 (UTC)_
+_Last checked: 2026-12-20 10:14 (UTC)_
 
 ## Specific items
 
@@ -52,6 +52,8 @@ _Last checked: 2026-12-20 04:13 (UTC)_
 
 ### SSD
 
+- 2026-12-20 · $2,543.00 · [Gaming PC: AMD 9600X, Asus RTX 5060 Ti 16GB, B650M, 32GB RAM, 1TB SSD $2543 | RX 9060XT 16GB $2127 + Del ($0 NSW C&C) @ UMKLOGIX](https://www.ozbargain.com.au/node/989732)
+- 2026-12-20 · $3,699.20 · [HP HyperX OMEN 35L Gaming PC: Intel Ultra 7 270K CPU, 32GB RAM, 1TB SSD, RTX 5070 Ti GPU $3699.20 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989726)
 - 2026-12-19 · $639.20 · [HP OmniDesk Desktop AMD Ryzen 5 8500G, 1x16GB DDR5, 256GB SSD $639.20 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989570)
 - 2026-12-18 · $240.00 · [[Refurb] Lenovo ThinkCentre M70q Tiny PC (i5-10400t, 16GB RAM, 256GB NVMe SSD, Win 11 Pro) $240 Delivered @ Bufferstock](https://www.ozbargain.com.au/node/989491)
 - 2026-12-17 · $4,399.00 · [HP OMEN 35L Gaming Desktop: Intel Ultra 7 270K, 32GB RAM, 2TB SSD, RTX 5080 $4399 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989338)
@@ -60,11 +62,10 @@ _Last checked: 2026-12-20 04:13 (UTC)_
 - 2026-12-17 · $1,249.00 · [Dell XPS 13 13.4" Laptop: Intel Core 5, 16GB RAM, 512GB SSD $1249 ($1239 Price Check) + Delivery (C&C/ in-Store) @ The Good Guys](https://www.ozbargain.com.au/node/989312)
 - 2026-12-17 · $1,797.00 · [Microsoft Surface Laptop 13.8" (8th Gen) Snapdragon X2 Elite, 16GB RAM, 512GB SSD $1797 Delivered @ Officeworks](https://www.ozbargain.com.au/node/989274)
 - 2026-12-16 · $1,346.47 · [Lenovo Yoga Slim 7 14IPH11 Aura Edition Laptop: Intel Core Ultra 5, 16GB RAM, 1TB SSD $1346.47 (RRP $2499) Delivered @ Amazon AU](https://www.ozbargain.com.au/node/989225)
-- 2026-12-16 · $4,399.00 · [HP OMEN 45L Gaming PC: Intel Core Ultra 7 265K CPU, RTX 5080 16GB GPU, 32GB RAM, 2TB SSD, 2TB HDD $4399 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989220)
-- 2026-12-16 · $2,652.30 · [Apple MacBook Air 15 (2026 M5 Chip, 24GB RAM 1TB SSD, Midnight) $2,652.30 (RRP $3,249) Delivered @ Amazon AU (OW PB $2,519.69)](https://www.ozbargain.com.au/node/989213)
 
 ### NBN (home)
 
+- 2026-12-20 · $68.90 · [nbn 100/20 or 500/50 $68.90/Month for 12 Months (New Customers, $85.90/Month Ongoing) @ Kogan Internet](https://www.ozbargain.com.au/node/989752)
 - 2026-12-18 · $120.00 · [Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $120 Broadband, $340 Electricity+Gas @ TopCashback AU](https://www.ozbargain.com.au/node/989512)
 - 2026-12-17 · $79.99 · [nbn FTTP/HFC 500/50 $79.99/M for 24-M, 50% off for 2-Months, 750/50 Until 31/1 (Existing Exetel & Superloop Customers) @ Arctel](https://www.ozbargain.com.au/node/989396)
 - 2026-12-15 · $51.99 · [Further Discount on 12 Month NBN Plans in December (e.g. Up to $25.81 off 25/10 $51.99 Plan for 1 Month) @ ARCTEL](https://www.ozbargain.com.au/node/989083)
@@ -74,10 +75,12 @@ _Last checked: 2026-12-20 04:13 (UTC)_
 - 2026-12-04 · $300.00 · [Optus: Stay Connected for 90 Days, Get $300 Cashback on 5G Internet, $250 NBN, $85 Postpaid Mobile (New Customers) @ ShopBack](https://www.ozbargain.com.au/node/987380)
 - 2026-11-26 · $35.00 · [AGL Energy Customers: 50% off nbn for 3 Months: 25/10 $35/M, 100/20 or 500/50 $47/M (BYO Modem, New nbn Connections Only) @ AGL](https://www.ozbargain.com.au/node/985735)
 - 2026-11-18 · $69.00 · [nbn FTTP or HFC 500/50 $69/month for 6 Months  (New Customers, $99/Month Ongoing) @ Superloop](https://www.ozbargain.com.au/node/983857)
-- 2026-11-16 · $45.99 · [nbn 25/10 $45.99/M for 6 Months, 750/50 $80/M or 1000/100 $90/M for 12-Months, Eero 7 $0 After 18-Months (New Customer) @ Arctel](https://www.ozbargain.com.au/node/983398)
 
 ### Games
 
+- 2026-12-20 · $8.98 · [[PC, Steam] Grand Theft Auto IV: The Complete Edition $8.98 (70% off) @ Steam](https://www.ozbargain.com.au/node/989765)
+- 2026-12-20 · $1.23 · [[PC, Steam, Switch, XSX, XB1, Epic] Dave The Diver - Ichiban's Holiday Pack $1.23 @ Steam, $1.56 @ Xbox, $1.65 @ Nintendo eShop](https://www.ozbargain.com.au/node/989729)
+- 2026-12-20 · $37.47 · [[PC, Steam, PS5​, XSX] Dune: Awakening from $37.47 (50% off PC, 30% off Console) @ Steam / Xbox / PlayStation Store](https://www.ozbargain.com.au/node/989728)
 - 2026-12-20 · price n/a · [[PC, Mac, Linux, Steam] Free - Tulpa @ Steam](https://www.ozbargain.com.au/node/989720)
 - 2026-12-20 · price n/a · [[PC, XB1, XSX] Free Game: Bebok Invasion @ Xbox](https://www.ozbargain.com.au/node/989716)
 - 2026-12-20 · $163.18 · [[PC, Steam] Humble Choice 12 Months Subscription $163.18 @ Humble Bundle](https://www.ozbargain.com.au/node/989714)
@@ -85,9 +88,6 @@ _Last checked: 2026-12-20 04:13 (UTC)_
 - 2026-12-20 · $72.25 · [[Switch 2] Metaphor: ReFantazio SteelBook Edition $72.25 Delivered @ Amazon US via AU](https://www.ozbargain.com.au/node/989707)
 - 2026-12-20 · price n/a · [Mercenary Day Slay Ride Local Flavor Weapon Skin for Borderlands 4 @ Gearbox Software](https://www.ozbargain.com.au/node/989692)
 - 2026-12-20 · price n/a · [[PC, Epic] Free - 1000xRESIST @ Epic Games](https://www.ozbargain.com.au/node/989689)
-- 2026-12-19 · $39.31 · [[PC, Steam] Ghost of Tsushima Director's Cut A$39.31 @ GameBillet](https://www.ozbargain.com.au/node/989671)
-- 2026-12-19 · $33.56 · [[Switch 2, Steam] Godzilla: Destroy All Monsters Melee Remastered $33.56 @ Nintendo eShop / Steam](https://www.ozbargain.com.au/node/989650)
-- 2026-12-19 · $14.45 · [MONOMOON $14.45 @ Steam](https://www.ozbargain.com.au/node/989621)
 
 ### Drinks
 

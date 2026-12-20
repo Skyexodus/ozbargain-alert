@@ -321,6 +321,20 @@
   "SSD": {
     "deals": [
       {
+        "title": "Gaming PC: AMD 9600X, Asus RTX 5060 Ti 16GB, B650M, 32GB RAM, 1TB SSD $2543 | RX 9060XT 16GB $2127 + Del ($0 NSW C&C) @ UMKLOGIX",
+        "link": "https://www.ozbargain.com.au/node/989732",
+        "price": 2543.0,
+        "date": "2026-12-20",
+        "image": "https://files.ozbargain.com.au/n/32/989732l.jpg?h=6ed0c04a"
+      },
+      {
+        "title": "HP HyperX OMEN 35L Gaming PC: Intel Ultra 7 270K CPU, 32GB RAM, 1TB SSD, RTX 5070 Ti GPU $3699.20 Delivered @ HP eBay",
+        "link": "https://www.ozbargain.com.au/node/989726",
+        "price": 3699.2,
+        "date": "2026-12-20",
+        "image": "https://files.ozbargain.com.au/n/26/989726l.jpg?h=cfbb133f"
+      },
+      {
         "title": "HP OmniDesk Desktop AMD Ryzen 5 8500G, 1x16GB DDR5, 256GB SSD $639.20 Delivered @ HP eBay",
         "link": "https://www.ozbargain.com.au/node/989570",
         "price": 639.2,
@@ -410,25 +424,18 @@
         "price": 239.0,
         "date": "2026-12-15",
         "image": "https://files.ozbargain.com.au/n/70/988970l.jpg?h=7f088a53"
-      },
-      {
-        "title": "Gigabyte 1TB NVME M.2 SSD (G440E1TB) $179 + Delivery / (Free C&C) @ JW Computers",
-        "link": "https://www.ozbargain.com.au/node/988697",
-        "price": 179.0,
-        "date": "2026-12-13",
-        "image": "https://files.ozbargain.com.au/n/97/988697l.jpg?h=1f1d52c5"
-      },
-      {
-        "title": "Lexar LNS100 1TB 2.5” SATA III SSD $149 + Delivery ($0 C&C) @ Centre Com & Scorptec",
-        "link": "https://www.ozbargain.com.au/node/988620",
-        "price": 149.0,
-        "date": "2026-12-12",
-        "image": "https://files.ozbargain.com.au/n/20/988620l.jpg?h=0eb25ed4"
       }
     ]
   },
   "NBN (home)": {
     "deals": [
+      {
+        "title": "nbn 100/20 or 500/50 $68.90/Month for 12 Months (New Customers, $85.90/Month Ongoing) @ Kogan Internet",
+        "link": "https://www.ozbargain.com.au/node/989752",
+        "price": 68.9,
+        "date": "2026-12-20",
+        "image": "https://files.ozbargain.com.au/n/52/989752l.jpg?h=93de3855"
+      },
       {
         "title": "Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $120 Broadband, $340 Electricity+Gas @ TopCashback AU",
         "link": "https://www.ozbargain.com.au/node/989512",
@@ -526,18 +533,32 @@
         "price": 250.0,
         "date": "2026-11-10",
         "image": "https://files.ozbargain.com.au/n/43/982343l.jpg?h=12add15e"
-      },
-      {
-        "title": "Switch to an Eligible TPG nbn Plan, Stay until Feb 26 & Get a $100 Digital Visa Card @ Finder",
-        "link": "https://www.ozbargain.com.au/node/981934",
-        "price": 100.0,
-        "date": "2026-11-06",
-        "image": "https://files.ozbargain.com.au/n/34/981934l.jpg?h=56d0a818"
       }
     ]
   },
   "Games": {
     "deals": [
+      {
+        "title": "[PC, Steam] Grand Theft Auto IV: The Complete Edition $8.98 (70% off) @ Steam",
+        "link": "https://www.ozbargain.com.au/node/989765",
+        "price": 8.98,
+        "date": "2026-12-20",
+        "image": "https://files.ozbargain.com.au/n/65/989765l.jpg?h=6fb83a66"
+      },
+      {
+        "title": "[PC, Steam, Switch, XSX, XB1, Epic] Dave The Diver - Ichiban's Holiday Pack $1.23 @ Steam, $1.56 @ Xbox, $1.65 @ Nintendo eShop",
+        "link": "https://www.ozbargain.com.au/node/989729",
+        "price": 1.23,
+        "date": "2026-12-20",
+        "image": "https://files.ozbargain.com.au/n/29/989729l.jpg?h=ad8b7444"
+      },
+      {
+        "title": "[PC, Steam, PS5​, XSX] Dune: Awakening from $37.47 (50% off PC, 30% off Console) @ Steam / Xbox / PlayStation Store",
+        "link": "https://www.ozbargain.com.au/node/989728",
+        "price": 37.47,
+        "date": "2026-12-20",
+        "image": "https://files.ozbargain.com.au/n/28/989728l.jpg?h=17238229"
+      },
       {
         "title": "[PC, Mac, Linux, Steam] Free - Tulpa @ Steam",
         "link": "https://www.ozbargain.com.au/node/989720",
@@ -621,27 +642,6 @@
         "price": 20.99,
         "date": "2026-12-19",
         "image": "https://files.ozbargain.com.au/n/01/989601l.jpg?h=1b9305aa"
-      },
-      {
-        "title": "[Switch] Death's Door $5.25 @ Nintendo eShop",
-        "link": "https://www.ozbargain.com.au/node/989596",
-        "price": 5.25,
-        "date": "2026-12-19",
-        "image": "https://files.ozbargain.com.au/n/96/989596l.jpg?h=132c7100"
-      },
-      {
-        "title": "[PC, Steam] Mirror's Edge Catalyst $1.49 @ Steam",
-        "link": "https://www.ozbargain.com.au/node/989588",
-        "price": 1.49,
-        "date": "2026-12-19",
-        "image": "https://files.ozbargain.com.au/n/88/989588l.jpg?h=23c144bc"
-      },
-      {
-        "title": "[PC, Mac, Steam] Free DLC: HITMAN WOA - The Undying Pack (Base Game Required) @ Steam",
-        "link": "https://www.ozbargain.com.au/node/989566",
-        "price": null,
-        "date": "2026-12-19",
-        "image": "https://files.ozbargain.com.au/n/66/989566l.jpg?h=d7446927"
       }
     ]
   },
