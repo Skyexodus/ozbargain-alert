@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-20 10:14 (UTC)_
+_Last checked: 2026-12-20 15:43 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,8 @@ _Last checked: 2026-12-20 10:14 (UTC)_
 
 ### Games
 
+- 2026-12-21 · price n/a · [[PC, Epic] Free - Graveyard Keeper @ Epic Games](https://www.ozbargain.com.au/node/989798)
+- 2026-12-20 · $64.00 · [[PS5, XBX] The Blood of Dawnwalker Day One Edition $64 (Was $99) + Delivery ($0 C&C/In-Store) @ JB Hi-Fi](https://www.ozbargain.com.au/node/989776)
 - 2026-12-20 · $8.98 · [[PC, Steam] Grand Theft Auto IV: The Complete Edition $8.98 (70% off) @ Steam](https://www.ozbargain.com.au/node/989765)
 - 2026-12-20 · $1.23 · [[PC, Steam, Switch, XSX, XB1, Epic] Dave The Diver - Ichiban's Holiday Pack $1.23 @ Steam, $1.56 @ Xbox, $1.65 @ Nintendo eShop](https://www.ozbargain.com.au/node/989729)
 - 2026-12-20 · $37.47 · [[PC, Steam, PS5​, XSX] Dune: Awakening from $37.47 (50% off PC, 30% off Console) @ Steam / Xbox / PlayStation Store](https://www.ozbargain.com.au/node/989728)
@@ -86,8 +88,6 @@ _Last checked: 2026-12-20 10:14 (UTC)_
 - 2026-12-20 · $163.18 · [[PC, Steam] Humble Choice 12 Months Subscription $163.18 @ Humble Bundle](https://www.ozbargain.com.au/node/989714)
 - 2026-12-20 · $8.99 · [[Switch] Hogwarts Legacy $8.99 (90% off) @ Nintendo eShop](https://www.ozbargain.com.au/node/989711)
 - 2026-12-20 · $72.25 · [[Switch 2] Metaphor: ReFantazio SteelBook Edition $72.25 Delivered @ Amazon US via AU](https://www.ozbargain.com.au/node/989707)
-- 2026-12-20 · price n/a · [Mercenary Day Slay Ride Local Flavor Weapon Skin for Borderlands 4 @ Gearbox Software](https://www.ozbargain.com.au/node/989692)
-- 2026-12-20 · price n/a · [[PC, Epic] Free - 1000xRESIST @ Epic Games](https://www.ozbargain.com.au/node/989689)
 
 ### Drinks
 
