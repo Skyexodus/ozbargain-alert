@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-19 23:51 (UTC)_
+_Last checked: 2026-12-20 04:13 (UTC)_
 
 ## Specific items
 
@@ -78,19 +78,20 @@ _Last checked: 2026-12-19 23:51 (UTC)_
 
 ### Games
 
+- 2026-12-20 · price n/a · [[PC, Mac, Linux, Steam] Free - Tulpa @ Steam](https://www.ozbargain.com.au/node/989720)
+- 2026-12-20 · price n/a · [[PC, XB1, XSX] Free Game: Bebok Invasion @ Xbox](https://www.ozbargain.com.au/node/989716)
+- 2026-12-20 · $163.18 · [[PC, Steam] Humble Choice 12 Months Subscription $163.18 @ Humble Bundle](https://www.ozbargain.com.au/node/989714)
+- 2026-12-20 · $8.99 · [[Switch] Hogwarts Legacy $8.99 (90% off) @ Nintendo eShop](https://www.ozbargain.com.au/node/989711)
+- 2026-12-20 · $72.25 · [[Switch 2] Metaphor: ReFantazio SteelBook Edition $72.25 Delivered @ Amazon US via AU](https://www.ozbargain.com.au/node/989707)
 - 2026-12-20 · price n/a · [Mercenary Day Slay Ride Local Flavor Weapon Skin for Borderlands 4 @ Gearbox Software](https://www.ozbargain.com.au/node/989692)
 - 2026-12-20 · price n/a · [[PC, Epic] Free - 1000xRESIST @ Epic Games](https://www.ozbargain.com.au/node/989689)
 - 2026-12-19 · $39.31 · [[PC, Steam] Ghost of Tsushima Director's Cut A$39.31 @ GameBillet](https://www.ozbargain.com.au/node/989671)
 - 2026-12-19 · $33.56 · [[Switch 2, Steam] Godzilla: Destroy All Monsters Melee Remastered $33.56 @ Nintendo eShop / Steam](https://www.ozbargain.com.au/node/989650)
 - 2026-12-19 · $14.45 · [MONOMOON $14.45 @ Steam](https://www.ozbargain.com.au/node/989621)
-- 2026-12-19 · $68.97 · [[Switch 2] Kingdom Hearts Collection [I-III] $68.97 @ Nintendo eShop](https://www.ozbargain.com.au/node/989603)
-- 2026-12-19 · $20.99 · [[PC, Steam] Assassin's Creed: Valhalla 90% Off, Complete $20.99, Ragnarök $14.99, Deluxe $11.99, Base $8.99 @ Steam](https://www.ozbargain.com.au/node/989601)
-- 2026-12-19 · $5.25 · [[Switch] Death's Door $5.25 @ Nintendo eShop](https://www.ozbargain.com.au/node/989596)
-- 2026-12-19 · $1.49 · [[PC, Steam] Mirror's Edge Catalyst $1.49 @ Steam](https://www.ozbargain.com.au/node/989588)
-- 2026-12-19 · price n/a · [[PC, Mac, Steam] Free DLC: HITMAN WOA - The Undying Pack (Base Game Required) @ Steam](https://www.ozbargain.com.au/node/989566)
 
 ### Drinks
 
+- 2026-12-20 · $11.30 · [50% off HOYTS Regular Combo $11.30 @ NAB Goodies (NAB Payment & App Required)](https://www.ozbargain.com.au/node/989717)
 - 2026-12-17 · $10.00 · [Free Reg Chips & 375ml Drink with $10 Spend @ Oporto (App and Account Required)](https://www.ozbargain.com.au/node/989351)
 - 2026-12-16 · $39.99 · [[NSW, ACT] 1/2 Price: Wagyu Porterhouse $39.99/kg, Kettle Chips $2.99, Arnott's Shapes $1.99, Cold Power 2L $11.99 @ Supabarn](https://www.ozbargain.com.au/node/989214)
 - 2026-12-16 · $2.00 · [½ Price: Arnott’s Shapes Crackers 160-190g $2.00 @ Woolworths + 87 More](https://www.ozbargain.com.au/node/989190)
@@ -100,10 +101,10 @@ _Last checked: 2026-12-19 23:51 (UTC)_
 - 2026-12-07 · $8.75 · [½ Price: Monster Energy Drink 4x500mL $8.75 at Woolworths + 198 More @ Coles and Woolworths](https://www.ozbargain.com.au/node/987799)
 - 2026-11-30 · $12.50 · [½ Price: Cobram Estate Extra Virgin Olive Oil 750mL $12.50 at Coles + 197 More @ Coles and Woolworths](https://www.ozbargain.com.au/node/986633)
 - 2026-11-24 · $15.99 · [Kirks Creamy Soda, Lemon Squash, Pasito, SF Pasito 20x 375ml $15.99 ($15.19 S&S) + Del ($0 with Prime/ $59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/985196)
-- 2026-11-24 · $1.65 · [Sunkist Orange 1.25L $1.65 + Delivery ($0 Prime/$59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/985091)
 
 ### Students
 
+- 2026-12-20 · $100.00 · [10% off Gift Cards: $100 Uber, UberEats / $50 Ultimate Students, Her, Baby & Mum, Beauty & Spa (Max 1 Per Brand) @ Afterpay App](https://www.ozbargain.com.au/node/989713)
 - 2026-11-29 · $138.00 · [[Digital Code] Adobe Creative Cloud Pro Student & Teacher 1 Year Subscription $138 @ Amazon AU](https://www.ozbargain.com.au/node/986344)
 - 2026-11-21 · price n/a · [[NSW] FREE End-Of-Year Pool Party For High School Students (Friday 11/12) @ Victoria Park Pool, Camperdown, SYD](https://www.ozbargain.com.au/node/984637)
 - 2026-11-18 · $203.15 · [Shokz Openrun Pro 2 $203.15 Delivered (15% Student Beans Discount Required) @ Shokz AU](https://www.ozbargain.com.au/node/984008)
