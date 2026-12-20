@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-20 19:38 (UTC)_
+_Last checked: 2026-12-20 22:51 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,8 @@ _Last checked: 2026-12-20 19:38 (UTC)_
 
 ### Games
 
+- 2026-12-21 · $9.99 · [Cytress Board Game $9.99 + Delivery ($0 Prime/$59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/989812)
+- 2026-12-21 · $10.32 · [[PC, Steam] Split/Second $10.32 @ Steam (65% off)](https://www.ozbargain.com.au/node/989809)
 - 2026-12-21 · price n/a · [[PC, Epic] Free - Graveyard Keeper @ Epic Games](https://www.ozbargain.com.au/node/989798)
 - 2026-12-20 · $64.00 · [[PS5, XBX] The Blood of Dawnwalker Day One Edition $64 (Was $99) + Delivery ($0 C&C/In-Store) @ JB Hi-Fi](https://www.ozbargain.com.au/node/989776)
 - 2026-12-20 · $8.98 · [[PC, Steam] Grand Theft Auto IV: The Complete Edition $8.98 (70% off) @ Steam](https://www.ozbargain.com.au/node/989765)
@@ -86,8 +88,6 @@ _Last checked: 2026-12-20 19:38 (UTC)_
 - 2026-12-20 · price n/a · [[PC, Mac, Linux, Steam] Free - Tulpa @ Steam](https://www.ozbargain.com.au/node/989720)
 - 2026-12-20 · price n/a · [[PC, XB1, XSX] Free Game: Bebok Invasion @ Xbox](https://www.ozbargain.com.au/node/989716)
 - 2026-12-20 · $163.18 · [[PC, Steam] Humble Choice 12 Months Subscription $163.18 @ Humble Bundle](https://www.ozbargain.com.au/node/989714)
-- 2026-12-20 · $8.99 · [[Switch] Hogwarts Legacy $8.99 (90% off) @ Nintendo eShop](https://www.ozbargain.com.au/node/989711)
-- 2026-12-20 · $72.25 · [[Switch 2] Metaphor: ReFantazio SteelBook Edition $72.25 Delivered @ Amazon US via AU](https://www.ozbargain.com.au/node/989707)
 
 ### Drinks
 
