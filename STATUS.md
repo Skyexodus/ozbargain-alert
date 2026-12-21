@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-21 01:53 (UTC)_
+_Last checked: 2026-12-21 08:34 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,9 @@ _Last checked: 2026-12-21 01:53 (UTC)_
 
 ### Games
 
+- 2026-12-21 · price n/a · [[Android, iOS] Free - Mystic Pillars X Kantara @ Google Play & Apple App Store](https://www.ozbargain.com.au/node/989892)
+- 2026-12-21 · price n/a · [[PC, Steam] Free - World of Football @ Steam](https://www.ozbargain.com.au/node/989890)
+- 2026-12-21 · $5.99 · [[PC, Steam] Detroit: Become Human $5.99 @ Steam](https://www.ozbargain.com.au/node/989862)
 - 2026-12-21 · $9.99 · [Cytress Board Game $9.99 + Delivery ($0 Prime/$59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/989812)
 - 2026-12-21 · $10.32 · [[PC, Steam] Split/Second $10.32 @ Steam (65% off)](https://www.ozbargain.com.au/node/989809)
 - 2026-12-21 · price n/a · [[PC, Epic] Free - Graveyard Keeper @ Epic Games](https://www.ozbargain.com.au/node/989798)
@@ -85,9 +88,6 @@ _Last checked: 2026-12-21 01:53 (UTC)_
 - 2026-12-20 · $8.98 · [[PC, Steam] Grand Theft Auto IV: The Complete Edition $8.98 (70% off) @ Steam](https://www.ozbargain.com.au/node/989765)
 - 2026-12-20 · $1.23 · [[PC, Steam, Switch, XSX, XB1, Epic] Dave The Diver - Ichiban's Holiday Pack $1.23 @ Steam, $1.56 @ Xbox, $1.65 @ Nintendo eShop](https://www.ozbargain.com.au/node/989729)
 - 2026-12-20 · $37.47 · [[PC, Steam, PS5​, XSX] Dune: Awakening from $37.47 (50% off PC, 30% off Console) @ Steam / Xbox / PlayStation Store](https://www.ozbargain.com.au/node/989728)
-- 2026-12-20 · price n/a · [[PC, Mac, Linux, Steam] Free - Tulpa @ Steam](https://www.ozbargain.com.au/node/989720)
-- 2026-12-20 · price n/a · [[PC, XB1, XSX] Free Game: Bebok Invasion @ Xbox](https://www.ozbargain.com.au/node/989716)
-- 2026-12-20 · $163.18 · [[PC, Steam] Humble Choice 12 Months Subscription $163.18 @ Humble Bundle](https://www.ozbargain.com.au/node/989714)
 
 ### Drinks
 
