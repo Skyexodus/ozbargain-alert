@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-21 08:34 (UTC)_
+_Last checked: 2026-12-21 18:11 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-21 08:34 (UTC)_
 
 ### Games
 
+- 2026-12-22 · price n/a · [[PC, Epic] Free - Demonic Mahjong @ Epic Games](https://www.ozbargain.com.au/node/989939)
 - 2026-12-21 · price n/a · [[Android, iOS] Free - Mystic Pillars X Kantara @ Google Play & Apple App Store](https://www.ozbargain.com.au/node/989892)
 - 2026-12-21 · price n/a · [[PC, Steam] Free - World of Football @ Steam](https://www.ozbargain.com.au/node/989890)
 - 2026-12-21 · $5.99 · [[PC, Steam] Detroit: Become Human $5.99 @ Steam](https://www.ozbargain.com.au/node/989862)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-21 08:34 (UTC)_
 - 2026-12-20 · $64.00 · [[PS5, XBX] The Blood of Dawnwalker Day One Edition $64 (Was $99) + Delivery ($0 C&C/In-Store) @ JB Hi-Fi](https://www.ozbargain.com.au/node/989776)
 - 2026-12-20 · $8.98 · [[PC, Steam] Grand Theft Auto IV: The Complete Edition $8.98 (70% off) @ Steam](https://www.ozbargain.com.au/node/989765)
 - 2026-12-20 · $1.23 · [[PC, Steam, Switch, XSX, XB1, Epic] Dave The Diver - Ichiban's Holiday Pack $1.23 @ Steam, $1.56 @ Xbox, $1.65 @ Nintendo eShop](https://www.ozbargain.com.au/node/989729)
-- 2026-12-20 · $37.47 · [[PC, Steam, PS5​, XSX] Dune: Awakening from $37.47 (50% off PC, 30% off Console) @ Steam / Xbox / PlayStation Store](https://www.ozbargain.com.au/node/989728)
 
 ### Drinks
 
@@ -115,6 +115,7 @@ _Last checked: 2026-12-21 08:34 (UTC)_
 
 ### Electricity
 
+- 2026-12-22 · $200.00 · [Switch & Stay 45 Days for Bonus Prepaid Visa eGift Card: Electricity $200, Gas $125, Internet $100 @ Econnex (Excl NT, Ergon Q)](https://www.ozbargain.com.au/node/989941)
 - 2026-12-18 · $120.00 · [Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $120 Broadband, $340 Electricity+Gas @ TopCashback AU](https://www.ozbargain.com.au/node/989512)
 - 2026-12-18 · $220.00 · [Switch with Econnex (Stay Connected 45 Days) for Cashback: $220 Electricity @ TopCashback AU](https://www.ozbargain.com.au/node/989442)
 - 2026-12-12 · $200.00 · [Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $200 Electricity, $120 Gas, $150 Broadband @ TopCashback AU](https://www.ozbargain.com.au/node/988564)
@@ -124,7 +125,6 @@ _Last checked: 2026-12-21 08:34 (UTC)_
 - 2026-11-20 · $1.00 · [Up to 15,000 Bonus Qantas Points with Qantas Red Saver Plan (New Connections) + 2 Points/$1 Paid On Time @ Red Energy](https://www.ozbargain.com.au/node/984423)
 - 2026-11-16 · $4,284.00 · [[VIC, NSW] GreenVolt Pro 24.5kWh Home Battery Installed from $4,284 + Free 8kW Inverter Upgrade @ Green ESS](https://www.ozbargain.com.au/node/983321)
 - 2026-11-14 · $300.00 · [[QLD] Sign up for Electricity and Get $300 Credit after 6 Months @ Sumo](https://www.ozbargain.com.au/node/983052)
-- 2026-11-13 · $0.00 · [[VIC] Black Friday: Free 8kW Inverter Upgrade with 24.5kWh Home Battery, $0 Hardware + $1,800 Standard Install @ Fig Energy](https://www.ozbargain.com.au/node/982865)
 
 ### Wine fridge
 
