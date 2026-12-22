@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-22 07:06 (UTC)_
+_Last checked: 2026-12-22 14:57 (UTC)_
 
 ## Specific items
 
@@ -13,6 +13,7 @@ _Last checked: 2026-12-22 07:06 (UTC)_
 
 ### Whisky
 
+- 2026-12-22 · $279.99 · [Up to 54% off: Apple AirPods Pro 3 $279.99 (RRP $429) & More @ Costco (Membership Required)](https://www.ozbargain.com.au/node/990036)
 - 2026-12-22 · $52.82 · [Johnnie Walker Double Black Whisky 700ml $52.82, 2 for $91.89 Delivered @ Dan Murphy's via Uber Eats](https://www.ozbargain.com.au/node/990000)
 - 2026-12-19 · $99.00 · [Kilchoman Sanaig Islay Single Malt 700mL $99 (Was $152) + Delivery ($0 C&C) @ Liquorland + Up to 8% Cashback](https://www.ozbargain.com.au/node/989571)
 - 2026-12-18 · $99.00 · [Starward Fortis Single Malt Whisky 700 ml $99 (RRP $150.99) Delivered @ Amazon AU Amazon](https://www.ozbargain.com.au/node/989454)
@@ -22,7 +23,6 @@ _Last checked: 2026-12-22 07:06 (UTC)_
 - 2026-12-05 · $95.00 · [Aberlour 12yo Scotch Whisky 700ml $95 + Delivery ($0 C&C) @ BWS](https://www.ozbargain.com.au/node/987544)
 - 2026-11-28 · $99.00 · [Lark Distillery Classic Cask Export Australian Single Malt Whisky 500ml $99 (Was $200)](https://www.ozbargain.com.au/node/986186)
 - 2026-11-02 · $79.99 · [[Prime] Singleton of Dufftown 15 Years Old 40% Speyside Single Malt Scotch Whisky 700ml $79.99 Delivered @ Amazon AU (Excl. NT)](https://www.ozbargain.com.au/node/981362)
-- 2026-10-29 · $108.00 · [Aberlour A'Bunadh Single Malt Scotch Whisky 700ml $108 (Member's Price) + Del ($0 C&C/ to Metro with $149 Order) @ Dan Murphy's](https://www.ozbargain.com.au/node/980873)
 
 ### NAS
 
@@ -65,6 +65,7 @@ _Last checked: 2026-12-22 07:06 (UTC)_
 
 ### NBN (home)
 
+- 2026-12-22 · $69.00 · [nbn FTTP or HFC 500/50 $69/Month, 750/50 $89/Month, 1000/100 $99/Month for 6 Months (New Customers) @ Telstra](https://www.ozbargain.com.au/node/990059)
 - 2026-12-20 · $68.90 · [nbn 100/20 or 500/50 $68.90/Month for 12 Months (New Customers, $85.90/Month Ongoing) @ Kogan Internet](https://www.ozbargain.com.au/node/989752)
 - 2026-12-18 · $120.00 · [Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $120 Broadband, $340 Electricity+Gas @ TopCashback AU](https://www.ozbargain.com.au/node/989512)
 - 2026-12-17 · $79.99 · [nbn FTTP/HFC 500/50 $79.99/M for 24-M, 50% off for 2-Months, 750/50 Until 31/1 (Existing Exetel & Superloop Customers) @ Arctel](https://www.ozbargain.com.au/node/989396)
@@ -74,20 +75,19 @@ _Last checked: 2026-12-22 07:06 (UTC)_
 - 2026-12-04 · $75.00 · [Switch to an Eligible 1st Energy nbn Plan and Get a $75 Digital Gift Card After 90 Days (New Customers) @ Finder](https://www.ozbargain.com.au/node/987395)
 - 2026-12-04 · $300.00 · [Optus: Stay Connected for 90 Days, Get $300 Cashback on 5G Internet, $250 NBN, $85 Postpaid Mobile (New Customers) @ ShopBack](https://www.ozbargain.com.au/node/987380)
 - 2026-11-26 · $35.00 · [AGL Energy Customers: 50% off nbn for 3 Months: 25/10 $35/M, 100/20 or 500/50 $47/M (BYO Modem, New nbn Connections Only) @ AGL](https://www.ozbargain.com.au/node/985735)
-- 2026-11-18 · $69.00 · [nbn FTTP or HFC 500/50 $69/month for 6 Months  (New Customers, $99/Month Ongoing) @ Superloop](https://www.ozbargain.com.au/node/983857)
 
 ### Games
 
+- 2026-12-22 · $49.00 · [[Switch 2] Call of Duty: Modern Warfare 4 $49 + Delivery ($0 within 10km of a Store/ C&C/ in-Store/ OnePass) @ Officeworks](https://www.ozbargain.com.au/node/990055)
+- 2026-12-22 · $7.49 · [[Switch] Inscryption $7.49 (Was $30) @ Nintendo eShop](https://www.ozbargain.com.au/node/990047)
+- 2026-12-22 · $1.49 · [[PC, Steam] Heavy Rain $1.49, Beyond: Two Souls $1.49 @ Steam](https://www.ozbargain.com.au/node/990045)
+- 2026-12-22 · $75.00 · [[PS5] Control Resonant - $75 Delivered / C&C / in-Store @ Target](https://www.ozbargain.com.au/node/990042)
+- 2026-12-22 · $49.00 · [[Switch 2] Pokemon Legends: Z-A $49 + $8 Delivery ($0 C&C/ in-Store/ OnePass/ $60 Order) @ Target](https://www.ozbargain.com.au/node/990039)
 - 2026-12-22 · price n/a · [[PC, Steam] Free - Animal Adventure: Rumble @ Steam](https://www.ozbargain.com.au/node/990034)
 - 2026-12-22 · $74.00 · [[Switch 2] Nintendo Switch Sports Resort $74 Delivered/C&C @ Target](https://www.ozbargain.com.au/node/990021)
 - 2026-12-22 · $59.00 · [[Switch 2] Splatoon Raiders $59 + Delivery ($0 Metro Uber Delivery / One Pass / C&C / in Store) @ Officeworks](https://www.ozbargain.com.au/node/990014)
 - 2026-12-22 · $29.00 · [[Switch 2] Minecraft $29 + $8 Delivery ($0 C&C/ In-Store/ OnePass) @ Target](https://www.ozbargain.com.au/node/989993)
 - 2026-12-22 · $39.00 · [[PS5] Saros $39 + Delivery ($0 with Prime/$59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/989986)
-- 2026-12-22 · $247.46 · [[eBay Plus] Pokemon TCG: Delta Reign Booster Box (36 Packs) $247.46 Delivered @ Rips Vault eBay](https://www.ozbargain.com.au/node/989982)
-- 2026-12-22 · price n/a · [SHiFT Code for Borderlands 4 - "Wave Collapse" Weapon Skin @ Gearbox Software](https://www.ozbargain.com.au/node/989962)
-- 2026-12-22 · price n/a · [[PC, Epic] Free - Demonic Mahjong @ Epic Games](https://www.ozbargain.com.au/node/989939)
-- 2026-12-21 · price n/a · [[Android, iOS] Free - Mystic Pillars X Kantara @ Google Play & Apple App Store](https://www.ozbargain.com.au/node/989892)
-- 2026-12-21 · price n/a · [[PC, Steam] Free - World of Football @ Steam](https://www.ozbargain.com.au/node/989890)
 
 ### Drinks
 
