@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-22 00:48 (UTC)_
+_Last checked: 2026-12-22 07:06 (UTC)_
 
 ## Specific items
 
@@ -13,6 +13,7 @@ _Last checked: 2026-12-22 00:48 (UTC)_
 
 ### Whisky
 
+- 2026-12-22 · $52.82 · [Johnnie Walker Double Black Whisky 700ml $52.82, 2 for $91.89 Delivered @ Dan Murphy's via Uber Eats](https://www.ozbargain.com.au/node/990000)
 - 2026-12-19 · $99.00 · [Kilchoman Sanaig Islay Single Malt 700mL $99 (Was $152) + Delivery ($0 C&C) @ Liquorland + Up to 8% Cashback](https://www.ozbargain.com.au/node/989571)
 - 2026-12-18 · $99.00 · [Starward Fortis Single Malt Whisky 700 ml $99 (RRP $150.99) Delivered @ Amazon AU Amazon](https://www.ozbargain.com.au/node/989454)
 - 2026-12-17 · $79.99 · [[Back Order] Laphroaig 10 Year Old Islay Single Malt Scotch Whiskey 700ml $79.99 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/989352)
@@ -22,7 +23,6 @@ _Last checked: 2026-12-22 00:48 (UTC)_
 - 2026-11-28 · $99.00 · [Lark Distillery Classic Cask Export Australian Single Malt Whisky 500ml $99 (Was $200)](https://www.ozbargain.com.au/node/986186)
 - 2026-11-02 · $79.99 · [[Prime] Singleton of Dufftown 15 Years Old 40% Speyside Single Malt Scotch Whisky 700ml $79.99 Delivered @ Amazon AU (Excl. NT)](https://www.ozbargain.com.au/node/981362)
 - 2026-10-29 · $108.00 · [Aberlour A'Bunadh Single Malt Scotch Whisky 700ml $108 (Member's Price) + Del ($0 C&C/ to Metro with $149 Order) @ Dan Murphy's](https://www.ozbargain.com.au/node/980873)
-- 2026-10-29 · $84.99 · [[Prime] Singleton of Dufftown 15 Years Old 40.0% Speyside Single Malt Scotch Whisky 700ml $84.99 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/980782)
 
 ### NAS
 
@@ -52,6 +52,7 @@ _Last checked: 2026-12-22 00:48 (UTC)_
 
 ### SSD
 
+- 2026-12-22 · $669.00 · [KLEVV CRAS C910 4TB PCIe 4.0 NVMe M.2 SSD $669 + $10 Delivery @ Radium PCs](https://www.ozbargain.com.au/node/989988)
 - 2026-12-20 · $2,543.00 · [Gaming PC: AMD 9600X, Asus RTX 5060 Ti 16GB, B650M, 32GB RAM, 1TB SSD $2543 | RX 9060XT 16GB $2127 + Del ($0 NSW C&C) @ UMKLOGIX](https://www.ozbargain.com.au/node/989732)
 - 2026-12-20 · $3,699.20 · [HP HyperX OMEN 35L Gaming PC: Intel Ultra 7 270K CPU, 32GB RAM, 1TB SSD, RTX 5070 Ti GPU $3699.20 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989726)
 - 2026-12-19 · $639.20 · [HP OmniDesk Desktop AMD Ryzen 5 8500G, 1x16GB DDR5, 256GB SSD $639.20 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989570)
@@ -61,7 +62,6 @@ _Last checked: 2026-12-22 00:48 (UTC)_
 - 2026-12-17 · $3,499.20 · [HP Omen Gaming Laptop 14" 3K OLED Intel Ultra 9 285H 64GB 1TB SSD RTX 5070 $3499.20 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989321)
 - 2026-12-17 · $1,249.00 · [Dell XPS 13 13.4" Laptop: Intel Core 5, 16GB RAM, 512GB SSD $1249 ($1239 Price Check) + Delivery (C&C/ in-Store) @ The Good Guys](https://www.ozbargain.com.au/node/989312)
 - 2026-12-17 · $1,797.00 · [Microsoft Surface Laptop 13.8" (8th Gen) Snapdragon X2 Elite, 16GB RAM, 512GB SSD $1797 Delivered @ Officeworks](https://www.ozbargain.com.au/node/989274)
-- 2026-12-16 · $1,346.47 · [Lenovo Yoga Slim 7 14IPH11 Aura Edition Laptop: Intel Core Ultra 5, 16GB RAM, 1TB SSD $1346.47 (RRP $2499) Delivered @ Amazon AU](https://www.ozbargain.com.au/node/989225)
 
 ### NBN (home)
 
@@ -78,16 +78,16 @@ _Last checked: 2026-12-22 00:48 (UTC)_
 
 ### Games
 
+- 2026-12-22 · price n/a · [[PC, Steam] Free - Animal Adventure: Rumble @ Steam](https://www.ozbargain.com.au/node/990034)
+- 2026-12-22 · $74.00 · [[Switch 2] Nintendo Switch Sports Resort $74 Delivered/C&C @ Target](https://www.ozbargain.com.au/node/990021)
+- 2026-12-22 · $59.00 · [[Switch 2] Splatoon Raiders $59 + Delivery ($0 Metro Uber Delivery / One Pass / C&C / in Store) @ Officeworks](https://www.ozbargain.com.au/node/990014)
+- 2026-12-22 · $29.00 · [[Switch 2] Minecraft $29 + $8 Delivery ($0 C&C/ In-Store/ OnePass) @ Target](https://www.ozbargain.com.au/node/989993)
+- 2026-12-22 · $39.00 · [[PS5] Saros $39 + Delivery ($0 with Prime/$59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/989986)
+- 2026-12-22 · $247.46 · [[eBay Plus] Pokemon TCG: Delta Reign Booster Box (36 Packs) $247.46 Delivered @ Rips Vault eBay](https://www.ozbargain.com.au/node/989982)
 - 2026-12-22 · price n/a · [SHiFT Code for Borderlands 4 - "Wave Collapse" Weapon Skin @ Gearbox Software](https://www.ozbargain.com.au/node/989962)
 - 2026-12-22 · price n/a · [[PC, Epic] Free - Demonic Mahjong @ Epic Games](https://www.ozbargain.com.au/node/989939)
 - 2026-12-21 · price n/a · [[Android, iOS] Free - Mystic Pillars X Kantara @ Google Play & Apple App Store](https://www.ozbargain.com.au/node/989892)
 - 2026-12-21 · price n/a · [[PC, Steam] Free - World of Football @ Steam](https://www.ozbargain.com.au/node/989890)
-- 2026-12-21 · $5.99 · [[PC, Steam] Detroit: Become Human $5.99 @ Steam](https://www.ozbargain.com.au/node/989862)
-- 2026-12-21 · $9.99 · [Cytress Board Game $9.99 + Delivery ($0 Prime/$59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/989812)
-- 2026-12-21 · $10.32 · [[PC, Steam] Split/Second $10.32 @ Steam (65% off)](https://www.ozbargain.com.au/node/989809)
-- 2026-12-21 · price n/a · [[PC, Epic] Free - Graveyard Keeper @ Epic Games](https://www.ozbargain.com.au/node/989798)
-- 2026-12-20 · $64.00 · [[PS5, XBX] The Blood of Dawnwalker Day One Edition $64 (Was $99) + Delivery ($0 C&C/In-Store) @ JB Hi-Fi](https://www.ozbargain.com.au/node/989776)
-- 2026-12-20 · $8.98 · [[PC, Steam] Grand Theft Auto IV: The Complete Edition $8.98 (70% off) @ Steam](https://www.ozbargain.com.au/node/989765)
 
 ### Drinks
 
