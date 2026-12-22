@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-21 18:11 (UTC)_
+_Last checked: 2026-12-22 00:48 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-21 18:11 (UTC)_
 
 ### Games
 
+- 2026-12-22 · price n/a · [SHiFT Code for Borderlands 4 - "Wave Collapse" Weapon Skin @ Gearbox Software](https://www.ozbargain.com.au/node/989962)
 - 2026-12-22 · price n/a · [[PC, Epic] Free - Demonic Mahjong @ Epic Games](https://www.ozbargain.com.au/node/989939)
 - 2026-12-21 · price n/a · [[Android, iOS] Free - Mystic Pillars X Kantara @ Google Play & Apple App Store](https://www.ozbargain.com.au/node/989892)
 - 2026-12-21 · price n/a · [[PC, Steam] Free - World of Football @ Steam](https://www.ozbargain.com.au/node/989890)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-21 18:11 (UTC)_
 - 2026-12-21 · price n/a · [[PC, Epic] Free - Graveyard Keeper @ Epic Games](https://www.ozbargain.com.au/node/989798)
 - 2026-12-20 · $64.00 · [[PS5, XBX] The Blood of Dawnwalker Day One Edition $64 (Was $99) + Delivery ($0 C&C/In-Store) @ JB Hi-Fi](https://www.ozbargain.com.au/node/989776)
 - 2026-12-20 · $8.98 · [[PC, Steam] Grand Theft Auto IV: The Complete Edition $8.98 (70% off) @ Steam](https://www.ozbargain.com.au/node/989765)
-- 2026-12-20 · $1.23 · [[PC, Steam, Switch, XSX, XB1, Epic] Dave The Diver - Ichiban's Holiday Pack $1.23 @ Steam, $1.56 @ Xbox, $1.65 @ Nintendo eShop](https://www.ozbargain.com.au/node/989729)
 
 ### Drinks
 
