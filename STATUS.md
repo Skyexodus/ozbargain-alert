@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-22 14:57 (UTC)_
+_Last checked: 2026-12-22 20:46 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,8 @@ _Last checked: 2026-12-22 14:57 (UTC)_
 
 ### Games
 
+- 2026-12-23 · price n/a · [[PC, Steam] Free: Prey (9,500 Keys) @ Lenovo Legion Gaming](https://www.ozbargain.com.au/node/990077)
+- 2026-12-23 · price n/a · [[PC, Epic] Free - Dungeon Clawler @ Epic Games](https://www.ozbargain.com.au/node/990075)
 - 2026-12-22 · $49.00 · [[Switch 2] Call of Duty: Modern Warfare 4 $49 + Delivery ($0 within 10km of a Store/ C&C/ in-Store/ OnePass) @ Officeworks](https://www.ozbargain.com.au/node/990055)
 - 2026-12-22 · $7.49 · [[Switch] Inscryption $7.49 (Was $30) @ Nintendo eShop](https://www.ozbargain.com.au/node/990047)
 - 2026-12-22 · $1.49 · [[PC, Steam] Heavy Rain $1.49, Beyond: Two Souls $1.49 @ Steam](https://www.ozbargain.com.au/node/990045)
@@ -86,8 +88,6 @@ _Last checked: 2026-12-22 14:57 (UTC)_
 - 2026-12-22 · price n/a · [[PC, Steam] Free - Animal Adventure: Rumble @ Steam](https://www.ozbargain.com.au/node/990034)
 - 2026-12-22 · $74.00 · [[Switch 2] Nintendo Switch Sports Resort $74 Delivered/C&C @ Target](https://www.ozbargain.com.au/node/990021)
 - 2026-12-22 · $59.00 · [[Switch 2] Splatoon Raiders $59 + Delivery ($0 Metro Uber Delivery / One Pass / C&C / in Store) @ Officeworks](https://www.ozbargain.com.au/node/990014)
-- 2026-12-22 · $29.00 · [[Switch 2] Minecraft $29 + $8 Delivery ($0 C&C/ In-Store/ OnePass) @ Target](https://www.ozbargain.com.au/node/989993)
-- 2026-12-22 · $39.00 · [[PS5] Saros $39 + Delivery ($0 with Prime/$59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/989986)
 
 ### Drinks
 
