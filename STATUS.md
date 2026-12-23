@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-23 06:40 (UTC)_
+_Last checked: 2026-12-23 14:23 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,8 @@ _Last checked: 2026-12-23 06:40 (UTC)_
 
 ### Games
 
+- 2026-12-24 · $40.00 · [Harmonies Board Game $40 + Delivery ($0 C&C/ In-store) @JB Hi-Fi](https://www.ozbargain.com.au/node/990178)
+- 2026-12-23 · $48.00 · [[Switch 2] Cyberpunk 2077: Ultimate Edition $48 (60% off) @ Nintendo eShop](https://www.ozbargain.com.au/node/990176)
 - 2026-12-23 · $9.12 · [[PC, Mac, Steam] Hades $9.12, Hades II $26.37 @ Steam](https://www.ozbargain.com.au/node/990135)
 - 2026-12-23 · price n/a · [[PC, Steam] Free - CyberArena @ Steam](https://www.ozbargain.com.au/node/990133)
 - 2026-12-23 · $69.00 · [[PS5] Crimson Desert $69 ($59 after Newsletter Voucher) C&C Only @ Target](https://www.ozbargain.com.au/node/990128)
@@ -86,8 +88,6 @@ _Last checked: 2026-12-23 06:40 (UTC)_
 - 2026-12-23 · price n/a · [[PC, Epic] Free - Dungeon Clawler @ Epic Games](https://www.ozbargain.com.au/node/990075)
 - 2026-12-22 · $49.00 · [[Switch 2] Call of Duty: Modern Warfare 4 $49 + Delivery ($0 within 10km of a Store/ C&C/ in-Store/ OnePass) @ Officeworks](https://www.ozbargain.com.au/node/990055)
 - 2026-12-22 · $7.49 · [[Switch] Inscryption $7.49 (Was $30) @ Nintendo eShop](https://www.ozbargain.com.au/node/990047)
-- 2026-12-22 · $1.49 · [[PC, Steam] Heavy Rain $1.49, Beyond: Two Souls $1.49 @ Steam](https://www.ozbargain.com.au/node/990045)
-- 2026-12-22 · $75.00 · [[PS5] Control Resonant - $75 Delivered / C&C / in-Store @ Target](https://www.ozbargain.com.au/node/990042)
 
 ### Drinks
 
