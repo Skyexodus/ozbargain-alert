@@ -430,6 +430,13 @@
   "NBN (home)": {
     "deals": [
       {
+        "title": "New Customers: nbn FTTP/HFC 500/50, $79.99/M, $84.99/M (eero) for 24-M + 30% off for 3-M + Free 750/50 to 31/1 @ ARCTEL",
+        "link": "https://www.ozbargain.com.au/node/990187",
+        "price": 79.99,
+        "date": "2026-12-24",
+        "image": "https://files.ozbargain.com.au/n/87/990187l.jpg?h=60f958c7"
+      },
+      {
         "title": "nbn FTTP or HFC 500/50 $69/Month, 750/50 $89/Month, 1000/100 $99/Month for 6 Months (New Customers) @ Telstra",
         "link": "https://www.ozbargain.com.au/node/990059",
         "price": 69.0,
@@ -526,18 +533,25 @@
         "price": 69.0,
         "date": "2026-11-16",
         "image": "https://files.ozbargain.com.au/n/80/983280l.jpg?h=6528acc3"
-      },
-      {
-        "title": "nbn FTTP or HFC 1000/100 $99/Month Ongoing (New Customers) @ Superloop",
-        "link": "https://www.ozbargain.com.au/node/982829",
-        "price": 99.0,
-        "date": "2026-11-12",
-        "image": "https://files.ozbargain.com.au/n/29/982829l.jpg?h=e84f247e"
       }
     ]
   },
   "Games": {
     "deals": [
+      {
+        "title": "[PC, Epic] Free - Fortune Seller @ Epic Games",
+        "link": "https://www.ozbargain.com.au/node/990183",
+        "price": null,
+        "date": "2026-12-24",
+        "image": "https://files.ozbargain.com.au/n/83/990183l.jpg?h=323fb7b5"
+      },
+      {
+        "title": "[Switch] Hades $9.37, Hades II $27 @ Nintendo eShop",
+        "link": "https://www.ozbargain.com.au/node/990182",
+        "price": 9.37,
+        "date": "2026-12-24",
+        "image": "https://files.ozbargain.com.au/n/82/990182l.jpg?h=04cd0aee"
+      },
       {
         "title": "Harmonies Board Game $40 + Delivery ($0 C&C/ In-store) @JB Hi-Fi",
         "link": "https://www.ozbargain.com.au/node/990178",
@@ -628,20 +642,6 @@
         "price": 49.0,
         "date": "2026-12-22",
         "image": "https://files.ozbargain.com.au/n/39/990039l.jpg?h=0c5e3234"
-      },
-      {
-        "title": "[PC, Steam] Free - Animal Adventure: Rumble @ Steam",
-        "link": "https://www.ozbargain.com.au/node/990034",
-        "price": null,
-        "date": "2026-12-22",
-        "image": "https://files.ozbargain.com.au/n/34/990034l.jpg?h=d5fdf2ba"
-      },
-      {
-        "title": "[Switch 2] Nintendo Switch Sports Resort $74 Delivered/C&C @ Target",
-        "link": "https://www.ozbargain.com.au/node/990021",
-        "price": 74.0,
-        "date": "2026-12-22",
-        "image": "https://files.ozbargain.com.au/n/21/990021l.jpg?h=a0cc88ac"
       }
     ]
   },

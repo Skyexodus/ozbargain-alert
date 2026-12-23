@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-23 14:23 (UTC)_
+_Last checked: 2026-12-23 20:06 (UTC)_
 
 ## Specific items
 
@@ -65,6 +65,7 @@ _Last checked: 2026-12-23 14:23 (UTC)_
 
 ### NBN (home)
 
+- 2026-12-24 · $79.99 · [New Customers: nbn FTTP/HFC 500/50, $79.99/M, $84.99/M (eero) for 24-M + 30% off for 3-M + Free 750/50 to 31/1 @ ARCTEL](https://www.ozbargain.com.au/node/990187)
 - 2026-12-22 · $69.00 · [nbn FTTP or HFC 500/50 $69/Month, 750/50 $89/Month, 1000/100 $99/Month for 6 Months (New Customers) @ Telstra](https://www.ozbargain.com.au/node/990059)
 - 2026-12-20 · $68.90 · [nbn 100/20 or 500/50 $68.90/Month for 12 Months (New Customers, $85.90/Month Ongoing) @ Kogan Internet](https://www.ozbargain.com.au/node/989752)
 - 2026-12-18 · $120.00 · [Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $120 Broadband, $340 Electricity+Gas @ TopCashback AU](https://www.ozbargain.com.au/node/989512)
@@ -74,10 +75,11 @@ _Last checked: 2026-12-23 14:23 (UTC)_
 - 2026-12-07 · $40.00 · [nbn 25/10 $40/M, 500/50 $60/M, 750/50 $70/M, 1000/100 $80/M for 4-Months, eero 7 $0 After 18-Months (New Customers) @ Arctel](https://www.ozbargain.com.au/node/987817)
 - 2026-12-04 · $75.00 · [Switch to an Eligible 1st Energy nbn Plan and Get a $75 Digital Gift Card After 90 Days (New Customers) @ Finder](https://www.ozbargain.com.au/node/987395)
 - 2026-12-04 · $300.00 · [Optus: Stay Connected for 90 Days, Get $300 Cashback on 5G Internet, $250 NBN, $85 Postpaid Mobile (New Customers) @ ShopBack](https://www.ozbargain.com.au/node/987380)
-- 2026-11-26 · $35.00 · [AGL Energy Customers: 50% off nbn for 3 Months: 25/10 $35/M, 100/20 or 500/50 $47/M (BYO Modem, New nbn Connections Only) @ AGL](https://www.ozbargain.com.au/node/985735)
 
 ### Games
 
+- 2026-12-24 · price n/a · [[PC, Epic] Free - Fortune Seller @ Epic Games](https://www.ozbargain.com.au/node/990183)
+- 2026-12-24 · $9.37 · [[Switch] Hades $9.37, Hades II $27 @ Nintendo eShop](https://www.ozbargain.com.au/node/990182)
 - 2026-12-24 · $40.00 · [Harmonies Board Game $40 + Delivery ($0 C&C/ In-store) @JB Hi-Fi](https://www.ozbargain.com.au/node/990178)
 - 2026-12-23 · $48.00 · [[Switch 2] Cyberpunk 2077: Ultimate Edition $48 (60% off) @ Nintendo eShop](https://www.ozbargain.com.au/node/990176)
 - 2026-12-23 · $9.12 · [[PC, Mac, Steam] Hades $9.12, Hades II $26.37 @ Steam](https://www.ozbargain.com.au/node/990135)
@@ -86,8 +88,6 @@ _Last checked: 2026-12-23 14:23 (UTC)_
 - 2026-12-23 · price n/a · [Board Games: Buy 2 Get 20% off, Buy 3 Get 30% off, Buy 4 Get 40% off @ EB Games/Zing (Instore Only)](https://www.ozbargain.com.au/node/990097)
 - 2026-12-23 · price n/a · [[PC, Steam] Free: Prey (9,500 Keys) @ Lenovo Legion Gaming](https://www.ozbargain.com.au/node/990077)
 - 2026-12-23 · price n/a · [[PC, Epic] Free - Dungeon Clawler @ Epic Games](https://www.ozbargain.com.au/node/990075)
-- 2026-12-22 · $49.00 · [[Switch 2] Call of Duty: Modern Warfare 4 $49 + Delivery ($0 within 10km of a Store/ C&C/ in-Store/ OnePass) @ Officeworks](https://www.ozbargain.com.au/node/990055)
-- 2026-12-22 · $7.49 · [[Switch] Inscryption $7.49 (Was $30) @ Nintendo eShop](https://www.ozbargain.com.au/node/990047)
 
 ### Drinks
 
