@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-22 20:46 (UTC)_
+_Last checked: 2026-12-23 00:48 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-22 20:46 (UTC)_
 
 ### Games
 
+- 2026-12-23 · price n/a · [Board Games: Buy 2 Get 20% off, Buy 3 Get 30% off, Buy 4 Get 40% off @ EB Games/Zing (Instore Only)](https://www.ozbargain.com.au/node/990097)
 - 2026-12-23 · price n/a · [[PC, Steam] Free: Prey (9,500 Keys) @ Lenovo Legion Gaming](https://www.ozbargain.com.au/node/990077)
 - 2026-12-23 · price n/a · [[PC, Epic] Free - Dungeon Clawler @ Epic Games](https://www.ozbargain.com.au/node/990075)
 - 2026-12-22 · $49.00 · [[Switch 2] Call of Duty: Modern Warfare 4 $49 + Delivery ($0 within 10km of a Store/ C&C/ in-Store/ OnePass) @ Officeworks](https://www.ozbargain.com.au/node/990055)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-22 20:46 (UTC)_
 - 2026-12-22 · $49.00 · [[Switch 2] Pokemon Legends: Z-A $49 + $8 Delivery ($0 C&C/ in-Store/ OnePass/ $60 Order) @ Target](https://www.ozbargain.com.au/node/990039)
 - 2026-12-22 · price n/a · [[PC, Steam] Free - Animal Adventure: Rumble @ Steam](https://www.ozbargain.com.au/node/990034)
 - 2026-12-22 · $74.00 · [[Switch 2] Nintendo Switch Sports Resort $74 Delivered/C&C @ Target](https://www.ozbargain.com.au/node/990021)
-- 2026-12-22 · $59.00 · [[Switch 2] Splatoon Raiders $59 + Delivery ($0 Metro Uber Delivery / One Pass / C&C / in Store) @ Officeworks](https://www.ozbargain.com.au/node/990014)
 
 ### Drinks
 
