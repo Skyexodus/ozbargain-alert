@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-24 14:15 (UTC)_
+_Last checked: 2026-12-24 20:01 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-24 14:15 (UTC)_
 
 ### Games
 
+- 2026-12-25 · price n/a · [[PC, Epic] Free - Sea of Stars: Sunset Edition @ Epic Games](https://www.ozbargain.com.au/node/990349)
 - 2026-12-24 · $8.99 · [[PC, Steam] Mass Effect: Legendary Edition $8.99 @ Steam](https://www.ozbargain.com.au/node/990334)
 - 2026-12-24 · price n/a · [[Web, Android] Free: Christmas Pack Unlock in Funny Family Party Game (Was $2.60) @ Funny Family](https://www.ozbargain.com.au/node/990332)
 - 2026-12-24 · price n/a · [Free DLC - Avatar Legends: The Fighting Game - Tagah Character Pack (Base Game Req) @ Steam, PlayStation, Xbox & Nintendo eShop](https://www.ozbargain.com.au/node/990331)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-24 14:15 (UTC)_
 - 2026-12-24 · price n/a · [[PC, Epic] Free - Fortune Seller @ Epic Games](https://www.ozbargain.com.au/node/990183)
 - 2026-12-24 · $9.37 · [[Switch] Hades $9.37, Hades II $27 @ Nintendo eShop](https://www.ozbargain.com.au/node/990182)
 - 2026-12-24 · $40.00 · [Harmonies Board Game $40 + Delivery ($0 C&C/ In-store) @JB Hi-Fi](https://www.ozbargain.com.au/node/990178)
-- 2026-12-23 · $48.00 · [[Switch 2] Cyberpunk 2077: Ultimate Edition $48 (60% off) @ Nintendo eShop](https://www.ozbargain.com.au/node/990176)
 
 ### Drinks
 
