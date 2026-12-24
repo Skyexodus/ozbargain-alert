@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-24 06:24 (UTC)_
+_Last checked: 2026-12-24 14:15 (UTC)_
 
 ## Specific items
 
@@ -52,6 +52,8 @@ _Last checked: 2026-12-24 06:24 (UTC)_
 
 ### SSD
 
+- 2026-12-24 · $329.00 · [Lexar NQ7A1 2TB M.2 2280 NVMe PCIe 4.0 SSD $329 Delivered/C&C @ Scorptec](https://www.ozbargain.com.au/node/990317)
+- 2026-12-24 · $500.00 · [$100 off Minimum $500 Spend at Samsung & 4 Bonus Yello Points Per $1 Spend @ CommBank Yello (App Required)](https://www.ozbargain.com.au/node/990316)
 - 2026-12-23 · $229.30 · [SanDisk E30 Portable SSD 2TB $229.30 Delivered @ Amazon Germany via AU](https://www.ozbargain.com.au/node/990122)
 - 2026-12-22 · $669.00 · [KLEVV CRAS C910 4TB PCIe 4.0 NVMe M.2 SSD $669 + $10 Delivery @ Radium PCs](https://www.ozbargain.com.au/node/989988)
 - 2026-12-20 · $2,543.00 · [Gaming PC: AMD 9600X, Asus RTX 5060 Ti 16GB, B650M, 32GB RAM, 1TB SSD $2543 | RX 9060XT 16GB $2127 + Del ($0 NSW C&C) @ UMKLOGIX](https://www.ozbargain.com.au/node/989732)
@@ -60,8 +62,6 @@ _Last checked: 2026-12-24 06:24 (UTC)_
 - 2026-12-18 · $240.00 · [[Refurb] Lenovo ThinkCentre M70q Tiny PC (i5-10400t, 16GB RAM, 256GB NVMe SSD, Win 11 Pro) $240 Delivered @ Bufferstock](https://www.ozbargain.com.au/node/989491)
 - 2026-12-17 · $4,399.00 · [HP OMEN 35L Gaming Desktop: Intel Ultra 7 270K, 32GB RAM, 2TB SSD, RTX 5080 $4399 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989338)
 - 2026-12-17 · $855.00 · [HP OmniBook 5 Laptop 14" 2K OLED Intel 5 320 16GB 512GB SSD $855 @ eBay Australia](https://www.ozbargain.com.au/node/989327)
-- 2026-12-17 · $3,499.20 · [HP Omen Gaming Laptop 14" 3K OLED Intel Ultra 9 285H 64GB 1TB SSD RTX 5070 $3499.20 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989321)
-- 2026-12-17 · $1,249.00 · [Dell XPS 13 13.4" Laptop: Intel Core 5, 16GB RAM, 512GB SSD $1249 ($1239 Price Check) + Delivery (C&C/ in-Store) @ The Good Guys](https://www.ozbargain.com.au/node/989312)
 
 ### NBN (home)
 
@@ -78,16 +78,16 @@ _Last checked: 2026-12-24 06:24 (UTC)_
 
 ### Games
 
+- 2026-12-24 · $8.99 · [[PC, Steam] Mass Effect: Legendary Edition $8.99 @ Steam](https://www.ozbargain.com.au/node/990334)
+- 2026-12-24 · price n/a · [[Web, Android] Free: Christmas Pack Unlock in Funny Family Party Game (Was $2.60) @ Funny Family](https://www.ozbargain.com.au/node/990332)
+- 2026-12-24 · price n/a · [Free DLC - Avatar Legends: The Fighting Game - Tagah Character Pack (Base Game Req) @ Steam, PlayStation, Xbox & Nintendo eShop](https://www.ozbargain.com.au/node/990331)
+- 2026-12-24 · $49.00 · [[PS5] Assassin's Creed IV: Black Flag Re-Synced $49 + Delivery ($0 C&C/In-Store/OnePass) @ Target](https://www.ozbargain.com.au/node/990318)
 - 2026-12-24 · $29.00 · [[Switch 2] Yakuza Kiwami 1 $29, Kiwami 2 $34.05 + Delivery ($0 Prime/$59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/990282)
 - 2026-12-24 · price n/a · [SHiFT Code for Borderlands 4 - "Electric Etch" Weapon Skin @ Gearbox Software](https://www.ozbargain.com.au/node/990223)
 - 2026-12-24 · price n/a · [[PC, Epic] Free - Fortune Seller @ Epic Games](https://www.ozbargain.com.au/node/990183)
 - 2026-12-24 · $9.37 · [[Switch] Hades $9.37, Hades II $27 @ Nintendo eShop](https://www.ozbargain.com.au/node/990182)
 - 2026-12-24 · $40.00 · [Harmonies Board Game $40 + Delivery ($0 C&C/ In-store) @JB Hi-Fi](https://www.ozbargain.com.au/node/990178)
 - 2026-12-23 · $48.00 · [[Switch 2] Cyberpunk 2077: Ultimate Edition $48 (60% off) @ Nintendo eShop](https://www.ozbargain.com.au/node/990176)
-- 2026-12-23 · $9.12 · [[PC, Mac, Steam] Hades $9.12, Hades II $26.37 @ Steam](https://www.ozbargain.com.au/node/990135)
-- 2026-12-23 · price n/a · [[PC, Steam] Free - CyberArena @ Steam](https://www.ozbargain.com.au/node/990133)
-- 2026-12-23 · $69.00 · [[PS5] Crimson Desert $69 ($59 after Newsletter Voucher) C&C Only @ Target](https://www.ozbargain.com.au/node/990128)
-- 2026-12-23 · price n/a · [Board Games: Buy 2 Get 20% off, Buy 3 Get 30% off, Buy 4 Get 40% off @ EB Games/Zing (Instore Only)](https://www.ozbargain.com.au/node/990097)
 
 ### Drinks
 
