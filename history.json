@@ -111,6 +111,13 @@
   "NAS": {
     "deals": [
       {
+        "title": "Ugreen DXP2800 GT 2-Bay NAS $639 Delivered/C&C @ Scorptec",
+        "link": "https://www.ozbargain.com.au/node/990203",
+        "price": 639.0,
+        "date": "2026-12-24",
+        "image": "https://files.ozbargain.com.au/n/03/990203l.jpg?h=157c196e"
+      },
+      {
         "title": "20-50% off Unraid Licences: Starter US$39.20, Unleashed US$81.25, Starter to Unleashed Upgrade US$48.30 @ Unraid",
         "link": "https://www.ozbargain.com.au/node/985549",
         "price": 39.2,
@@ -200,12 +207,6 @@
         "link": "https://www.ozbargain.com.au/node/971408",
         "price": 583.98,
         "date": "2026-08-14"
-      },
-      {
-        "title": "TerraMaster F4-425 Plus NAS Storage - 4Bay Intel N150 CPU, 16GB RAM DDR5 $879.99 Delivered @ TerraMaster via Amazon AU",
-        "link": "https://www.ozbargain.com.au/node/971215",
-        "price": 879.99,
-        "date": "2026-08-13"
       }
     ]
   },
@@ -539,6 +540,13 @@
   "Games": {
     "deals": [
       {
+        "title": "SHiFT Code for Borderlands 4 - \"Electric Etch\" Weapon Skin @ Gearbox Software",
+        "link": "https://www.ozbargain.com.au/node/990223",
+        "price": null,
+        "date": "2026-12-24",
+        "image": "https://files.ozbargain.com.au/n/23/990223l.jpg?h=21507fbe"
+      },
+      {
         "title": "[PC, Epic] Free - Fortune Seller @ Epic Games",
         "link": "https://www.ozbargain.com.au/node/990183",
         "price": null,
@@ -635,13 +643,6 @@
         "price": 75.0,
         "date": "2026-12-22",
         "image": "https://files.ozbargain.com.au/n/42/990042l.jpg?h=07293d86"
-      },
-      {
-        "title": "[Switch 2] Pokemon Legends: Z-A $49 + $8 Delivery ($0 C&C/ in-Store/ OnePass/ $60 Order) @ Target",
-        "link": "https://www.ozbargain.com.au/node/990039",
-        "price": 49.0,
-        "date": "2026-12-22",
-        "image": "https://files.ozbargain.com.au/n/39/990039l.jpg?h=0c5e3234"
       }
     ]
   },

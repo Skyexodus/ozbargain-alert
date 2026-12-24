@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-23 20:06 (UTC)_
+_Last checked: 2026-12-24 00:15 (UTC)_
 
 ## Specific items
 
@@ -26,6 +26,7 @@ _Last checked: 2026-12-23 20:06 (UTC)_
 
 ### NAS
 
+- 2026-12-24 · $639.00 · [Ugreen DXP2800 GT 2-Bay NAS $639 Delivered/C&C @ Scorptec](https://www.ozbargain.com.au/node/990203)
 - 2026-11-26 · $39.20 · [20-50% off Unraid Licences: Starter US$39.20, Unleashed US$81.25, Starter to Unleashed Upgrade US$48.30 @ Unraid](https://www.ozbargain.com.au/node/985549)
 - 2026-11-17 · $399.98 · [TerraMaster F2-425 2-Bay NAS Intel X86 QuadCore CPU, 4GB RAM, $399.98 (RRP $499.99) Delivered @ TerraMaster Amazon AU](https://www.ozbargain.com.au/node/983572)
 - 2026-10-25 · $1,360.00 · [Synology DiskStation DS1525neo+ 5-Bay NAS $1,360 Delivered (Metro) with Code @ Atomic Networks](https://www.ozbargain.com.au/node/980320)
@@ -35,7 +36,6 @@ _Last checked: 2026-12-23 20:06 (UTC)_
 - 2026-10-04 · $1,124.99 · [TERRAMASTER F8 SSD Plus NAS - 8Bay All SSD NAS Storage Core i3 8… $1,124.99 (RRP $1,499.99) Delivered @ Amazon AU](https://www.ozbargain.com.au/node/977702)
 - 2026-09-30 · $824.99 · [[Prime] Terramaster F4-425 Plus NAS Storage $824.99 Delivered (RRP $1,099.99) Delivered @ TerraMaster via Amazon AU](https://www.ozbargain.com.au/node/977105)
 - 2026-09-30 · $547.49 · [[Prime] TerraMaster F4-425 4-Bay NAS (Intel N5095, 4GB RAM, 2.5G LAN) $547.49 ($527.49 with Zip) Shipped @ TerraMaster Amazon AU](https://www.ozbargain.com.au/node/977155)
-- 2026-09-29 · $1,019.99 · [[Prime] UGREEN DXP4800 Pro 4-Bay NAS $1,019.99 Delivered @ UGREEN GROUP LIMITED AU Amazon AU](https://www.ozbargain.com.au/node/976805)
 
 ### HDD
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-23 20:06 (UTC)_
 
 ### Games
 
+- 2026-12-24 · price n/a · [SHiFT Code for Borderlands 4 - "Electric Etch" Weapon Skin @ Gearbox Software](https://www.ozbargain.com.au/node/990223)
 - 2026-12-24 · price n/a · [[PC, Epic] Free - Fortune Seller @ Epic Games](https://www.ozbargain.com.au/node/990183)
 - 2026-12-24 · $9.37 · [[Switch] Hades $9.37, Hades II $27 @ Nintendo eShop](https://www.ozbargain.com.au/node/990182)
 - 2026-12-24 · $40.00 · [Harmonies Board Game $40 + Delivery ($0 C&C/ In-store) @JB Hi-Fi](https://www.ozbargain.com.au/node/990178)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-23 20:06 (UTC)_
 - 2026-12-23 · $69.00 · [[PS5] Crimson Desert $69 ($59 after Newsletter Voucher) C&C Only @ Target](https://www.ozbargain.com.au/node/990128)
 - 2026-12-23 · price n/a · [Board Games: Buy 2 Get 20% off, Buy 3 Get 30% off, Buy 4 Get 40% off @ EB Games/Zing (Instore Only)](https://www.ozbargain.com.au/node/990097)
 - 2026-12-23 · price n/a · [[PC, Steam] Free: Prey (9,500 Keys) @ Lenovo Legion Gaming](https://www.ozbargain.com.au/node/990077)
-- 2026-12-23 · price n/a · [[PC, Epic] Free - Dungeon Clawler @ Epic Games](https://www.ozbargain.com.au/node/990075)
 
 ### Drinks
 
