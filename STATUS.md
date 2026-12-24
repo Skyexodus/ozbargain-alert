@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-24 00:15 (UTC)_
+_Last checked: 2026-12-24 06:24 (UTC)_
 
 ## Specific items
 
@@ -13,6 +13,7 @@ _Last checked: 2026-12-24 00:15 (UTC)_
 
 ### Whisky
 
+- 2026-12-24 · $46.95 · [Johnnie Walker Black Label Whisky 700ml $46.95, 2 for $83.90 (MyDan Members) + Del & Service Fees @ Dan Murphy's via Uber Eats](https://www.ozbargain.com.au/node/990268)
 - 2026-12-22 · $279.99 · [Up to 54% off: Apple AirPods Pro 3 $279.99 (RRP $429) & More @ Costco (Membership Required)](https://www.ozbargain.com.au/node/990036)
 - 2026-12-22 · $52.82 · [Johnnie Walker Double Black Whisky 700ml $52.82, 2 for $91.89 Delivered @ Dan Murphy's via Uber Eats](https://www.ozbargain.com.au/node/990000)
 - 2026-12-19 · $99.00 · [Kilchoman Sanaig Islay Single Malt 700mL $99 (Was $152) + Delivery ($0 C&C) @ Liquorland + Up to 8% Cashback](https://www.ozbargain.com.au/node/989571)
@@ -22,7 +23,6 @@ _Last checked: 2026-12-24 00:15 (UTC)_
 - 2026-12-11 · $125.00 · [Lagavulin 16yo 43% Single Malt Scotch Whisky 700ml $125 Express Delivered / C&C @ Liquorland (Excl. NT)](https://www.ozbargain.com.au/node/988540)
 - 2026-12-05 · $95.00 · [Aberlour 12yo Scotch Whisky 700ml $95 + Delivery ($0 C&C) @ BWS](https://www.ozbargain.com.au/node/987544)
 - 2026-11-28 · $99.00 · [Lark Distillery Classic Cask Export Australian Single Malt Whisky 500ml $99 (Was $200)](https://www.ozbargain.com.au/node/986186)
-- 2026-11-02 · $79.99 · [[Prime] Singleton of Dufftown 15 Years Old 40% Speyside Single Malt Scotch Whisky 700ml $79.99 Delivered @ Amazon AU (Excl. NT)](https://www.ozbargain.com.au/node/981362)
 
 ### NAS
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-24 00:15 (UTC)_
 
 ### Games
 
+- 2026-12-24 · $29.00 · [[Switch 2] Yakuza Kiwami 1 $29, Kiwami 2 $34.05 + Delivery ($0 Prime/$59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/990282)
 - 2026-12-24 · price n/a · [SHiFT Code for Borderlands 4 - "Electric Etch" Weapon Skin @ Gearbox Software](https://www.ozbargain.com.au/node/990223)
 - 2026-12-24 · price n/a · [[PC, Epic] Free - Fortune Seller @ Epic Games](https://www.ozbargain.com.au/node/990183)
 - 2026-12-24 · $9.37 · [[Switch] Hades $9.37, Hades II $27 @ Nintendo eShop](https://www.ozbargain.com.au/node/990182)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-24 00:15 (UTC)_
 - 2026-12-23 · price n/a · [[PC, Steam] Free - CyberArena @ Steam](https://www.ozbargain.com.au/node/990133)
 - 2026-12-23 · $69.00 · [[PS5] Crimson Desert $69 ($59 after Newsletter Voucher) C&C Only @ Target](https://www.ozbargain.com.au/node/990128)
 - 2026-12-23 · price n/a · [Board Games: Buy 2 Get 20% off, Buy 3 Get 30% off, Buy 4 Get 40% off @ EB Games/Zing (Instore Only)](https://www.ozbargain.com.au/node/990097)
-- 2026-12-23 · price n/a · [[PC, Steam] Free: Prey (9,500 Keys) @ Lenovo Legion Gaming](https://www.ozbargain.com.au/node/990077)
 
 ### Drinks
 
