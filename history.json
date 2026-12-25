@@ -322,6 +322,13 @@
   "SSD": {
     "deals": [
       {
+        "title": "Biwin Black Opal NV3500 512GB PCIe Gen 3 M.2 SSD $79.00 / Samsung OLED G5 27\" $419 + Delivery (Free C&C/In-Store) @ Centre Com",
+        "link": "https://www.ozbargain.com.au/node/990449",
+        "price": 79.0,
+        "date": "2026-12-25",
+        "image": "https://files.ozbargain.com.au/n/49/990449l.jpg?h=d06a1860"
+      },
+      {
         "title": "Lexar NQ7A1 2TB M.2 2280 NVMe PCIe 4.0 SSD $329 Delivered/C&C @ Scorptec",
         "link": "https://www.ozbargain.com.au/node/990317",
         "price": 329.0,
@@ -418,13 +425,6 @@
         "price": 1346.47,
         "date": "2026-12-16",
         "image": "https://files.ozbargain.com.au/n/25/989225l.jpg?h=542e1d57"
-      },
-      {
-        "title": "HP OMEN 45L Gaming PC: Intel Core Ultra 7 265K CPU, RTX 5080 16GB GPU, 32GB RAM, 2TB SSD, 2TB HDD $4399 Delivered @ HP eBay",
-        "link": "https://www.ozbargain.com.au/node/989220",
-        "price": 4399.0,
-        "date": "2026-12-16",
-        "image": "https://files.ozbargain.com.au/n/20/989220l.jpg?h=32c73496"
       }
     ]
   },
@@ -540,6 +540,34 @@
   "Games": {
     "deals": [
       {
+        "title": "[PC, Steam] Marvel's Midnight Suns $8.99 (90% off) @ Steam",
+        "link": "https://www.ozbargain.com.au/node/990447",
+        "price": 8.99,
+        "date": "2026-12-25",
+        "image": "https://files.ozbargain.com.au/n/47/990447l.jpg?h=8d2e52fa"
+      },
+      {
+        "title": "Nintendo Switch 2 $648 + Bonus 10% in Gift Cards @ Harvey Norman",
+        "link": "https://www.ozbargain.com.au/node/990443",
+        "price": 648.0,
+        "date": "2026-12-25",
+        "image": "https://files.ozbargain.com.au/n/43/990443l.jpg?h=86d824eb"
+      },
+      {
+        "title": "[PC, Steam] Valve Complete Pack $33.12 (-80% off) @ Steam",
+        "link": "https://www.ozbargain.com.au/node/990437",
+        "price": 33.12,
+        "date": "2026-12-25",
+        "image": "https://files.ozbargain.com.au/n/37/990437l.jpg?h=1a0399d1"
+      },
+      {
+        "title": "[PC, Steam] Zorro The Chronicles $1.59 (-96% off) @ Green Man Gaming",
+        "link": "https://www.ozbargain.com.au/node/990431",
+        "price": 1.59,
+        "date": "2026-12-25",
+        "image": "https://files.ozbargain.com.au/n/31/990431l.jpg?h=859965c0"
+      },
+      {
         "title": "[PC] TrayCade Free @ MS Store",
         "link": "https://www.ozbargain.com.au/node/990400",
         "price": null,
@@ -615,34 +643,6 @@
         "price": 9.37,
         "date": "2026-12-24",
         "image": "https://files.ozbargain.com.au/n/82/990182l.jpg?h=04cd0aee"
-      },
-      {
-        "title": "Harmonies Board Game $40 + Delivery ($0 C&C/ In-store) @JB Hi-Fi",
-        "link": "https://www.ozbargain.com.au/node/990178",
-        "price": 40.0,
-        "date": "2026-12-24",
-        "image": "https://files.ozbargain.com.au/n/78/990178l.jpg?h=09eae814"
-      },
-      {
-        "title": "[Switch 2] Cyberpunk 2077: Ultimate Edition $48 (60% off) @ Nintendo eShop",
-        "link": "https://www.ozbargain.com.au/node/990176",
-        "price": 48.0,
-        "date": "2026-12-23",
-        "image": "https://files.ozbargain.com.au/n/76/990176l.jpg?h=0b6460a4"
-      },
-      {
-        "title": "[PC, Mac, Steam] Hades $9.12, Hades II $26.37 @ Steam",
-        "link": "https://www.ozbargain.com.au/node/990135",
-        "price": 9.12,
-        "date": "2026-12-23",
-        "image": "https://files.ozbargain.com.au/n/35/990135l.jpg?h=9a60188b"
-      },
-      {
-        "title": "[PC, Steam] Free - CyberArena @ Steam",
-        "link": "https://www.ozbargain.com.au/node/990133",
-        "price": null,
-        "date": "2026-12-23",
-        "image": "https://files.ozbargain.com.au/n/33/990133l.jpg?h=ca1fad06"
       }
     ]
   },

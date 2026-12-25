@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-25 05:59 (UTC)_
+_Last checked: 2026-12-25 13:31 (UTC)_
 
 ## Specific items
 
@@ -52,6 +52,7 @@ _Last checked: 2026-12-25 05:59 (UTC)_
 
 ### SSD
 
+- 2026-12-25 · $79.00 · [Biwin Black Opal NV3500 512GB PCIe Gen 3 M.2 SSD $79.00 / Samsung OLED G5 27" $419 + Delivery (Free C&C/In-Store) @ Centre Com](https://www.ozbargain.com.au/node/990449)
 - 2026-12-24 · $329.00 · [Lexar NQ7A1 2TB M.2 2280 NVMe PCIe 4.0 SSD $329 Delivered/C&C @ Scorptec](https://www.ozbargain.com.au/node/990317)
 - 2026-12-24 · $500.00 · [$100 off Minimum $500 Spend at Samsung & 4 Bonus Yello Points Per $1 Spend @ CommBank Yello (App Required)](https://www.ozbargain.com.au/node/990316)
 - 2026-12-23 · $229.30 · [SanDisk E30 Portable SSD 2TB $229.30 Delivered @ Amazon Germany via AU](https://www.ozbargain.com.au/node/990122)
@@ -61,7 +62,6 @@ _Last checked: 2026-12-25 05:59 (UTC)_
 - 2026-12-19 · $639.20 · [HP OmniDesk Desktop AMD Ryzen 5 8500G, 1x16GB DDR5, 256GB SSD $639.20 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989570)
 - 2026-12-18 · $240.00 · [[Refurb] Lenovo ThinkCentre M70q Tiny PC (i5-10400t, 16GB RAM, 256GB NVMe SSD, Win 11 Pro) $240 Delivered @ Bufferstock](https://www.ozbargain.com.au/node/989491)
 - 2026-12-17 · $4,399.00 · [HP OMEN 35L Gaming Desktop: Intel Ultra 7 270K, 32GB RAM, 2TB SSD, RTX 5080 $4399 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989338)
-- 2026-12-17 · $855.00 · [HP OmniBook 5 Laptop 14" 2K OLED Intel 5 320 16GB 512GB SSD $855 @ eBay Australia](https://www.ozbargain.com.au/node/989327)
 
 ### NBN (home)
 
@@ -78,16 +78,16 @@ _Last checked: 2026-12-25 05:59 (UTC)_
 
 ### Games
 
+- 2026-12-25 · $8.99 · [[PC, Steam] Marvel's Midnight Suns $8.99 (90% off) @ Steam](https://www.ozbargain.com.au/node/990447)
+- 2026-12-25 · $648.00 · [Nintendo Switch 2 $648 + Bonus 10% in Gift Cards @ Harvey Norman](https://www.ozbargain.com.au/node/990443)
+- 2026-12-25 · $33.12 · [[PC, Steam] Valve Complete Pack $33.12 (-80% off) @ Steam](https://www.ozbargain.com.au/node/990437)
+- 2026-12-25 · $1.59 · [[PC, Steam] Zorro The Chronicles $1.59 (-96% off) @ Green Man Gaming](https://www.ozbargain.com.au/node/990431)
 - 2026-12-25 · price n/a · [[PC] TrayCade Free @ MS Store](https://www.ozbargain.com.au/node/990400)
 - 2026-12-25 · $2.99 · [[PC, Steam] Homefront: The Revolution $2.99 @ Steam](https://www.ozbargain.com.au/node/990382)
 - 2026-12-25 · price n/a · [[PC, Epic] Free - Sea of Stars: Sunset Edition @ Epic Games](https://www.ozbargain.com.au/node/990349)
 - 2026-12-24 · $8.99 · [[PC, Steam] Mass Effect: Legendary Edition $8.99 @ Steam](https://www.ozbargain.com.au/node/990334)
 - 2026-12-24 · price n/a · [[Web, Android] Free: Christmas Pack Unlock in Funny Family Party Game (Was $2.60) @ Funny Family](https://www.ozbargain.com.au/node/990332)
 - 2026-12-24 · price n/a · [Free DLC - Avatar Legends: The Fighting Game - Tagah Character Pack (Base Game Req) @ Steam, PlayStation, Xbox & Nintendo eShop](https://www.ozbargain.com.au/node/990331)
-- 2026-12-24 · $49.00 · [[PS5] Assassin's Creed IV: Black Flag Re-Synced $49 + Delivery ($0 C&C/In-Store/OnePass) @ Target](https://www.ozbargain.com.au/node/990318)
-- 2026-12-24 · $29.00 · [[Switch 2] Yakuza Kiwami 1 $29, Kiwami 2 $34.05 + Delivery ($0 Prime/$59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/990282)
-- 2026-12-24 · price n/a · [SHiFT Code for Borderlands 4 - "Electric Etch" Weapon Skin @ Gearbox Software](https://www.ozbargain.com.au/node/990223)
-- 2026-12-24 · price n/a · [[PC, Epic] Free - Fortune Seller @ Epic Games](https://www.ozbargain.com.au/node/990183)
 
 ### Drinks
 
