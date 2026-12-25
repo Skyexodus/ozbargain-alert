@@ -2,6 +2,13 @@
   "Whisky": {
     "deals": [
       {
+        "title": "Glenmorangie 12 Years Old The Original $74, Glenfiddich 12yo Whisky 700ml $76 + $10 Delivery ($0 C&C / $99 Order) @ BWS",
+        "link": "https://www.ozbargain.com.au/node/990461",
+        "price": 74.0,
+        "date": "2026-12-26",
+        "image": "https://files.ozbargain.com.au/n/61/990461l.jpg?h=b8eee204"
+      },
+      {
         "title": "Johnnie Walker Black Label Whisky 700ml $46.95, 2 for $83.90 (MyDan Members) + Del & Service Fees @ Dan Murphy's via Uber Eats",
         "link": "https://www.ozbargain.com.au/node/990268",
         "price": 46.95,
@@ -98,13 +105,6 @@
         "price": 79.99,
         "date": "2026-10-23",
         "image": "https://files.ozbargain.com.au/n/15/980115l.jpg?h=26e3f64f"
-      },
-      {
-        "title": "Liquorland: Upsized 22% Cashback (Maximum $40 Cashback Per Order, Coupon Usage & Exclusions Apply) @ TopCashback",
-        "link": "https://www.ozbargain.com.au/node/979629",
-        "price": 40.0,
-        "date": "2026-10-20",
-        "image": "https://files.ozbargain.com.au/n/29/979629l.jpg?h=e1ea34a2"
       }
     ]
   },
@@ -540,6 +540,27 @@
   "Games": {
     "deals": [
       {
+        "title": "[PC, Epic] Free - DEATHLOOP @ Epic Games",
+        "link": "https://www.ozbargain.com.au/node/990462",
+        "price": null,
+        "date": "2026-12-26",
+        "image": "https://files.ozbargain.com.au/n/62/990462l.jpg?h=cc848320"
+      },
+      {
+        "title": "[PC] Free - The Dark Eye: Memoria @ GOG",
+        "link": "https://www.ozbargain.com.au/node/990460",
+        "price": null,
+        "date": "2026-12-26",
+        "image": "https://files.ozbargain.com.au/n/60/990460l.jpg?h=814b015e"
+      },
+      {
+        "title": "Mattel UNO Netflix KPop Demon Hunters Card Game $2.50 (Was $12.99) + Delivery ($0 w/ Prime/ $59 Spend) @ Amazon AU",
+        "link": "https://www.ozbargain.com.au/node/990456",
+        "price": 2.5,
+        "date": "2026-12-26",
+        "image": "https://files.ozbargain.com.au/n/56/990456l.jpg?h=4a6ebd50"
+      },
+      {
         "title": "[PC, Steam] Marvel's Midnight Suns $8.99 (90% off) @ Steam",
         "link": "https://www.ozbargain.com.au/node/990447",
         "price": 8.99,
@@ -622,27 +643,6 @@
         "price": 29.0,
         "date": "2026-12-24",
         "image": "https://files.ozbargain.com.au/n/82/990282l.jpg?h=78acd592"
-      },
-      {
-        "title": "SHiFT Code for Borderlands 4 - \"Electric Etch\" Weapon Skin @ Gearbox Software",
-        "link": "https://www.ozbargain.com.au/node/990223",
-        "price": null,
-        "date": "2026-12-24",
-        "image": "https://files.ozbargain.com.au/n/23/990223l.jpg?h=21507fbe"
-      },
-      {
-        "title": "[PC, Epic] Free - Fortune Seller @ Epic Games",
-        "link": "https://www.ozbargain.com.au/node/990183",
-        "price": null,
-        "date": "2026-12-24",
-        "image": "https://files.ozbargain.com.au/n/83/990183l.jpg?h=323fb7b5"
-      },
-      {
-        "title": "[Switch] Hades $9.37, Hades II $27 @ Nintendo eShop",
-        "link": "https://www.ozbargain.com.au/node/990182",
-        "price": 9.37,
-        "date": "2026-12-24",
-        "image": "https://files.ozbargain.com.au/n/82/990182l.jpg?h=04cd0aee"
       }
     ]
   },

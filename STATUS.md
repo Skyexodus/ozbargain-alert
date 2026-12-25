@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-25 13:31 (UTC)_
+_Last checked: 2026-12-25 19:27 (UTC)_
 
 ## Specific items
 
@@ -13,6 +13,7 @@ _Last checked: 2026-12-25 13:31 (UTC)_
 
 ### Whisky
 
+- 2026-12-26 · $74.00 · [Glenmorangie 12 Years Old The Original $74, Glenfiddich 12yo Whisky 700ml $76 + $10 Delivery ($0 C&C / $99 Order) @ BWS](https://www.ozbargain.com.au/node/990461)
 - 2026-12-24 · $46.95 · [Johnnie Walker Black Label Whisky 700ml $46.95, 2 for $83.90 (MyDan Members) + Del & Service Fees @ Dan Murphy's via Uber Eats](https://www.ozbargain.com.au/node/990268)
 - 2026-12-22 · $279.99 · [Up to 54% off: Apple AirPods Pro 3 $279.99 (RRP $429) & More @ Costco (Membership Required)](https://www.ozbargain.com.au/node/990036)
 - 2026-12-22 · $52.82 · [Johnnie Walker Double Black Whisky 700ml $52.82, 2 for $91.89 Delivered @ Dan Murphy's via Uber Eats](https://www.ozbargain.com.au/node/990000)
@@ -22,7 +23,6 @@ _Last checked: 2026-12-25 13:31 (UTC)_
 - 2026-12-12 · $209.99 · [Johnnie Walker Blue Label Whisky 700ml $209.99 + Shipping ($0 to Metro) @ Kent Street Cellars](https://www.ozbargain.com.au/node/988598)
 - 2026-12-11 · $125.00 · [Lagavulin 16yo 43% Single Malt Scotch Whisky 700ml $125 Express Delivered / C&C @ Liquorland (Excl. NT)](https://www.ozbargain.com.au/node/988540)
 - 2026-12-05 · $95.00 · [Aberlour 12yo Scotch Whisky 700ml $95 + Delivery ($0 C&C) @ BWS](https://www.ozbargain.com.au/node/987544)
-- 2026-11-28 · $99.00 · [Lark Distillery Classic Cask Export Australian Single Malt Whisky 500ml $99 (Was $200)](https://www.ozbargain.com.au/node/986186)
 
 ### NAS
 
@@ -78,6 +78,9 @@ _Last checked: 2026-12-25 13:31 (UTC)_
 
 ### Games
 
+- 2026-12-26 · price n/a · [[PC, Epic] Free - DEATHLOOP @ Epic Games](https://www.ozbargain.com.au/node/990462)
+- 2026-12-26 · price n/a · [[PC] Free - The Dark Eye: Memoria @ GOG](https://www.ozbargain.com.au/node/990460)
+- 2026-12-26 · $2.50 · [Mattel UNO Netflix KPop Demon Hunters Card Game $2.50 (Was $12.99) + Delivery ($0 w/ Prime/ $59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/990456)
 - 2026-12-25 · $8.99 · [[PC, Steam] Marvel's Midnight Suns $8.99 (90% off) @ Steam](https://www.ozbargain.com.au/node/990447)
 - 2026-12-25 · $648.00 · [Nintendo Switch 2 $648 + Bonus 10% in Gift Cards @ Harvey Norman](https://www.ozbargain.com.au/node/990443)
 - 2026-12-25 · $33.12 · [[PC, Steam] Valve Complete Pack $33.12 (-80% off) @ Steam](https://www.ozbargain.com.au/node/990437)
@@ -85,9 +88,6 @@ _Last checked: 2026-12-25 13:31 (UTC)_
 - 2026-12-25 · price n/a · [[PC] TrayCade Free @ MS Store](https://www.ozbargain.com.au/node/990400)
 - 2026-12-25 · $2.99 · [[PC, Steam] Homefront: The Revolution $2.99 @ Steam](https://www.ozbargain.com.au/node/990382)
 - 2026-12-25 · price n/a · [[PC, Epic] Free - Sea of Stars: Sunset Edition @ Epic Games](https://www.ozbargain.com.au/node/990349)
-- 2026-12-24 · $8.99 · [[PC, Steam] Mass Effect: Legendary Edition $8.99 @ Steam](https://www.ozbargain.com.au/node/990334)
-- 2026-12-24 · price n/a · [[Web, Android] Free: Christmas Pack Unlock in Funny Family Party Game (Was $2.60) @ Funny Family](https://www.ozbargain.com.au/node/990332)
-- 2026-12-24 · price n/a · [Free DLC - Avatar Legends: The Fighting Game - Tagah Character Pack (Base Game Req) @ Steam, PlayStation, Xbox & Nintendo eShop](https://www.ozbargain.com.au/node/990331)
 
 ### Drinks
 
