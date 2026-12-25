@@ -540,6 +540,20 @@
   "Games": {
     "deals": [
       {
+        "title": "[PC] TrayCade Free @ MS Store",
+        "link": "https://www.ozbargain.com.au/node/990400",
+        "price": null,
+        "date": "2026-12-25",
+        "image": "https://files.ozbargain.com.au/n/00/990400l.jpg?h=182bdde4"
+      },
+      {
+        "title": "[PC, Steam] Homefront: The Revolution $2.99 @ Steam",
+        "link": "https://www.ozbargain.com.au/node/990382",
+        "price": 2.99,
+        "date": "2026-12-25",
+        "image": "https://files.ozbargain.com.au/n/82/990382l.jpg?h=dbfc24aa"
+      },
+      {
         "title": "[PC, Epic] Free - Sea of Stars: Sunset Edition @ Epic Games",
         "link": "https://www.ozbargain.com.au/node/990349",
         "price": null,
@@ -629,20 +643,6 @@
         "price": null,
         "date": "2026-12-23",
         "image": "https://files.ozbargain.com.au/n/33/990133l.jpg?h=ca1fad06"
-      },
-      {
-        "title": "[PS5] Crimson Desert $69 ($59 after Newsletter Voucher) C&C Only @ Target",
-        "link": "https://www.ozbargain.com.au/node/990128",
-        "price": 69.0,
-        "date": "2026-12-23",
-        "image": "https://files.ozbargain.com.au/n/28/990128l.jpg?h=44183b7a"
-      },
-      {
-        "title": "Board Games: Buy 2 Get 20% off, Buy 3 Get 30% off, Buy 4 Get 40% off @ EB Games/Zing (Instore Only)",
-        "link": "https://www.ozbargain.com.au/node/990097",
-        "price": null,
-        "date": "2026-12-23",
-        "image": "https://files.ozbargain.com.au/n/97/990097l.jpg?h=415a1f5e"
       }
     ]
   },

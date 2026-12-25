@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-25 00:08 (UTC)_
+_Last checked: 2026-12-25 05:59 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,8 @@ _Last checked: 2026-12-25 00:08 (UTC)_
 
 ### Games
 
+- 2026-12-25 · price n/a · [[PC] TrayCade Free @ MS Store](https://www.ozbargain.com.au/node/990400)
+- 2026-12-25 · $2.99 · [[PC, Steam] Homefront: The Revolution $2.99 @ Steam](https://www.ozbargain.com.au/node/990382)
 - 2026-12-25 · price n/a · [[PC, Epic] Free - Sea of Stars: Sunset Edition @ Epic Games](https://www.ozbargain.com.au/node/990349)
 - 2026-12-24 · $8.99 · [[PC, Steam] Mass Effect: Legendary Edition $8.99 @ Steam](https://www.ozbargain.com.au/node/990334)
 - 2026-12-24 · price n/a · [[Web, Android] Free: Christmas Pack Unlock in Funny Family Party Game (Was $2.60) @ Funny Family](https://www.ozbargain.com.au/node/990332)
@@ -86,8 +88,6 @@ _Last checked: 2026-12-25 00:08 (UTC)_
 - 2026-12-24 · $29.00 · [[Switch 2] Yakuza Kiwami 1 $29, Kiwami 2 $34.05 + Delivery ($0 Prime/$59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/990282)
 - 2026-12-24 · price n/a · [SHiFT Code for Borderlands 4 - "Electric Etch" Weapon Skin @ Gearbox Software](https://www.ozbargain.com.au/node/990223)
 - 2026-12-24 · price n/a · [[PC, Epic] Free - Fortune Seller @ Epic Games](https://www.ozbargain.com.au/node/990183)
-- 2026-12-24 · $9.37 · [[Switch] Hades $9.37, Hades II $27 @ Nintendo eShop](https://www.ozbargain.com.au/node/990182)
-- 2026-12-24 · $40.00 · [Harmonies Board Game $40 + Delivery ($0 C&C/ In-store) @JB Hi-Fi](https://www.ozbargain.com.au/node/990178)
 
 ### Drinks
 
