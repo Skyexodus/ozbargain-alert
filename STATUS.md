@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-25 19:27 (UTC)_
+_Last checked: 2026-12-25 23:31 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,9 @@ _Last checked: 2026-12-25 19:27 (UTC)_
 
 ### Games
 
+- 2026-12-26 · $59.00 · [[PS5] Marvel's Wolverine $59 ($49 after Newsletter Voucher) + $8 Delivery ($0 with OnePass/ C&C/ in-Store/ $60 Order) @ Target](https://www.ozbargain.com.au/node/990507)
+- 2026-12-26 · price n/a · [Up to 40% off Racing Wheels, Controllers & Sim Gear, 20% off Full-Priced Items with Code @ PXN Gaming AU](https://www.ozbargain.com.au/node/990485)
+- 2026-12-26 · $42.70 · [[eBay Plus] Pokemon Legends: Z-A $42.70 (Switch 2), $32.40 (Switch) Delivered @ EB Games eBay](https://www.ozbargain.com.au/node/990479)
 - 2026-12-26 · price n/a · [[PC, Epic] Free - DEATHLOOP @ Epic Games](https://www.ozbargain.com.au/node/990462)
 - 2026-12-26 · price n/a · [[PC] Free - The Dark Eye: Memoria @ GOG](https://www.ozbargain.com.au/node/990460)
 - 2026-12-26 · $2.50 · [Mattel UNO Netflix KPop Demon Hunters Card Game $2.50 (Was $12.99) + Delivery ($0 w/ Prime/ $59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/990456)
@@ -85,9 +88,6 @@ _Last checked: 2026-12-25 19:27 (UTC)_
 - 2026-12-25 · $648.00 · [Nintendo Switch 2 $648 + Bonus 10% in Gift Cards @ Harvey Norman](https://www.ozbargain.com.au/node/990443)
 - 2026-12-25 · $33.12 · [[PC, Steam] Valve Complete Pack $33.12 (-80% off) @ Steam](https://www.ozbargain.com.au/node/990437)
 - 2026-12-25 · $1.59 · [[PC, Steam] Zorro The Chronicles $1.59 (-96% off) @ Green Man Gaming](https://www.ozbargain.com.au/node/990431)
-- 2026-12-25 · price n/a · [[PC] TrayCade Free @ MS Store](https://www.ozbargain.com.au/node/990400)
-- 2026-12-25 · $2.99 · [[PC, Steam] Homefront: The Revolution $2.99 @ Steam](https://www.ozbargain.com.au/node/990382)
-- 2026-12-25 · price n/a · [[PC, Epic] Free - Sea of Stars: Sunset Edition @ Epic Games](https://www.ozbargain.com.au/node/990349)
 
 ### Drinks
 
