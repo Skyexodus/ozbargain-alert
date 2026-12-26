@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-26 10:29 (UTC)_
+_Last checked: 2026-12-26 16:37 (UTC)_
 
 ## Specific items
 
@@ -13,6 +13,7 @@ _Last checked: 2026-12-26 10:29 (UTC)_
 
 ### Whisky
 
+- 2026-12-27 · $99.00 · [The Balvenie DoubleWood 12 Year Old Single Malt Scotch Whisky 700ml $99 (C&C/+ Delivery) @ BWS](https://www.ozbargain.com.au/node/990694)
 - 2026-12-26 · $43.90 · [Jim Beam White Label Kentucky Straight Bourbon Whiskey 700ml $43.90 + Delivery ($0 C&C) @ Dan Murphy's](https://www.ozbargain.com.au/node/990528)
 - 2026-12-26 · $74.00 · [Glenmorangie 12 Years Old The Original $74, Glenfiddich 12yo Whisky 700ml $76 + $10 Delivery ($0 C&C / $99 Order) @ BWS](https://www.ozbargain.com.au/node/990461)
 - 2026-12-24 · $46.95 · [Johnnie Walker Black Label Whisky 700ml $46.95, 2 for $83.90 (MyDan Members) + Del & Service Fees @ Dan Murphy's via Uber Eats](https://www.ozbargain.com.au/node/990268)
@@ -22,7 +23,6 @@ _Last checked: 2026-12-26 10:29 (UTC)_
 - 2026-12-18 · $99.00 · [Starward Fortis Single Malt Whisky 700 ml $99 (RRP $150.99) Delivered @ Amazon AU Amazon](https://www.ozbargain.com.au/node/989454)
 - 2026-12-17 · $79.99 · [[Back Order] Laphroaig 10 Year Old Islay Single Malt Scotch Whiskey 700ml $79.99 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/989352)
 - 2026-12-12 · $209.99 · [Johnnie Walker Blue Label Whisky 700ml $209.99 + Shipping ($0 to Metro) @ Kent Street Cellars](https://www.ozbargain.com.au/node/988598)
-- 2026-12-11 · $125.00 · [Lagavulin 16yo 43% Single Malt Scotch Whisky 700ml $125 Express Delivered / C&C @ Liquorland (Excl. NT)](https://www.ozbargain.com.au/node/988540)
 
 ### NAS
 
@@ -52,6 +52,7 @@ _Last checked: 2026-12-26 10:29 (UTC)_
 
 ### SSD
 
+- 2026-12-26 · $1,141.36 · [MSI Modern 14S AI+, Core Ultra 7 355 Processor, DDR5 16GB RAM, 512GB SSD Laptop G3MG-028AU $1,141.36 C&C or Delivered @ Bing Lee](https://www.ozbargain.com.au/node/990684)
 - 2026-12-26 · $998.00 · [Acer Aspire 7 15.6" Laptop: Intel Core 7-240h/16GB RAM/512GB SSD/RTX 3050 6GB $998 + Bonus 10% GC + Del ($0 C&C) @ Harvey Norman](https://www.ozbargain.com.au/node/990644)
 - 2026-12-26 · $566.10 · [Acer Aspire Go 15 15.6" Laptop: Intel Core 5, 8GB RAM, 512GB SSD $566.10 (via Payless & Code) + Delivery / C&C @ The Good Guys](https://www.ozbargain.com.au/node/990626)
 - 2026-12-25 · $79.00 · [Biwin Black Opal NV3500 512GB PCIe Gen 3 M.2 SSD $79.00 / Samsung OLED G5 27" $419 + Delivery (Free C&C/In-Store) @ Centre Com](https://www.ozbargain.com.au/node/990449)
@@ -61,7 +62,6 @@ _Last checked: 2026-12-26 10:29 (UTC)_
 - 2026-12-22 · $669.00 · [KLEVV CRAS C910 4TB PCIe 4.0 NVMe M.2 SSD $669 + $10 Delivery @ Radium PCs](https://www.ozbargain.com.au/node/989988)
 - 2026-12-20 · $2,543.00 · [Gaming PC: AMD 9600X, Asus RTX 5060 Ti 16GB, B650M, 32GB RAM, 1TB SSD $2543 | RX 9060XT 16GB $2127 + Del ($0 NSW C&C) @ UMKLOGIX](https://www.ozbargain.com.au/node/989732)
 - 2026-12-20 · $3,699.20 · [HP HyperX OMEN 35L Gaming PC: Intel Ultra 7 270K CPU, 32GB RAM, 1TB SSD, RTX 5070 Ti GPU $3699.20 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989726)
-- 2026-12-19 · $639.20 · [HP OmniDesk Desktop AMD Ryzen 5 8500G, 1x16GB DDR5, 256GB SSD $639.20 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989570)
 
 ### NBN (home)
 
@@ -78,6 +78,9 @@ _Last checked: 2026-12-26 10:29 (UTC)_
 
 ### Games
 
+- 2026-12-27 · price n/a · [[PC, Epic] Free - UNBEATABLE @ Epic Games](https://www.ozbargain.com.au/node/990699)
+- 2026-12-26 · price n/a · [[PC, Epic] Together After Dark Free @ Epic Games Store](https://www.ozbargain.com.au/node/990679)
+- 2026-12-26 · $10.71 · [[PC, Steam] Dave the Diver $10.71 (65% off) @ GameBillet](https://www.ozbargain.com.au/node/990677)
 - 2026-12-26 · $88.00 · [[Switch 2] Metroid Ravenous $88 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/990665)
 - 2026-12-26 · $12.48 · [[PC, Steam] Sea of Thieves: 2026 Edition $12.48 @ Steam](https://www.ozbargain.com.au/node/990633)
 - 2026-12-26 · $4.50 · [[Switch] New Super Lucky’s Tale $4.50 @ Nintendo eShop](https://www.ozbargain.com.au/node/990561)
@@ -85,9 +88,6 @@ _Last checked: 2026-12-26 10:29 (UTC)_
 - 2026-12-26 · $59.00 · [[PS5] Marvel's Wolverine $59 ($49 after Newsletter Voucher) + $8 Delivery ($0 with OnePass/ C&C/ in-Store/ $60 Order) @ Target](https://www.ozbargain.com.au/node/990507)
 - 2026-12-26 · price n/a · [Up to 40% off Racing Wheels, Controllers & Sim Gear, 20% off Full-Priced Items with Code @ PXN Gaming AU](https://www.ozbargain.com.au/node/990485)
 - 2026-12-26 · $42.70 · [[eBay Plus] Pokemon Legends: Z-A $42.70 (Switch 2), $32.40 (Switch) Delivered @ EB Games eBay](https://www.ozbargain.com.au/node/990479)
-- 2026-12-26 · price n/a · [[PC, Epic] Free - DEATHLOOP @ Epic Games](https://www.ozbargain.com.au/node/990462)
-- 2026-12-26 · price n/a · [[PC] Free - The Dark Eye: Memoria @ GOG](https://www.ozbargain.com.au/node/990460)
-- 2026-12-26 · $2.50 · [Mattel UNO Netflix KPop Demon Hunters Card Game $2.50 (Was $12.99) + Delivery ($0 w/ Prime/ $59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/990456)
 
 ### Drinks
 

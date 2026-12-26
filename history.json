@@ -2,6 +2,13 @@
   "Whisky": {
     "deals": [
       {
+        "title": "The Balvenie DoubleWood 12 Year Old Single Malt Scotch Whisky 700ml $99 (C&C/+ Delivery) @ BWS",
+        "link": "https://www.ozbargain.com.au/node/990694",
+        "price": 99.0,
+        "date": "2026-12-27",
+        "image": "https://files.ozbargain.com.au/n/94/990694l.jpg?h=5f1de9a9"
+      },
+      {
         "title": "Jim Beam White Label Kentucky Straight Bourbon Whiskey 700ml $43.90 + Delivery ($0 C&C) @ Dan Murphy's",
         "link": "https://www.ozbargain.com.au/node/990528",
         "price": 43.9,
@@ -98,13 +105,6 @@
         "price": 108.0,
         "date": "2026-10-29",
         "image": "https://files.ozbargain.com.au/n/73/980873l.jpg?h=e30a2da9"
-      },
-      {
-        "title": "[Prime] Singleton of Dufftown 15 Years Old 40.0% Speyside Single Malt Scotch Whisky 700ml $84.99 Delivered @ Amazon AU",
-        "link": "https://www.ozbargain.com.au/node/980782",
-        "price": 84.99,
-        "date": "2026-10-29",
-        "image": "https://files.ozbargain.com.au/n/82/980782l.jpg?h=00937ea3"
       }
     ]
   },
@@ -323,6 +323,13 @@
   "SSD": {
     "deals": [
       {
+        "title": "MSI Modern 14S AI+, Core Ultra 7 355 Processor, DDR5 16GB RAM, 512GB SSD Laptop G3MG-028AU $1,141.36 C&C or Delivered @ Bing Lee",
+        "link": "https://www.ozbargain.com.au/node/990684",
+        "price": 1141.36,
+        "date": "2026-12-26",
+        "image": "https://files.ozbargain.com.au/n/84/990684l.jpg?h=0e1bb7e3"
+      },
+      {
         "title": "Acer Aspire 7 15.6\" Laptop: Intel Core 7-240h/16GB RAM/512GB SSD/RTX 3050 6GB $998 + Bonus 10% GC + Del ($0 C&C) @ Harvey Norman",
         "link": "https://www.ozbargain.com.au/node/990644",
         "price": 998.0,
@@ -419,13 +426,6 @@
         "price": 3499.2,
         "date": "2026-12-17",
         "image": "https://files.ozbargain.com.au/n/21/989321l.jpg?h=d4bd4500"
-      },
-      {
-        "title": "Dell XPS 13 13.4\" Laptop: Intel Core 5, 16GB RAM, 512GB SSD $1249 ($1239 Price Check) + Delivery (C&C/ in-Store) @ The Good Guys",
-        "link": "https://www.ozbargain.com.au/node/989312",
-        "price": 1249.0,
-        "date": "2026-12-17",
-        "image": "https://files.ozbargain.com.au/n/12/989312l.jpg?h=dcf53ab2"
       }
     ]
   },
@@ -541,6 +541,27 @@
   "Games": {
     "deals": [
       {
+        "title": "[PC, Epic] Free - UNBEATABLE @ Epic Games",
+        "link": "https://www.ozbargain.com.au/node/990699",
+        "price": null,
+        "date": "2026-12-27",
+        "image": "https://files.ozbargain.com.au/n/99/990699l.jpg?h=98e66834"
+      },
+      {
+        "title": "[PC, Epic] Together After Dark Free @ Epic Games Store",
+        "link": "https://www.ozbargain.com.au/node/990679",
+        "price": null,
+        "date": "2026-12-26",
+        "image": "https://files.ozbargain.com.au/n/79/990679l.jpg?h=8d04af74"
+      },
+      {
+        "title": "[PC, Steam] Dave the Diver $10.71 (65% off) @ GameBillet",
+        "link": "https://www.ozbargain.com.au/node/990677",
+        "price": 10.71,
+        "date": "2026-12-26",
+        "image": "https://files.ozbargain.com.au/n/77/990677l.jpg?h=d5a43af0"
+      },
+      {
         "title": "[Switch 2] Metroid Ravenous $88 Delivered @ Amazon AU",
         "link": "https://www.ozbargain.com.au/node/990665",
         "price": 88.0,
@@ -623,27 +644,6 @@
         "price": 648.0,
         "date": "2026-12-25",
         "image": "https://files.ozbargain.com.au/n/43/990443l.jpg?h=86d824eb"
-      },
-      {
-        "title": "[PC, Steam] Valve Complete Pack $33.12 (-80% off) @ Steam",
-        "link": "https://www.ozbargain.com.au/node/990437",
-        "price": 33.12,
-        "date": "2026-12-25",
-        "image": "https://files.ozbargain.com.au/n/37/990437l.jpg?h=1a0399d1"
-      },
-      {
-        "title": "[PC, Steam] Zorro The Chronicles $1.59 (-96% off) @ Green Man Gaming",
-        "link": "https://www.ozbargain.com.au/node/990431",
-        "price": 1.59,
-        "date": "2026-12-25",
-        "image": "https://files.ozbargain.com.au/n/31/990431l.jpg?h=859965c0"
-      },
-      {
-        "title": "[PC] TrayCade Free @ MS Store",
-        "link": "https://www.ozbargain.com.au/node/990400",
-        "price": null,
-        "date": "2026-12-25",
-        "image": "https://files.ozbargain.com.au/n/00/990400l.jpg?h=182bdde4"
       }
     ]
   },
