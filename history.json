@@ -323,6 +323,20 @@
   "SSD": {
     "deals": [
       {
+        "title": "Acer Aspire 7 15.6\" Laptop: Intel Core 7-240h/16GB RAM/512GB SSD/RTX 3050 6GB $998 + Bonus 10% GC + Del ($0 C&C) @ Harvey Norman",
+        "link": "https://www.ozbargain.com.au/node/990644",
+        "price": 998.0,
+        "date": "2026-12-26",
+        "image": "https://files.ozbargain.com.au/n/44/990644l.jpg?h=5084e8a7"
+      },
+      {
+        "title": "Acer Aspire Go 15 15.6\" Laptop: Intel Core 5, 8GB RAM, 512GB SSD $566.10 (via Payless & Code) + Delivery / C&C @ The Good Guys",
+        "link": "https://www.ozbargain.com.au/node/990626",
+        "price": 566.1,
+        "date": "2026-12-26",
+        "image": "https://files.ozbargain.com.au/n/26/990626l.jpg?h=3fde09ec"
+      },
+      {
         "title": "Biwin Black Opal NV3500 512GB PCIe Gen 3 M.2 SSD $79.00 / Samsung OLED G5 27\" $419 + Delivery (Free C&C/In-Store) @ Centre Com",
         "link": "https://www.ozbargain.com.au/node/990449",
         "price": 79.0,
@@ -412,20 +426,6 @@
         "price": 1249.0,
         "date": "2026-12-17",
         "image": "https://files.ozbargain.com.au/n/12/989312l.jpg?h=dcf53ab2"
-      },
-      {
-        "title": "Microsoft Surface Laptop 13.8\" (8th Gen) Snapdragon X2 Elite, 16GB RAM, 512GB SSD $1797 Delivered @ Officeworks",
-        "link": "https://www.ozbargain.com.au/node/989274",
-        "price": 1797.0,
-        "date": "2026-12-17",
-        "image": "https://files.ozbargain.com.au/n/74/989274l.jpg?h=9e3d480a"
-      },
-      {
-        "title": "Lenovo Yoga Slim 7 14IPH11 Aura Edition Laptop: Intel Core Ultra 5, 16GB RAM, 1TB SSD $1346.47 (RRP $2499) Delivered @ Amazon AU",
-        "link": "https://www.ozbargain.com.au/node/989225",
-        "price": 1346.47,
-        "date": "2026-12-16",
-        "image": "https://files.ozbargain.com.au/n/25/989225l.jpg?h=542e1d57"
       }
     ]
   },
@@ -541,6 +541,20 @@
   "Games": {
     "deals": [
       {
+        "title": "[Switch 2] Metroid Ravenous $88 Delivered @ Amazon AU",
+        "link": "https://www.ozbargain.com.au/node/990665",
+        "price": 88.0,
+        "date": "2026-12-26",
+        "image": "https://files.ozbargain.com.au/n/65/990665l.jpg?h=6b204079"
+      },
+      {
+        "title": "[PC, Steam] Sea of Thieves: 2026 Edition $12.48 @ Steam",
+        "link": "https://www.ozbargain.com.au/node/990633",
+        "price": 12.48,
+        "date": "2026-12-26",
+        "image": "https://files.ozbargain.com.au/n/33/990633l.jpg?h=ffd3b715"
+      },
+      {
         "title": "[Switch] New Super Lucky’s Tale $4.50 @ Nintendo eShop",
         "link": "https://www.ozbargain.com.au/node/990561",
         "price": 4.5,
@@ -630,20 +644,6 @@
         "price": null,
         "date": "2026-12-25",
         "image": "https://files.ozbargain.com.au/n/00/990400l.jpg?h=182bdde4"
-      },
-      {
-        "title": "[PC, Steam] Homefront: The Revolution $2.99 @ Steam",
-        "link": "https://www.ozbargain.com.au/node/990382",
-        "price": 2.99,
-        "date": "2026-12-25",
-        "image": "https://files.ozbargain.com.au/n/82/990382l.jpg?h=dbfc24aa"
-      },
-      {
-        "title": "[PC, Epic] Free - Sea of Stars: Sunset Edition @ Epic Games",
-        "link": "https://www.ozbargain.com.au/node/990349",
-        "price": null,
-        "date": "2026-12-25",
-        "image": "https://files.ozbargain.com.au/n/49/990349l.jpg?h=323fb7b5"
       }
     ]
   },

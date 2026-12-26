@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-26 03:21 (UTC)_
+_Last checked: 2026-12-26 10:29 (UTC)_
 
 ## Specific items
 
@@ -52,6 +52,8 @@ _Last checked: 2026-12-26 03:21 (UTC)_
 
 ### SSD
 
+- 2026-12-26 · $998.00 · [Acer Aspire 7 15.6" Laptop: Intel Core 7-240h/16GB RAM/512GB SSD/RTX 3050 6GB $998 + Bonus 10% GC + Del ($0 C&C) @ Harvey Norman](https://www.ozbargain.com.au/node/990644)
+- 2026-12-26 · $566.10 · [Acer Aspire Go 15 15.6" Laptop: Intel Core 5, 8GB RAM, 512GB SSD $566.10 (via Payless & Code) + Delivery / C&C @ The Good Guys](https://www.ozbargain.com.au/node/990626)
 - 2026-12-25 · $79.00 · [Biwin Black Opal NV3500 512GB PCIe Gen 3 M.2 SSD $79.00 / Samsung OLED G5 27" $419 + Delivery (Free C&C/In-Store) @ Centre Com](https://www.ozbargain.com.au/node/990449)
 - 2026-12-24 · $329.00 · [Lexar NQ7A1 2TB M.2 2280 NVMe PCIe 4.0 SSD $329 Delivered/C&C @ Scorptec](https://www.ozbargain.com.au/node/990317)
 - 2026-12-24 · $500.00 · [$100 off Minimum $500 Spend at Samsung & 4 Bonus Yello Points Per $1 Spend @ CommBank Yello (App Required)](https://www.ozbargain.com.au/node/990316)
@@ -60,8 +62,6 @@ _Last checked: 2026-12-26 03:21 (UTC)_
 - 2026-12-20 · $2,543.00 · [Gaming PC: AMD 9600X, Asus RTX 5060 Ti 16GB, B650M, 32GB RAM, 1TB SSD $2543 | RX 9060XT 16GB $2127 + Del ($0 NSW C&C) @ UMKLOGIX](https://www.ozbargain.com.au/node/989732)
 - 2026-12-20 · $3,699.20 · [HP HyperX OMEN 35L Gaming PC: Intel Ultra 7 270K CPU, 32GB RAM, 1TB SSD, RTX 5070 Ti GPU $3699.20 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989726)
 - 2026-12-19 · $639.20 · [HP OmniDesk Desktop AMD Ryzen 5 8500G, 1x16GB DDR5, 256GB SSD $639.20 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989570)
-- 2026-12-18 · $240.00 · [[Refurb] Lenovo ThinkCentre M70q Tiny PC (i5-10400t, 16GB RAM, 256GB NVMe SSD, Win 11 Pro) $240 Delivered @ Bufferstock](https://www.ozbargain.com.au/node/989491)
-- 2026-12-17 · $4,399.00 · [HP OMEN 35L Gaming Desktop: Intel Ultra 7 270K, 32GB RAM, 2TB SSD, RTX 5080 $4399 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989338)
 
 ### NBN (home)
 
@@ -78,6 +78,8 @@ _Last checked: 2026-12-26 03:21 (UTC)_
 
 ### Games
 
+- 2026-12-26 · $88.00 · [[Switch 2] Metroid Ravenous $88 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/990665)
+- 2026-12-26 · $12.48 · [[PC, Steam] Sea of Thieves: 2026 Edition $12.48 @ Steam](https://www.ozbargain.com.au/node/990633)
 - 2026-12-26 · $4.50 · [[Switch] New Super Lucky’s Tale $4.50 @ Nintendo eShop](https://www.ozbargain.com.au/node/990561)
 - 2026-12-26 · $42.70 · [[eBay Plus, PS5] Assassin's Creed: Black Flag Resynced $42.70 Delivered @ EB Games eBay](https://www.ozbargain.com.au/node/990526)
 - 2026-12-26 · $59.00 · [[PS5] Marvel's Wolverine $59 ($49 after Newsletter Voucher) + $8 Delivery ($0 with OnePass/ C&C/ in-Store/ $60 Order) @ Target](https://www.ozbargain.com.au/node/990507)
@@ -86,8 +88,6 @@ _Last checked: 2026-12-26 03:21 (UTC)_
 - 2026-12-26 · price n/a · [[PC, Epic] Free - DEATHLOOP @ Epic Games](https://www.ozbargain.com.au/node/990462)
 - 2026-12-26 · price n/a · [[PC] Free - The Dark Eye: Memoria @ GOG](https://www.ozbargain.com.au/node/990460)
 - 2026-12-26 · $2.50 · [Mattel UNO Netflix KPop Demon Hunters Card Game $2.50 (Was $12.99) + Delivery ($0 w/ Prime/ $59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/990456)
-- 2026-12-25 · $8.99 · [[PC, Steam] Marvel's Midnight Suns $8.99 (90% off) @ Steam](https://www.ozbargain.com.au/node/990447)
-- 2026-12-25 · $648.00 · [Nintendo Switch 2 $648 + Bonus 10% in Gift Cards @ Harvey Norman](https://www.ozbargain.com.au/node/990443)
 
 ### Drinks
 
