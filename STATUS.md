@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-26 20:28 (UTC)_
+_Last checked: 2026-12-26 23:56 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-26 20:28 (UTC)_
 
 ### Games
 
+- 2026-12-27 · price n/a · [[Android, iOS] Free: Dungeon Landlord: Roguelike (Was $5.99) @ Google Play & Apple App Store](https://www.ozbargain.com.au/node/990714)
 - 2026-12-27 · price n/a · [[PC, Epic] Free - UNBEATABLE @ Epic Games](https://www.ozbargain.com.au/node/990699)
 - 2026-12-26 · price n/a · [[PC, Epic] Together After Dark Free @ Epic Games Store](https://www.ozbargain.com.au/node/990679)
 - 2026-12-26 · $10.71 · [[PC, Steam] Dave the Diver $10.71 (65% off) @ GameBillet](https://www.ozbargain.com.au/node/990677)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-26 20:28 (UTC)_
 - 2026-12-26 · $42.70 · [[eBay Plus, PS5] Assassin's Creed: Black Flag Resynced $42.70 Delivered @ EB Games eBay](https://www.ozbargain.com.au/node/990526)
 - 2026-12-26 · $59.00 · [[PS5] Marvel's Wolverine $59 ($49 after Newsletter Voucher) + $8 Delivery ($0 with OnePass/ C&C/ in-Store/ $60 Order) @ Target](https://www.ozbargain.com.au/node/990507)
 - 2026-12-26 · price n/a · [Up to 40% off Racing Wheels, Controllers & Sim Gear, 20% off Full-Priced Items with Code @ PXN Gaming AU](https://www.ozbargain.com.au/node/990485)
-- 2026-12-26 · $42.70 · [[eBay Plus] Pokemon Legends: Z-A $42.70 (Switch 2), $32.40 (Switch) Delivered @ EB Games eBay](https://www.ozbargain.com.au/node/990479)
 
 ### Drinks
 
