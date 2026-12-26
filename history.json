@@ -2,6 +2,13 @@
   "Whisky": {
     "deals": [
       {
+        "title": "Jim Beam White Label Kentucky Straight Bourbon Whiskey 700ml $43.90 + Delivery ($0 C&C) @ Dan Murphy's",
+        "link": "https://www.ozbargain.com.au/node/990528",
+        "price": 43.9,
+        "date": "2026-12-26",
+        "image": "https://files.ozbargain.com.au/n/28/990528l.jpg?h=0caef1ba"
+      },
+      {
         "title": "Glenmorangie 12 Years Old The Original $74, Glenfiddich 12yo Whisky 700ml $76 + $10 Delivery ($0 C&C / $99 Order) @ BWS",
         "link": "https://www.ozbargain.com.au/node/990461",
         "price": 74.0,
@@ -98,18 +105,18 @@
         "price": 84.99,
         "date": "2026-10-29",
         "image": "https://files.ozbargain.com.au/n/82/980782l.jpg?h=00937ea3"
-      },
-      {
-        "title": "Archie Rose Single Malt Whisky $79.99 @ ALDI (Excl. QLD, SA)",
-        "link": "https://www.ozbargain.com.au/node/980115",
-        "price": 79.99,
-        "date": "2026-10-23",
-        "image": "https://files.ozbargain.com.au/n/15/980115l.jpg?h=26e3f64f"
       }
     ]
   },
   "NAS": {
     "deals": [
+      {
+        "title": "Western Digital WD Red Plus 4TB 3.5\" SATA III NAS Hard Drive $176.28 (RRP $319.44) Delivered @ Amazon US via AU",
+        "link": "https://www.ozbargain.com.au/node/990555",
+        "price": 176.28,
+        "date": "2026-12-26",
+        "image": "https://files.ozbargain.com.au/n/55/990555l.jpg?h=b47302ed"
+      },
       {
         "title": "Ugreen DXP2800 GT 2-Bay NAS $639 Delivered/C&C @ Scorptec",
         "link": "https://www.ozbargain.com.au/node/990203",
@@ -201,17 +208,18 @@
         "link": "https://www.ozbargain.com.au/node/971828",
         "price": 260.36,
         "date": "2026-08-18"
-      },
-      {
-        "title": "TerraMaster F4-425 4-Bay NAS (Intel N5095, 4GB RAM, 2.5G LAN) $583.98 Delivered @ TerraMaster Amazon AU",
-        "link": "https://www.ozbargain.com.au/node/971408",
-        "price": 583.98,
-        "date": "2026-08-14"
       }
     ]
   },
   "HDD": {
     "deals": [
+      {
+        "title": "Western Digital WD Red Plus 4TB 3.5\" SATA III NAS Hard Drive $176.28 (RRP $319.44) Delivered @ Amazon US via AU",
+        "link": "https://www.ozbargain.com.au/node/990555",
+        "price": 176.28,
+        "date": "2026-12-26",
+        "image": "https://files.ozbargain.com.au/n/55/990555l.jpg?h=b47302ed"
+      },
       {
         "title": "Seagate Exos X24 20TB 3.5\" Enterprise SATA HDD $1,264 + Delivery ($0 WA C&C) @ PLE",
         "link": "https://www.ozbargain.com.au/node/989294",
@@ -309,13 +317,6 @@
         "price": 454.4,
         "date": "2026-10-13",
         "image": "https://files.ozbargain.com.au/n/41/978741l.jpg?h=51f85698"
-      },
-      {
-        "title": "Western Digital WD Red Plus 4TB 3.5\" NAS HDD SATA III NAS Hard Drive $164.78 Delivered @ Amazon US via AU",
-        "link": "https://www.ozbargain.com.au/node/977933",
-        "price": 164.78,
-        "date": "2026-10-06",
-        "image": "https://files.ozbargain.com.au/n/33/977933l.jpg?h=b47302ed"
       }
     ]
   },
@@ -540,6 +541,20 @@
   "Games": {
     "deals": [
       {
+        "title": "[Switch] New Super Lucky’s Tale $4.50 @ Nintendo eShop",
+        "link": "https://www.ozbargain.com.au/node/990561",
+        "price": 4.5,
+        "date": "2026-12-26",
+        "image": "https://files.ozbargain.com.au/n/61/990561l.jpg?h=19a944ed"
+      },
+      {
+        "title": "[eBay Plus, PS5] Assassin's Creed: Black Flag Resynced $42.70 Delivered @ EB Games eBay",
+        "link": "https://www.ozbargain.com.au/node/990526",
+        "price": 42.7,
+        "date": "2026-12-26",
+        "image": "https://files.ozbargain.com.au/n/26/990526l.jpg?h=1cb85e8f"
+      },
+      {
         "title": "[PS5] Marvel's Wolverine $59 ($49 after Newsletter Voucher) + $8 Delivery ($0 with OnePass/ C&C/ in-Store/ $60 Order) @ Target",
         "link": "https://www.ozbargain.com.au/node/990507",
         "price": 59.0,
@@ -629,20 +644,6 @@
         "price": null,
         "date": "2026-12-25",
         "image": "https://files.ozbargain.com.au/n/49/990349l.jpg?h=323fb7b5"
-      },
-      {
-        "title": "[PC, Steam] Mass Effect: Legendary Edition $8.99 @ Steam",
-        "link": "https://www.ozbargain.com.au/node/990334",
-        "price": 8.99,
-        "date": "2026-12-24",
-        "image": "https://files.ozbargain.com.au/n/34/990334l.jpg?h=be77f53a"
-      },
-      {
-        "title": "[Web, Android] Free: Christmas Pack Unlock in Funny Family Party Game (Was $2.60) @ Funny Family",
-        "link": "https://www.ozbargain.com.au/node/990332",
-        "price": null,
-        "date": "2026-12-24",
-        "image": "https://files.ozbargain.com.au/n/32/990332l.jpg?h=3536002a"
       }
     ]
   },

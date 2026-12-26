@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-25 23:31 (UTC)_
+_Last checked: 2026-12-26 03:21 (UTC)_
 
 ## Specific items
 
@@ -13,6 +13,7 @@ _Last checked: 2026-12-25 23:31 (UTC)_
 
 ### Whisky
 
+- 2026-12-26 · $43.90 · [Jim Beam White Label Kentucky Straight Bourbon Whiskey 700ml $43.90 + Delivery ($0 C&C) @ Dan Murphy's](https://www.ozbargain.com.au/node/990528)
 - 2026-12-26 · $74.00 · [Glenmorangie 12 Years Old The Original $74, Glenfiddich 12yo Whisky 700ml $76 + $10 Delivery ($0 C&C / $99 Order) @ BWS](https://www.ozbargain.com.au/node/990461)
 - 2026-12-24 · $46.95 · [Johnnie Walker Black Label Whisky 700ml $46.95, 2 for $83.90 (MyDan Members) + Del & Service Fees @ Dan Murphy's via Uber Eats](https://www.ozbargain.com.au/node/990268)
 - 2026-12-22 · $279.99 · [Up to 54% off: Apple AirPods Pro 3 $279.99 (RRP $429) & More @ Costco (Membership Required)](https://www.ozbargain.com.au/node/990036)
@@ -22,10 +23,10 @@ _Last checked: 2026-12-25 23:31 (UTC)_
 - 2026-12-17 · $79.99 · [[Back Order] Laphroaig 10 Year Old Islay Single Malt Scotch Whiskey 700ml $79.99 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/989352)
 - 2026-12-12 · $209.99 · [Johnnie Walker Blue Label Whisky 700ml $209.99 + Shipping ($0 to Metro) @ Kent Street Cellars](https://www.ozbargain.com.au/node/988598)
 - 2026-12-11 · $125.00 · [Lagavulin 16yo 43% Single Malt Scotch Whisky 700ml $125 Express Delivered / C&C @ Liquorland (Excl. NT)](https://www.ozbargain.com.au/node/988540)
-- 2026-12-05 · $95.00 · [Aberlour 12yo Scotch Whisky 700ml $95 + Delivery ($0 C&C) @ BWS](https://www.ozbargain.com.au/node/987544)
 
 ### NAS
 
+- 2026-12-26 · $176.28 · [Western Digital WD Red Plus 4TB 3.5" SATA III NAS Hard Drive $176.28 (RRP $319.44) Delivered @ Amazon US via AU](https://www.ozbargain.com.au/node/990555)
 - 2026-12-24 · $639.00 · [Ugreen DXP2800 GT 2-Bay NAS $639 Delivered/C&C @ Scorptec](https://www.ozbargain.com.au/node/990203)
 - 2026-11-26 · $39.20 · [20-50% off Unraid Licences: Starter US$39.20, Unleashed US$81.25, Starter to Unleashed Upgrade US$48.30 @ Unraid](https://www.ozbargain.com.au/node/985549)
 - 2026-11-17 · $399.98 · [TerraMaster F2-425 2-Bay NAS Intel X86 QuadCore CPU, 4GB RAM, $399.98 (RRP $499.99) Delivered @ TerraMaster Amazon AU](https://www.ozbargain.com.au/node/983572)
@@ -35,10 +36,10 @@ _Last checked: 2026-12-25 23:31 (UTC)_
 - 2026-10-06 · $164.78 · [Western Digital WD Red Plus 4TB 3.5" NAS HDD SATA III NAS Hard Drive $164.78 Delivered @ Amazon US via AU](https://www.ozbargain.com.au/node/977933)
 - 2026-10-04 · $1,124.99 · [TERRAMASTER F8 SSD Plus NAS - 8Bay All SSD NAS Storage Core i3 8… $1,124.99 (RRP $1,499.99) Delivered @ Amazon AU](https://www.ozbargain.com.au/node/977702)
 - 2026-09-30 · $824.99 · [[Prime] Terramaster F4-425 Plus NAS Storage $824.99 Delivered (RRP $1,099.99) Delivered @ TerraMaster via Amazon AU](https://www.ozbargain.com.au/node/977105)
-- 2026-09-30 · $547.49 · [[Prime] TerraMaster F4-425 4-Bay NAS (Intel N5095, 4GB RAM, 2.5G LAN) $547.49 ($527.49 with Zip) Shipped @ TerraMaster Amazon AU](https://www.ozbargain.com.au/node/977155)
 
 ### HDD
 
+- 2026-12-26 · $176.28 · [Western Digital WD Red Plus 4TB 3.5" SATA III NAS Hard Drive $176.28 (RRP $319.44) Delivered @ Amazon US via AU](https://www.ozbargain.com.au/node/990555)
 - 2026-12-17 · $1,264.00 · [Seagate Exos X24 20TB 3.5" Enterprise SATA HDD $1,264 + Delivery ($0 WA C&C) @ PLE](https://www.ozbargain.com.au/node/989294)
 - 2026-12-16 · $4,399.00 · [HP OMEN 45L Gaming PC: Intel Core Ultra 7 265K CPU, RTX 5080 16GB GPU, 32GB RAM, 2TB SSD, 2TB HDD $4399 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989220)
 - 2026-12-07 · $849.00 · [Seagate BarraCuda 20TB 3.5" Internal Hard Drive $849 ($125 Prezzee Gift Card via Redemption) Delivered/C&C/in-Store @ Centre Com](https://www.ozbargain.com.au/node/987811)
@@ -48,7 +49,6 @@ _Last checked: 2026-12-25 23:31 (UTC)_
 - 2026-10-26 · $574.80 · [LaCie d2 Professional 10TB, External Hard Drive $574.80 (RRP $641.34) Delivered @ Amazon DE via AU](https://www.ozbargain.com.au/node/980350)
 - 2026-10-23 · $363.18 · [Crucial P310 2280 PCIe Gen4 3D NAND NVMe M.2 Internal SSD 2TB $363.18 Delivered @ Amazon UK via AU](https://www.ozbargain.com.au/node/980031)
 - 2026-10-23 · $609.99 · [TEAMGROUP T-Force Vulcan Z SLC Cache 3D NAND QLC 2.5 Inch SATA III Internal SSD 4TB $609.99 Delivered @ Teamgroup via Amazon AU](https://www.ozbargain.com.au/node/980030)
-- 2026-10-20 · $251.78 · [fanxiang SSD 2TB 2.5" SATA III SSD 550MB $251.78 + Delivery @ eBay](https://www.ozbargain.com.au/node/979656)
 
 ### SSD
 
@@ -78,6 +78,8 @@ _Last checked: 2026-12-25 23:31 (UTC)_
 
 ### Games
 
+- 2026-12-26 · $4.50 · [[Switch] New Super Lucky’s Tale $4.50 @ Nintendo eShop](https://www.ozbargain.com.au/node/990561)
+- 2026-12-26 · $42.70 · [[eBay Plus, PS5] Assassin's Creed: Black Flag Resynced $42.70 Delivered @ EB Games eBay](https://www.ozbargain.com.au/node/990526)
 - 2026-12-26 · $59.00 · [[PS5] Marvel's Wolverine $59 ($49 after Newsletter Voucher) + $8 Delivery ($0 with OnePass/ C&C/ in-Store/ $60 Order) @ Target](https://www.ozbargain.com.au/node/990507)
 - 2026-12-26 · price n/a · [Up to 40% off Racing Wheels, Controllers & Sim Gear, 20% off Full-Priced Items with Code @ PXN Gaming AU](https://www.ozbargain.com.au/node/990485)
 - 2026-12-26 · $42.70 · [[eBay Plus] Pokemon Legends: Z-A $42.70 (Switch 2), $32.40 (Switch) Delivered @ EB Games eBay](https://www.ozbargain.com.au/node/990479)
@@ -86,8 +88,6 @@ _Last checked: 2026-12-25 23:31 (UTC)_
 - 2026-12-26 · $2.50 · [Mattel UNO Netflix KPop Demon Hunters Card Game $2.50 (Was $12.99) + Delivery ($0 w/ Prime/ $59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/990456)
 - 2026-12-25 · $8.99 · [[PC, Steam] Marvel's Midnight Suns $8.99 (90% off) @ Steam](https://www.ozbargain.com.au/node/990447)
 - 2026-12-25 · $648.00 · [Nintendo Switch 2 $648 + Bonus 10% in Gift Cards @ Harvey Norman](https://www.ozbargain.com.au/node/990443)
-- 2026-12-25 · $33.12 · [[PC, Steam] Valve Complete Pack $33.12 (-80% off) @ Steam](https://www.ozbargain.com.au/node/990437)
-- 2026-12-25 · $1.59 · [[PC, Steam] Zorro The Chronicles $1.59 (-96% off) @ Green Man Gaming](https://www.ozbargain.com.au/node/990431)
 
 ### Drinks
 
