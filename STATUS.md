@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-27 17:58 (UTC)_
+_Last checked: 2026-12-27 22:04 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-27 17:58 (UTC)_
 
 ### Games
 
+- 2026-12-28 · $4.39 · [(PC Steam) HITMAN World of Assassination Part One $4.39 @ Steam](https://www.ozbargain.com.au/node/990822)
 - 2026-12-28 · price n/a · [[PC, Epic] Free - Monument Valley 3 @ Epic Games](https://www.ozbargain.com.au/node/990810)
 - 2026-12-27 · $15.00 · [[PS5] Marvel’s Guardians of the Galaxy $15 + Delivery ($0 C&C/ in-Store/ OnePass/ $60 Order) @ Target](https://www.ozbargain.com.au/node/990798)
 - 2026-12-27 · $28.00 · [Sony PlayStation VR2 Sense Controller Charging Station $28 + Delivery ($0 C&C/In-Store) @ Harvey Norman](https://www.ozbargain.com.au/node/990769)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-27 17:58 (UTC)_
 - 2026-12-27 · $2.99 · [[PC, Steam] Wingspan $2.99 @ Steam](https://www.ozbargain.com.au/node/990736)
 - 2026-12-27 · price n/a · [[Android, iOS] Free: Dungeon Landlord: Roguelike (Was $5.99) @ Google Play & Apple App Store](https://www.ozbargain.com.au/node/990714)
 - 2026-12-27 · price n/a · [[PC, Epic] Free - UNBEATABLE @ Epic Games](https://www.ozbargain.com.au/node/990699)
-- 2026-12-26 · price n/a · [[PC, Epic] Together After Dark Free @ Epic Games Store](https://www.ozbargain.com.au/node/990679)
 
 ### Drinks
 
