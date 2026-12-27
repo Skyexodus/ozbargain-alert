@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-27 05:27 (UTC)_
+_Last checked: 2026-12-27 11:59 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,8 @@ _Last checked: 2026-12-27 05:27 (UTC)_
 
 ### Games
 
+- 2026-12-27 · $28.00 · [Sony PlayStation VR2 Sense Controller Charging Station $28 + Delivery ($0 C&C/In-Store) @ Harvey Norman](https://www.ozbargain.com.au/node/990769)
+- 2026-12-27 · $6.99 · [Portal: Companion Collection (Portal 1 & 2) $6.99 @ Nintendo eShop](https://www.ozbargain.com.au/node/990759)
 - 2026-12-27 · $39.00 · [[Switch] UFO 50 $39 (Physical) + Delivery ($0 C&C) | $27.5 (Digital) @ JB Hifi | Nintendo eShop](https://www.ozbargain.com.au/node/990757)
 - 2026-12-27 · $3.75 · [[Switch] Blasphemous $3.75 @ Nintendo eShop](https://www.ozbargain.com.au/node/990749)
 - 2026-12-27 · $2.99 · [[PC, Steam] Wingspan $2.99 @ Steam](https://www.ozbargain.com.au/node/990736)
@@ -86,8 +88,6 @@ _Last checked: 2026-12-27 05:27 (UTC)_
 - 2026-12-26 · price n/a · [[PC, Epic] Together After Dark Free @ Epic Games Store](https://www.ozbargain.com.au/node/990679)
 - 2026-12-26 · $10.71 · [[PC, Steam] Dave the Diver $10.71 (65% off) @ GameBillet](https://www.ozbargain.com.au/node/990677)
 - 2026-12-26 · $88.00 · [[Switch 2] Metroid Ravenous $88 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/990665)
-- 2026-12-26 · $12.48 · [[PC, Steam] Sea of Thieves: 2026 Edition $12.48 @ Steam](https://www.ozbargain.com.au/node/990633)
-- 2026-12-26 · $4.50 · [[Switch] New Super Lucky’s Tale $4.50 @ Nintendo eShop](https://www.ozbargain.com.au/node/990561)
 
 ### Drinks
 
