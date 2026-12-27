@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-26 23:56 (UTC)_
+_Last checked: 2026-12-27 05:27 (UTC)_
 
 ## Specific items
 
@@ -52,6 +52,8 @@ _Last checked: 2026-12-26 23:56 (UTC)_
 
 ### SSD
 
+- 2026-12-27 · $817.99 · [CORSAIR MP700 PRO SE 4TB M.2 PCIe Gen5 x4 NVMe 2.0 SSD $817.99 Delivered @ Amazon UK via AU](https://www.ozbargain.com.au/node/990745)
+- 2026-12-27 · $296.65 · [Acer Predator GM9 M.2 Gen5 SSD 1TB, up to 14000 MB/s $296.65 (RRP $349) Delivered @ Red Flame Tech Amazon](https://www.ozbargain.com.au/node/990740)
 - 2026-12-26 · $1,141.36 · [MSI Modern 14S AI+, Core Ultra 7 355 Processor, DDR5 16GB RAM, 512GB SSD Laptop G3MG-028AU $1,141.36 C&C or Delivered @ Bing Lee](https://www.ozbargain.com.au/node/990684)
 - 2026-12-26 · $998.00 · [Acer Aspire 7 15.6" Laptop: Intel Core 7-240h/16GB RAM/512GB SSD/RTX 3050 6GB $998 + Bonus 10% GC + Del ($0 C&C) @ Harvey Norman](https://www.ozbargain.com.au/node/990644)
 - 2026-12-26 · $566.10 · [Acer Aspire Go 15 15.6" Laptop: Intel Core 5, 8GB RAM, 512GB SSD $566.10 (via Payless & Code) + Delivery / C&C @ The Good Guys](https://www.ozbargain.com.au/node/990626)
@@ -60,8 +62,6 @@ _Last checked: 2026-12-26 23:56 (UTC)_
 - 2026-12-24 · $500.00 · [$100 off Minimum $500 Spend at Samsung & 4 Bonus Yello Points Per $1 Spend @ CommBank Yello (App Required)](https://www.ozbargain.com.au/node/990316)
 - 2026-12-23 · $229.30 · [SanDisk E30 Portable SSD 2TB $229.30 Delivered @ Amazon Germany via AU](https://www.ozbargain.com.au/node/990122)
 - 2026-12-22 · $669.00 · [KLEVV CRAS C910 4TB PCIe 4.0 NVMe M.2 SSD $669 + $10 Delivery @ Radium PCs](https://www.ozbargain.com.au/node/989988)
-- 2026-12-20 · $2,543.00 · [Gaming PC: AMD 9600X, Asus RTX 5060 Ti 16GB, B650M, 32GB RAM, 1TB SSD $2543 | RX 9060XT 16GB $2127 + Del ($0 NSW C&C) @ UMKLOGIX](https://www.ozbargain.com.au/node/989732)
-- 2026-12-20 · $3,699.20 · [HP HyperX OMEN 35L Gaming PC: Intel Ultra 7 270K CPU, 32GB RAM, 1TB SSD, RTX 5070 Ti GPU $3699.20 Delivered @ HP eBay](https://www.ozbargain.com.au/node/989726)
 
 ### NBN (home)
 
@@ -78,6 +78,9 @@ _Last checked: 2026-12-26 23:56 (UTC)_
 
 ### Games
 
+- 2026-12-27 · $39.00 · [[Switch] UFO 50 $39 (Physical) + Delivery ($0 C&C) | $27.5 (Digital) @ JB Hifi | Nintendo eShop](https://www.ozbargain.com.au/node/990757)
+- 2026-12-27 · $3.75 · [[Switch] Blasphemous $3.75 @ Nintendo eShop](https://www.ozbargain.com.au/node/990749)
+- 2026-12-27 · $2.99 · [[PC, Steam] Wingspan $2.99 @ Steam](https://www.ozbargain.com.au/node/990736)
 - 2026-12-27 · price n/a · [[Android, iOS] Free: Dungeon Landlord: Roguelike (Was $5.99) @ Google Play & Apple App Store](https://www.ozbargain.com.au/node/990714)
 - 2026-12-27 · price n/a · [[PC, Epic] Free - UNBEATABLE @ Epic Games](https://www.ozbargain.com.au/node/990699)
 - 2026-12-26 · price n/a · [[PC, Epic] Together After Dark Free @ Epic Games Store](https://www.ozbargain.com.au/node/990679)
@@ -85,9 +88,6 @@ _Last checked: 2026-12-26 23:56 (UTC)_
 - 2026-12-26 · $88.00 · [[Switch 2] Metroid Ravenous $88 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/990665)
 - 2026-12-26 · $12.48 · [[PC, Steam] Sea of Thieves: 2026 Edition $12.48 @ Steam](https://www.ozbargain.com.au/node/990633)
 - 2026-12-26 · $4.50 · [[Switch] New Super Lucky’s Tale $4.50 @ Nintendo eShop](https://www.ozbargain.com.au/node/990561)
-- 2026-12-26 · $42.70 · [[eBay Plus, PS5] Assassin's Creed: Black Flag Resynced $42.70 Delivered @ EB Games eBay](https://www.ozbargain.com.au/node/990526)
-- 2026-12-26 · $59.00 · [[PS5] Marvel's Wolverine $59 ($49 after Newsletter Voucher) + $8 Delivery ($0 with OnePass/ C&C/ in-Store/ $60 Order) @ Target](https://www.ozbargain.com.au/node/990507)
-- 2026-12-26 · price n/a · [Up to 40% off Racing Wheels, Controllers & Sim Gear, 20% off Full-Priced Items with Code @ PXN Gaming AU](https://www.ozbargain.com.au/node/990485)
 
 ### Drinks
 
