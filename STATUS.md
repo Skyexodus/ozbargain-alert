@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-27 11:59 (UTC)_
+_Last checked: 2026-12-27 17:58 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,8 @@ _Last checked: 2026-12-27 11:59 (UTC)_
 
 ### Games
 
+- 2026-12-28 · price n/a · [[PC, Epic] Free - Monument Valley 3 @ Epic Games](https://www.ozbargain.com.au/node/990810)
+- 2026-12-27 · $15.00 · [[PS5] Marvel’s Guardians of the Galaxy $15 + Delivery ($0 C&C/ in-Store/ OnePass/ $60 Order) @ Target](https://www.ozbargain.com.au/node/990798)
 - 2026-12-27 · $28.00 · [Sony PlayStation VR2 Sense Controller Charging Station $28 + Delivery ($0 C&C/In-Store) @ Harvey Norman](https://www.ozbargain.com.au/node/990769)
 - 2026-12-27 · $6.99 · [Portal: Companion Collection (Portal 1 & 2) $6.99 @ Nintendo eShop](https://www.ozbargain.com.au/node/990759)
 - 2026-12-27 · $39.00 · [[Switch] UFO 50 $39 (Physical) + Delivery ($0 C&C) | $27.5 (Digital) @ JB Hifi | Nintendo eShop](https://www.ozbargain.com.au/node/990757)
@@ -86,8 +88,6 @@ _Last checked: 2026-12-27 11:59 (UTC)_
 - 2026-12-27 · price n/a · [[Android, iOS] Free: Dungeon Landlord: Roguelike (Was $5.99) @ Google Play & Apple App Store](https://www.ozbargain.com.au/node/990714)
 - 2026-12-27 · price n/a · [[PC, Epic] Free - UNBEATABLE @ Epic Games](https://www.ozbargain.com.au/node/990699)
 - 2026-12-26 · price n/a · [[PC, Epic] Together After Dark Free @ Epic Games Store](https://www.ozbargain.com.au/node/990679)
-- 2026-12-26 · $10.71 · [[PC, Steam] Dave the Diver $10.71 (65% off) @ GameBillet](https://www.ozbargain.com.au/node/990677)
-- 2026-12-26 · $88.00 · [[Switch 2] Metroid Ravenous $88 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/990665)
 
 ### Drinks
 
@@ -104,6 +104,7 @@ _Last checked: 2026-12-27 11:59 (UTC)_
 
 ### Students
 
+- 2026-12-28 · price n/a · [8% off Ultimate Her, Students, Baby & Mum, Shopping, Active & Wellness, Eats, Beauty & Spa eGift Cards @ Amazon AU](https://www.ozbargain.com.au/node/990801)
 - 2026-12-20 · $100.00 · [10% off Gift Cards: $100 Uber, UberEats / $50 Ultimate Students, Her, Baby & Mum, Beauty & Spa (Max 1 Per Brand) @ Afterpay App](https://www.ozbargain.com.au/node/989713)
 - 2026-11-29 · $138.00 · [[Digital Code] Adobe Creative Cloud Pro Student & Teacher 1 Year Subscription $138 @ Amazon AU](https://www.ozbargain.com.au/node/986344)
 - 2026-11-21 · price n/a · [[NSW] FREE End-Of-Year Pool Party For High School Students (Friday 11/12) @ Victoria Park Pool, Camperdown, SYD](https://www.ozbargain.com.au/node/984637)
@@ -115,6 +116,7 @@ _Last checked: 2026-12-27 11:59 (UTC)_
 
 ### Electricity
 
+- 2026-12-27 · $125.00 · [Up to $200 Digital Visa Gift Cards ($125 Electricity, $75 Gas) for Eligible New AGL Customers @ Finder](https://www.ozbargain.com.au/node/990800)
 - 2026-12-22 · $200.00 · [Switch & Stay 45 Days for Bonus Prepaid Visa eGift Card: Electricity $200, Gas $125, Internet $100 @ Econnex (Excl NT, Ergon Q)](https://www.ozbargain.com.au/node/989941)
 - 2026-12-18 · $120.00 · [Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $120 Broadband, $340 Electricity+Gas @ TopCashback AU](https://www.ozbargain.com.au/node/989512)
 - 2026-12-18 · $220.00 · [Switch with Econnex (Stay Connected 45 Days) for Cashback: $220 Electricity @ TopCashback AU](https://www.ozbargain.com.au/node/989442)
@@ -124,7 +126,6 @@ _Last checked: 2026-12-27 11:59 (UTC)_
 - 2026-11-24 · $250.00 · [Momentum Energy Switch: up to $1,050 eGift Cards ($250 Resi Elec, $200 Resi Gas VIC, $350 SME Elec, $250 SME Gas) @ Econnex](https://www.ozbargain.com.au/node/985207)
 - 2026-11-20 · $1.00 · [Up to 15,000 Bonus Qantas Points with Qantas Red Saver Plan (New Connections) + 2 Points/$1 Paid On Time @ Red Energy](https://www.ozbargain.com.au/node/984423)
 - 2026-11-16 · $4,284.00 · [[VIC, NSW] GreenVolt Pro 24.5kWh Home Battery Installed from $4,284 + Free 8kW Inverter Upgrade @ Green ESS](https://www.ozbargain.com.au/node/983321)
-- 2026-11-14 · $300.00 · [[QLD] Sign up for Electricity and Get $300 Credit after 6 Months @ Sumo](https://www.ozbargain.com.au/node/983052)
 
 ### Wine fridge
 
