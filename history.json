@@ -34,7 +34,47 @@
         "link": "https://www.ozbargain.com.au/node/990036",
         "price": 279.99,
         "date": "2026-12-22",
-        "image": "https://files.ozbargain.com.au/n/36/990036l.jpg?h=9953d372"
+        "image": "https://files.ozbargain.com.au/n/36/990036l.jpg?h=9953d372",
+        "tags": [
+          "Electrical & Electronics",
+          "65inch",
+          "Active Noise Cancelling Earphones",
+          "Apple",
+          "Apple AirPods Pro 3",
+          "Bluetooth Earphones",
+          "Boxing Day",
+          "Cordless",
+          "Cordless Vacuum Cleaner",
+          "Dyson",
+          "Dyson Spot+Scrub Ai",
+          "Dyson V15 Detect Absolute",
+          "Earphones",
+          "Headphones",
+          "Jack Daniel's",
+          "Jack Daniel's Old No.7",
+          "LCD TV",
+          "Liquor",
+          "Mobile Phone",
+          "Projector",
+          "QLED TV",
+          "Robotic Vacuum Cleaner",
+          "Samsung",
+          "Samsung Galaxy S26",
+          "Samsung Galaxy Tab A11 Plus",
+          "Smart TV",
+          "Sony",
+          "Sony WH-CH720N",
+          "Tablet",
+          "TCL",
+          "TCL 65P7LS",
+          "TV",
+          "UHD TV",
+          "Vacuum Cleaner",
+          "Whisky",
+          "XGIMI",
+          "XGIMI MoGo 4",
+          "Android"
+        ]
       },
       {
         "title": "Johnnie Walker Double Black Whisky 700ml $52.82, 2 for $91.89 Delivered @ Dan Murphy's via Uber Eats",
@@ -55,7 +95,13 @@
         "link": "https://www.ozbargain.com.au/node/989454",
         "price": 99.0,
         "date": "2026-12-18",
-        "image": "https://files.ozbargain.com.au/n/54/989454l.jpg?h=82e6a5c2"
+        "image": "https://files.ozbargain.com.au/n/54/989454l.jpg?h=82e6a5c2",
+        "tags": [
+          "Alcohol",
+          "Liquor",
+          "Starward",
+          "Whisky"
+        ]
       },
       {
         "title": "[Back Order] Laphroaig 10 Year Old Islay Single Malt Scotch Whiskey 700ml $79.99 Delivered @ Amazon AU",
@@ -115,21 +161,42 @@
         "link": "https://www.ozbargain.com.au/node/990555",
         "price": 176.28,
         "date": "2026-12-26",
-        "image": "https://files.ozbargain.com.au/n/55/990555l.jpg?h=b47302ed"
+        "image": "https://files.ozbargain.com.au/n/55/990555l.jpg?h=b47302ed",
+        "tags": [
+          "Computing",
+          "4TB",
+          "Boxing Day",
+          "Computer Component",
+          "Hard Drive",
+          "WD Red Plus",
+          "Western Digital"
+        ]
       },
       {
         "title": "Ugreen DXP2800 GT 2-Bay NAS $639 Delivered/C&C @ Scorptec",
         "link": "https://www.ozbargain.com.au/node/990203",
         "price": 639.0,
         "date": "2026-12-24",
-        "image": "https://files.ozbargain.com.au/n/03/990203l.jpg?h=157c196e"
+        "image": "https://files.ozbargain.com.au/n/03/990203l.jpg?h=157c196e",
+        "tags": [
+          "Computing",
+          "NAS",
+          "UGREEN",
+          "UGREEN DXP2800 GT"
+        ]
       },
       {
         "title": "20-50% off Unraid Licences: Starter US$39.20, Unleashed US$81.25, Starter to Unleashed Upgrade US$48.30 @ Unraid",
         "link": "https://www.ozbargain.com.au/node/985549",
         "price": 39.2,
         "date": "2026-11-26",
-        "image": "https://files.ozbargain.com.au/n/49/985549l.jpg?h=e33837f5"
+        "image": "https://files.ozbargain.com.au/n/49/985549l.jpg?h=e33837f5",
+        "tags": [
+          "Computing",
+          "NAS",
+          "Software",
+          "Unraid"
+        ]
       },
       {
         "title": "TerraMaster F2-425 2-Bay NAS Intel X86 QuadCore CPU, 4GB RAM, $399.98 (RRP $499.99) Delivered @ TerraMaster Amazon AU",
@@ -143,53 +210,122 @@
         "link": "https://www.ozbargain.com.au/node/980320",
         "price": 1360.0,
         "date": "2026-10-25",
-        "image": "https://files.ozbargain.com.au/n/20/980320l.jpg?h=34e3f1f2"
+        "image": "https://files.ozbargain.com.au/n/20/980320l.jpg?h=34e3f1f2",
+        "tags": [
+          "Computing",
+          "NAS",
+          "Synology",
+          "Synology DS1525neo+"
+        ]
       },
       {
         "title": "[Prime] WD Red Plus 4TB 3.5\" SATA III NAS Hard Drive $277.63 ($252.39 with Targeted Promo) Delivered @ Amazon JP via AU",
         "link": "https://www.ozbargain.com.au/node/979191",
         "price": 277.63,
         "date": "2026-10-16",
-        "image": "https://files.ozbargain.com.au/n/91/979191l.jpg?h=fe487fa4"
+        "image": "https://files.ozbargain.com.au/n/91/979191l.jpg?h=fe487fa4",
+        "tags": [
+          "Computing",
+          "4TB",
+          "Computer Component",
+          "Hard Drive",
+          "WD Red Plus",
+          "Western Digital"
+        ]
       },
       {
         "title": "Unifi & NAS Specials under $1,000: UCG-Max $408, U7 Pro XGS $534, Synology DS225+ $598 + Shipping @ Atomic Networks",
         "link": "https://www.ozbargain.com.au/node/979030",
         "price": 1000.0,
         "date": "2026-10-15",
-        "image": "https://files.ozbargain.com.au/n/30/979030l.jpg?h=b26bfc10"
+        "image": "https://files.ozbargain.com.au/n/30/979030l.jpg?h=b26bfc10",
+        "tags": [
+          "Computing",
+          "Computer Component",
+          "Hard Drive",
+          "Mesh Network",
+          "NAS",
+          "Router",
+          "Synology",
+          "Synology DS225+",
+          "Ubiquiti",
+          "Ubiquiti UCG-Max",
+          "Ubiquiti Unifi U6-MESH",
+          "Ubiquiti Unifi U7 Pro XGS",
+          "WD Red Pro",
+          "Western Digital",
+          "Wi-Fi",
+          "Wi-Fi 7",
+          "Wireless Access Point"
+        ]
       },
       {
         "title": "Western Digital WD Red Plus 4TB 3.5\" NAS HDD SATA III NAS Hard Drive $164.78 Delivered @ Amazon US via AU",
         "link": "https://www.ozbargain.com.au/node/977933",
         "price": 164.78,
         "date": "2026-10-06",
-        "image": "https://files.ozbargain.com.au/n/33/977933l.jpg?h=b47302ed"
+        "image": "https://files.ozbargain.com.au/n/33/977933l.jpg?h=b47302ed",
+        "tags": [
+          "Computing",
+          "4TB",
+          "Computer Component",
+          "Hard Drive",
+          "WD Red Plus",
+          "Western Digital"
+        ]
       },
       {
         "title": "TERRAMASTER F8 SSD Plus NAS - 8Bay All SSD NAS Storage Core i3 8… $1,124.99 (RRP $1,499.99) Delivered @ Amazon AU",
         "link": "https://www.ozbargain.com.au/node/977702",
         "price": 1124.99,
         "date": "2026-10-04",
-        "image": "https://files.ozbargain.com.au/n/02/977702l.jpg?h=d6e81f6f"
+        "image": "https://files.ozbargain.com.au/n/02/977702l.jpg?h=d6e81f6f",
+        "tags": [
+          "Computing",
+          "NAS",
+          "Prime Big Deal Days",
+          "TerraMaster",
+          "TerraMaster F8 SSD Plus"
+        ]
       },
       {
         "title": "[Prime] Terramaster F4-425 Plus NAS Storage $824.99 Delivered (RRP $1,099.99) Delivered @ TerraMaster via Amazon AU",
         "link": "https://www.ozbargain.com.au/node/977105",
         "price": 824.99,
-        "date": "2026-09-30"
+        "date": "2026-09-30",
+        "tags": [
+          "Computing",
+          "NAS",
+          "Prime Big Deal Days",
+          "TerraMaster",
+          "TerraMaster F4-425 Plus"
+        ]
       },
       {
         "title": "[Prime] TerraMaster F4-425 4-Bay NAS (Intel N5095, 4GB RAM, 2.5G LAN) $547.49 ($527.49 with Zip) Shipped @ TerraMaster Amazon AU",
         "link": "https://www.ozbargain.com.au/node/977155",
         "price": 547.49,
-        "date": "2026-09-30"
+        "date": "2026-09-30",
+        "tags": [
+          "Computing",
+          "NAS",
+          "Prime Big Deal Days",
+          "TerraMaster",
+          "TerraMaster F4-425"
+        ]
       },
       {
         "title": "[Prime] UGREEN DXP4800 Pro 4-Bay NAS $1,019.99 Delivered @ UGREEN GROUP LIMITED AU Amazon AU",
         "link": "https://www.ozbargain.com.au/node/976805",
         "price": 1019.99,
-        "date": "2026-09-29"
+        "date": "2026-09-29",
+        "tags": [
+          "Computing",
+          "NAS",
+          "Prime Big Deal Days",
+          "UGREEN",
+          "UGREEN DXP4800 Pro"
+        ]
       },
       {
         "title": "Terramaster F4 4 Bay SSD NAS Storage $587.99 (RRP $839.99) Delivered @ TerraMaster via Amazon AU",
@@ -218,14 +354,31 @@
         "link": "https://www.ozbargain.com.au/node/990555",
         "price": 176.28,
         "date": "2026-12-26",
-        "image": "https://files.ozbargain.com.au/n/55/990555l.jpg?h=b47302ed"
+        "image": "https://files.ozbargain.com.au/n/55/990555l.jpg?h=b47302ed",
+        "tags": [
+          "Computing",
+          "4TB",
+          "Boxing Day",
+          "Computer Component",
+          "Hard Drive",
+          "WD Red Plus",
+          "Western Digital"
+        ]
       },
       {
         "title": "Seagate Exos X24 20TB 3.5\" Enterprise SATA HDD $1,264 + Delivery ($0 WA C&C) @ PLE",
         "link": "https://www.ozbargain.com.au/node/989294",
         "price": 1264.0,
         "date": "2026-12-17",
-        "image": "https://files.ozbargain.com.au/n/94/989294l.jpg?h=95c9fcea"
+        "image": "https://files.ozbargain.com.au/n/94/989294l.jpg?h=95c9fcea",
+        "tags": [
+          "Computing",
+          "20TB",
+          "Computer Component",
+          "Hard Drive",
+          "Seagate",
+          "Seagate EXOS"
+        ]
       },
       {
         "title": "HP OMEN 45L Gaming PC: Intel Core Ultra 7 265K CPU, RTX 5080 16GB GPU, 32GB RAM, 2TB SSD, 2TB HDD $4399 Delivered @ HP eBay",
@@ -239,7 +392,16 @@
         "link": "https://www.ozbargain.com.au/node/987811",
         "price": 849.0,
         "date": "2026-12-07",
-        "image": "https://files.ozbargain.com.au/n/11/987811l.jpg?h=f97176a7"
+        "image": "https://files.ozbargain.com.au/n/11/987811l.jpg?h=f97176a7",
+        "tags": [
+          "Computing",
+          "20TB",
+          "Computer Component",
+          "Hard Drive",
+          "SATA 3",
+          "Seagate",
+          "Seagate Barracuda"
+        ]
       },
       {
         "title": "Seagate STNP16000400 16TB Expansion Desktop Hard Drive MicroB to USB-C $699.15 Delivered @ Amazon DE via AU",
@@ -295,28 +457,71 @@
         "link": "https://www.ozbargain.com.au/node/979328",
         "price": 439.25,
         "date": "2026-10-17",
-        "image": "https://files.ozbargain.com.au/n/28/979328l.jpg?h=51f85698"
+        "image": "https://files.ozbargain.com.au/n/28/979328l.jpg?h=51f85698",
+        "tags": [
+          "Computing",
+          "8TB",
+          "Computer Component",
+          "Hard Drive",
+          "WD Red Plus",
+          "Western Digital"
+        ]
       },
       {
         "title": "[Prime] WD Red Plus 4TB 3.5\" SATA III NAS Hard Drive $277.63 ($252.39 with Targeted Promo) Delivered @ Amazon JP via AU",
         "link": "https://www.ozbargain.com.au/node/979191",
         "price": 277.63,
         "date": "2026-10-16",
-        "image": "https://files.ozbargain.com.au/n/91/979191l.jpg?h=fe487fa4"
+        "image": "https://files.ozbargain.com.au/n/91/979191l.jpg?h=fe487fa4",
+        "tags": [
+          "Computing",
+          "4TB",
+          "Computer Component",
+          "Hard Drive",
+          "WD Red Plus",
+          "Western Digital"
+        ]
       },
       {
         "title": "Unifi & NAS Specials under $1,000: UCG-Max $408, U7 Pro XGS $534, Synology DS225+ $598 + Shipping @ Atomic Networks",
         "link": "https://www.ozbargain.com.au/node/979030",
         "price": 1000.0,
         "date": "2026-10-15",
-        "image": "https://files.ozbargain.com.au/n/30/979030l.jpg?h=b26bfc10"
+        "image": "https://files.ozbargain.com.au/n/30/979030l.jpg?h=b26bfc10",
+        "tags": [
+          "Computing",
+          "Computer Component",
+          "Hard Drive",
+          "Mesh Network",
+          "NAS",
+          "Router",
+          "Synology",
+          "Synology DS225+",
+          "Ubiquiti",
+          "Ubiquiti UCG-Max",
+          "Ubiquiti Unifi U6-MESH",
+          "Ubiquiti Unifi U7 Pro XGS",
+          "WD Red Pro",
+          "Western Digital",
+          "Wi-Fi",
+          "Wi-Fi 7",
+          "Wireless Access Point"
+        ]
       },
       {
         "title": "WD Red Plus 8TB Internal Hard Drive $454.40 Delivered @ Amazon JP via AU",
         "link": "https://www.ozbargain.com.au/node/978741",
         "price": 454.4,
         "date": "2026-10-13",
-        "image": "https://files.ozbargain.com.au/n/41/978741l.jpg?h=51f85698"
+        "image": "https://files.ozbargain.com.au/n/41/978741l.jpg?h=51f85698",
+        "tags": [
+          "Computing",
+          "8TB",
+          "Computer Component",
+          "Hard Drive",
+          "WD Red Plus",
+          "Western Digital"
+        ]
       }
     ]
   },
@@ -327,21 +532,43 @@
         "link": "https://www.ozbargain.com.au/node/990823",
         "price": 430.5,
         "date": "2026-12-28",
-        "image": "https://files.ozbargain.com.au/n/23/990823l.jpg?h=cf5fb8cf"
+        "image": "https://files.ozbargain.com.au/n/23/990823l.jpg?h=cf5fb8cf",
+        "tags": [
+          "Computing",
+          "2TB",
+          "Computer Component",
+          "Crucial",
+          "Crucial T705",
+          "M.2 PCIe NVMe",
+          "SSD"
+        ]
       },
       {
         "title": "CORSAIR MP700 PRO SE 4TB M.2 PCIe Gen5 x4 NVMe 2.0 SSD $817.99 Delivered @ Amazon UK via AU",
         "link": "https://www.ozbargain.com.au/node/990745",
         "price": 817.99,
         "date": "2026-12-27",
-        "image": "https://files.ozbargain.com.au/n/45/990745l.jpg?h=b444db91"
+        "image": "https://files.ozbargain.com.au/n/45/990745l.jpg?h=b444db91",
+        "tags": [
+          "Computing",
+          "Boxing Day",
+          "Computer Component",
+          "Corsair",
+          "SSD"
+        ]
       },
       {
         "title": "Acer Predator GM9 M.2 Gen5 SSD 1TB, up to 14000 MB/s $296.65 (RRP $349) Delivered @ Red Flame Tech Amazon",
         "link": "https://www.ozbargain.com.au/node/990740",
         "price": 296.65,
         "date": "2026-12-27",
-        "image": "https://files.ozbargain.com.au/n/40/990740l.jpg?h=9a1cd474"
+        "image": "https://files.ozbargain.com.au/n/40/990740l.jpg?h=9a1cd474",
+        "tags": [
+          "Computing",
+          "Boxing Day",
+          "Computer Component",
+          "SSD"
+        ]
       },
       {
         "title": "MSI Modern 14S AI+, Core Ultra 7 355 Processor, DDR5 16GB RAM, 512GB SSD Laptop G3MG-028AU $1,141.36 C&C or Delivered @ Bing Lee",
@@ -369,21 +596,62 @@
         "link": "https://www.ozbargain.com.au/node/990449",
         "price": 79.0,
         "date": "2026-12-25",
-        "image": "https://files.ozbargain.com.au/n/49/990449l.jpg?h=d06a1860"
+        "image": "https://files.ozbargain.com.au/n/49/990449l.jpg?h=d06a1860",
+        "tags": [
+          "Computing",
+          "27inch",
+          "500GB",
+          "Biwin",
+          "Biwin M350",
+          "Biwin NV3500",
+          "Boxing Day",
+          "Computer Component",
+          "Computer Peripheral",
+          "Gaming Monitor",
+          "M.2 PCIe NVMe",
+          "OLED Monitor",
+          "Samsung",
+          "Samsung LS27FG502SEXXY",
+          "SSD"
+        ]
       },
       {
         "title": "Lexar NQ7A1 2TB M.2 2280 NVMe PCIe 4.0 SSD $329 Delivered/C&C @ Scorptec",
         "link": "https://www.ozbargain.com.au/node/990317",
         "price": 329.0,
         "date": "2026-12-24",
-        "image": "https://files.ozbargain.com.au/n/17/990317l.jpg?h=5c5fc82a"
+        "image": "https://files.ozbargain.com.au/n/17/990317l.jpg?h=5c5fc82a",
+        "tags": [
+          "Computing",
+          "2TB",
+          "Computer Component",
+          "Lexar",
+          "Lexar NQ7A1",
+          "M.2 PCIe NVMe",
+          "SSD"
+        ]
       },
       {
         "title": "$100 off Minimum $500 Spend at Samsung & 4 Bonus Yello Points Per $1 Spend @ CommBank Yello (App Required)",
         "link": "https://www.ozbargain.com.au/node/990316",
         "price": 500.0,
         "date": "2026-12-24",
-        "image": "https://files.ozbargain.com.au/n/16/990316l.jpg?h=62884849"
+        "image": "https://files.ozbargain.com.au/n/16/990316l.jpg?h=62884849",
+        "tags": [
+          "Electrical & Electronics",
+          "CommBank Yello",
+          "Computer Component",
+          "Earphones",
+          "Home Appliance",
+          "Mobile Phone",
+          "Monitor",
+          "Reward Points",
+          "Samsung",
+          "Smartwatch",
+          "SSD",
+          "Tablet",
+          "TV"
+        ]
       },
       {
         "title": "SanDisk E30 Portable SSD 2TB $229.30 Delivered @ Amazon Germany via AU",
@@ -397,7 +665,20 @@
         "link": "https://www.ozbargain.com.au/node/989988",
         "price": 669.0,
         "date": "2026-12-22",
-        "image": "https://files.ozbargain.com.au/n/88/989988l.jpg?h=fa9f439f"
+        "image": "https://files.ozbargain.com.au/n/88/989988l.jpg?h=fa9f439f",
+        "tags": [
+          "Computing",
+          "4TB",
+          "Boxing Day",
+          "Case Fan",
+          "Computer Component",
+          "Deepcool",
+          "Deepcool FC120",
+          "KLEVV",
+          "KLEVV CRAS C910",
+          "M.2 PCIe NVMe",
+          "SSD"
+        ]
       },
       {
         "title": "Gaming PC: AMD 9600X, Asus RTX 5060 Ti 16GB, B650M, 32GB RAM, 1TB SSD $2543 | RX 9060XT 16GB $2127 + Del ($0 NSW C&C) @ UMKLOGIX",
@@ -436,35 +717,77 @@
         "link": "https://www.ozbargain.com.au/node/990187",
         "price": 79.99,
         "date": "2026-12-24",
-        "image": "https://files.ozbargain.com.au/n/87/990187l.jpg?h=60f958c7"
+        "image": "https://files.ozbargain.com.au/n/87/990187l.jpg?h=60f958c7",
+        "tags": [
+          "Internet",
+          "Amazon",
+          "Broadband",
+          "eero 7",
+          "FTTP",
+          "HFC",
+          "Mesh Network",
+          "nbn",
+          "Wi-Fi",
+          "Wi-Fi 7",
+          "Wireless Router"
+        ]
       },
       {
         "title": "nbn FTTP or HFC 500/50 $69/Month, 750/50 $89/Month, 1000/100 $99/Month for 6 Months (New Customers) @ Telstra",
         "link": "https://www.ozbargain.com.au/node/990059",
         "price": 69.0,
         "date": "2026-12-22",
-        "image": "https://files.ozbargain.com.au/n/59/990059l.jpg?h=96e0071a"
+        "image": "https://files.ozbargain.com.au/n/59/990059l.jpg?h=96e0071a",
+        "tags": [
+          "Internet",
+          "Broadband",
+          "FTTP",
+          "HFC",
+          "nbn"
+        ]
       },
       {
         "title": "nbn 100/20 or 500/50 $68.90/Month for 12 Months (New Customers, $85.90/Month Ongoing) @ Kogan Internet",
         "link": "https://www.ozbargain.com.au/node/989752",
         "price": 68.9,
         "date": "2026-12-20",
-        "image": "https://files.ozbargain.com.au/n/52/989752l.jpg?h=93de3855"
+        "image": "https://files.ozbargain.com.au/n/52/989752l.jpg?h=93de3855",
+        "tags": [
+          "Internet",
+          "Boxing Day",
+          "Broadband",
+          "nbn"
+        ]
       },
       {
         "title": "Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $120 Broadband, $340 Electricity+Gas @ TopCashback AU",
         "link": "https://www.ozbargain.com.au/node/989512",
         "price": 120.0,
         "date": "2026-12-18",
-        "image": "https://files.ozbargain.com.au/n/12/989512l.jpg?h=e1ea34a2"
+        "image": "https://files.ozbargain.com.au/n/12/989512l.jpg?h=e1ea34a2",
+        "tags": [
+          "Internet",
+          "Broadband",
+          "Comparison Service",
+          "Electricity",
+          "Energy Supply",
+          "Gas Supply",
+          "nbn"
+        ]
       },
       {
         "title": "nbn FTTP/HFC 500/50 $79.99/M for 24-M, 50% off for 2-Months, 750/50 Until 31/1 (Existing Exetel & Superloop Customers) @ Arctel",
         "link": "https://www.ozbargain.com.au/node/989396",
         "price": 79.99,
         "date": "2026-12-17",
-        "image": "https://files.ozbargain.com.au/n/96/989396l.jpg?h=2be5dfd1"
+        "image": "https://files.ozbargain.com.au/n/96/989396l.jpg?h=2be5dfd1",
+        "tags": [
+          "Internet",
+          "Broadband",
+          "FTTP",
+          "HFC",
+          "nbn"
+        ]
       },
       {
         "title": "Further Discount on 12 Month NBN Plans in December (e.g. Up to $25.81 off 25/10 $51.99 Plan for 1 Month) @ ARCTEL",
@@ -478,7 +801,17 @@
         "link": "https://www.ozbargain.com.au/node/988564",
         "price": 200.0,
         "date": "2026-12-12",
-        "image": "https://files.ozbargain.com.au/n/64/988564l.jpg?h=e1ea34a2"
+        "image": "https://files.ozbargain.com.au/n/64/988564l.jpg?h=e1ea34a2",
+        "tags": [
+          "Home & Garden",
+          "Broadband",
+          "Cashback",
+          "Comparison Service",
+          "Electricity",
+          "Energy Supply",
+          "Gas Supply",
+          "nbn"
+        ]
       },
       {
         "title": "nbn 25/10 $40/M, 500/50 $60/M, 750/50 $70/M, 1000/100 $80/M for 4-Months, eero 7 $0 After 18-Months (New Customers) @ Arctel",
@@ -566,7 +899,15 @@
         "link": "https://www.ozbargain.com.au/node/990810",
         "price": null,
         "date": "2026-12-28",
-        "image": "https://files.ozbargain.com.au/n/10/990810l.jpg?h=323fb7b5"
+        "image": "https://files.ozbargain.com.au/n/10/990810l.jpg?h=323fb7b5",
+        "tags": [
+          "Gaming",
+          "Epic Store Game",
+          "Monument Valley 3",
+          "PC Game",
+          "Ustwo Games",
+          "Video Game"
+        ]
       },
       {
         "title": "[PS5] Marvel’s Guardians of the Galaxy $15 + Delivery ($0 C&C/ in-Store/ OnePass/ $60 Order) @ Target",
@@ -587,7 +928,13 @@
         "link": "https://www.ozbargain.com.au/node/990759",
         "price": 6.99,
         "date": "2026-12-27",
-        "image": "https://files.ozbargain.com.au/n/59/990759l.jpg?h=bfd3cac5"
+        "image": "https://files.ozbargain.com.au/n/59/990759l.jpg?h=bfd3cac5",
+        "tags": [
+          "Gaming",
+          "Switch 2 Game",
+          "Switch Game",
+          "Video Game"
+        ]
       },
       {
         "title": "[Switch] UFO 50 $39 (Physical) + Delivery ($0 C&C) | $27.5 (Digital) @ JB Hifi | Nintendo eShop",
@@ -601,35 +948,72 @@
         "link": "https://www.ozbargain.com.au/node/990749",
         "price": 3.75,
         "date": "2026-12-27",
-        "image": "https://files.ozbargain.com.au/n/49/990749l.jpg?h=3579cbbf"
+        "image": "https://files.ozbargain.com.au/n/49/990749l.jpg?h=3579cbbf",
+        "tags": [
+          "Gaming",
+          "Blasphemous",
+          "Switch Game",
+          "Team17",
+          "Video Game"
+        ]
       },
       {
         "title": "[PC, Steam] Wingspan $2.99 @ Steam",
         "link": "https://www.ozbargain.com.au/node/990736",
         "price": 2.99,
         "date": "2026-12-27",
-        "image": "https://files.ozbargain.com.au/n/36/990736l.jpg?h=2b9ae873"
+        "image": "https://files.ozbargain.com.au/n/36/990736l.jpg?h=2b9ae873",
+        "tags": [
+          "Gaming",
+          "Monster Couch",
+          "PC Game",
+          "Steam Game",
+          "Video Game",
+          "Wingspan (Video Game)"
+        ]
       },
       {
         "title": "[Android, iOS] Free: Dungeon Landlord: Roguelike (Was $5.99) @ Google Play & Apple App Store",
         "link": "https://www.ozbargain.com.au/node/990714",
         "price": null,
         "date": "2026-12-27",
-        "image": "https://files.ozbargain.com.au/n/14/990714l.jpg?h=d86f8fe7"
+        "image": "https://files.ozbargain.com.au/n/14/990714l.jpg?h=d86f8fe7",
+        "tags": [
+          "Gaming",
+          "Android App",
+          "Android Game",
+          "iOS App",
+          "iOS Game"
+        ]
       },
       {
         "title": "[PC, Epic] Free - UNBEATABLE @ Epic Games",
         "link": "https://www.ozbargain.com.au/node/990699",
         "price": null,
         "date": "2026-12-27",
-        "image": "https://files.ozbargain.com.au/n/99/990699l.jpg?h=98e66834"
+        "image": "https://files.ozbargain.com.au/n/99/990699l.jpg?h=98e66834",
+        "tags": [
+          "Gaming",
+          "Epic Store Game",
+          "PC Game",
+          "Video Game"
+        ]
       },
       {
         "title": "[PC, Epic] Together After Dark Free @ Epic Games Store",
         "link": "https://www.ozbargain.com.au/node/990679",
         "price": null,
         "date": "2026-12-26",
-        "image": "https://files.ozbargain.com.au/n/79/990679l.jpg?h=8d04af74"
+        "image": "https://files.ozbargain.com.au/n/79/990679l.jpg?h=8d04af74",
+        "tags": [
+          "Gaming",
+          "ALMNHALI",
+          "Boxing Day",
+          "Epic Store Game",
+          "PC Game",
+          "Together after Dark",
+          "Video Game"
+        ]
       },
       {
         "title": "[PC, Steam] Dave the Diver $10.71 (65% off) @ GameBillet",
@@ -643,7 +1027,15 @@
         "link": "https://www.ozbargain.com.au/node/990665",
         "price": 88.0,
         "date": "2026-12-26",
-        "image": "https://files.ozbargain.com.au/n/65/990665l.jpg?h=6b204079"
+        "image": "https://files.ozbargain.com.au/n/65/990665l.jpg?h=6b204079",
+        "tags": [
+          "Gaming",
+          "Metroid Ravenous",
+          "Nintendo",
+          "Physical Media (Video Game)",
+          "Switch 2 Game",
+          "Video Game"
+        ]
       }
     ]
   },
@@ -654,42 +1046,184 @@
         "link": "https://www.ozbargain.com.au/node/989717",
         "price": 11.3,
         "date": "2026-12-20",
-        "image": "https://files.ozbargain.com.au/n/17/989717l.jpg?h=bd074ed1"
+        "image": "https://files.ozbargain.com.au/n/17/989717l.jpg?h=bd074ed1",
+        "tags": [
+          "Dining & Takeaway",
+          "NAB Goodies",
+          "Popcorn",
+          "Soft Drink"
+        ]
       },
       {
         "title": "Free Reg Chips & 375ml Drink with $10 Spend @ Oporto (App and Account Required)",
         "link": "https://www.ozbargain.com.au/node/989351",
         "price": 10.0,
         "date": "2026-12-17",
-        "image": "https://files.ozbargain.com.au/n/51/989351l.jpg?h=3aa47b91"
+        "image": "https://files.ozbargain.com.au/n/51/989351l.jpg?h=3aa47b91",
+        "tags": [
+          "Dining & Takeaway",
+          "Fast Food",
+          "French Fries",
+          "Soft Drink"
+        ]
       },
       {
         "title": "[NSW, ACT] 1/2 Price: Wagyu Porterhouse $39.99/kg, Kettle Chips $2.99, Arnott's Shapes $1.99, Cold Power 2L $11.99 @ Supabarn",
         "link": "https://www.ozbargain.com.au/node/989214",
         "price": 39.99,
         "date": "2026-12-16",
-        "image": "https://files.ozbargain.com.au/n/14/989214l.jpg?h=078def98"
+        "image": "https://files.ozbargain.com.au/n/14/989214l.jpg?h=078def98",
+        "tags": [
+          "Groceries",
+          "Alkaline Battery",
+          "Arnott's",
+          "Arnott's Shapes",
+          "Asahi Beverages",
+          "Battery",
+          "Beef",
+          "Biscuit",
+          "Bulla",
+          "Bulla Creamy Classics",
+          "Bundaberg Brewed Drinks",
+          "Bundaberg Spiced Ginger Beer",
+          "Cadbury",
+          "Cadbury Favourites",
+          "Chips",
+          "Chocolate",
+          "Cold Power",
+          "Cold Power Advanced Clean",
+          "Confectionery",
+          "Connoisseur",
+          "Connoisseur Gourmet Ice Cream",
+          "Energizer",
+          "Energizer Max",
+          "Ginger Beer",
+          "Ice Cream",
+          "Kettle Chips",
+          "Laundry Detergent",
+          "Meat",
+          "Paper Towel",
+          "Porterhouse",
+          "Potato Chips",
+          "Quilton",
+          "Quilton Absorba 4-Ply Towels",
+          "Quilton Toilet Tissues",
+          "Snack Brands Australia",
+          "Soft Drink",
+          "SOLO",
+          "Steak",
+          "Sunkist",
+          "Sunkist Growers",
+          "Toilet Paper",
+          "Wagyu Beef"
+        ]
       },
       {
         "title": "½ Price: Arnott’s Shapes Crackers 160-190g $2.00 @ Woolworths + 87 More",
         "link": "https://www.ozbargain.com.au/node/989190",
         "price": 2.0,
         "date": "2026-12-16",
-        "image": "https://files.ozbargain.com.au/n/90/989190l.jpg?h=08a3bb50"
+        "image": "https://files.ozbargain.com.au/n/90/989190l.jpg?h=08a3bb50",
+        "tags": [
+          "Groceries",
+          "Arnott's",
+          "Arnott's Shapes",
+          "Asahi Beverages",
+          "Biozet Attack",
+          "Biscuit",
+          "Cadbury",
+          "Cadbury Favourites",
+          "Chocolate",
+          "Coca-Cola",
+          "Coca-Cola Classic",
+          "Confectionery",
+          "Deodorant",
+          "Dynamo",
+          "Dynamo Professional",
+          "Dynamo Professional Laundry Capsules",
+          "Fanta",
+          "Hair Care",
+          "Kao",
+          "Laundry Detergent",
+          "Lynx",
+          "Lynx Body Spray",
+          "McVitie's",
+          "McVitie's Digestives",
+          "Pepsi",
+          "PepsiCo",
+          "Quilton",
+          "Quilton Toilet Tissues",
+          "Shampoo",
+          "Soft Drink",
+          "SOLO",
+          "Sukin",
+          "Sukin Natural Balance Shampoo",
+          "Toilet Paper"
+        ]
       },
       {
         "title": "½ Price: Cobram Estate Ultra-Premium Olive Oil 500mL $15.00 at Coles + 82 More",
         "link": "https://www.ozbargain.com.au/node/988877",
         "price": 15.0,
         "date": "2026-12-14",
-        "image": null
+        "image": null,
+        "tags": [
+          "Groceries",
+          "Arnott's",
+          "Arnott's Shapes",
+          "Asahi Beverages",
+          "Baking Paper",
+          "Biscuit",
+          "Cadbury",
+          "Cadbury Favourites",
+          "Chocolate",
+          "Cobram Estate",
+          "Cobram Estate Ultra Premium",
+          "Coca-Cola",
+          "Coca-Cola Classic",
+          "Condiments",
+          "Confectionery",
+          "Corn Chips",
+          "Cussons",
+          "Dishwashing Detergent",
+          "Dishwashing Tablets",
+          "Doritos",
+          "Fairy",
+          "Fairy Platinum Dishwasher Capsules",
+          "Heinz",
+          "Heinz Seriously Good",
+          "Jasmine Rice",
+          "Kleenex",
+          "Morning Fresh Dishwashing Liquid",
+          "Multix",
+          "Multix Bake",
+          "Olive Oil",
+          "Paper Towel",
+          "Powerade",
+          "Rice",
+          "Smith's",
+          "Soft Drink",
+          "SOLO",
+          "Sports Drink",
+          "SunRice",
+          "SunRice Jasmine Rice",
+          "Viva Paper Towel"
+        ]
       },
       {
         "title": "[Prime, DashPass] 40% off One Quarter Chicken Combo + Service Fee @ Red Rooster via DoorDash",
         "link": "https://www.ozbargain.com.au/node/988869",
         "price": null,
         "date": "2026-12-14",
-        "image": "https://files.ozbargain.com.au/n/69/988869l.jpg?h=b89d515e"
+        "image": "https://files.ozbargain.com.au/n/69/988869l.jpg?h=b89d515e",
+        "tags": [
+          "Dining & Takeaway",
+          "Fast Food",
+          "Food Delivery",
+          "French Fries",
+          "Roast Chicken",
+          "Soft Drink"
+        ]
       },
       {
         "title": "Aldi Brand 1.25L Soft Drinks $0.99 (Cola, Lemonade, Lemon, Orange, Soda Water, Tonic Water) @ ALDI",
@@ -703,7 +1237,50 @@
         "link": "https://www.ozbargain.com.au/node/987799",
         "price": 8.75,
         "date": "2026-12-07",
-        "image": "https://files.ozbargain.com.au/n/99/987799l.jpg?h=ff1e5410"
+        "image": "https://files.ozbargain.com.au/n/99/987799l.jpg?h=ff1e5410",
+        "tags": [
+          "Groceries",
+          "Arnott's",
+          "BabyLove",
+          "BabyLove Nappy Pants",
+          "Biscuit",
+          "Chips",
+          "Coca-Cola",
+          "Coca-Cola Classic",
+          "Coffee",
+          "Colgate",
+          "Colgate Plax",
+          "Cussons",
+          "Dishwashing Detergent",
+          "Dishwashing Tablets",
+          "Energy Drink",
+          "Fanta",
+          "Finish",
+          "Finish Ultimate Plus",
+          "Gatorade",
+          "Golden Gaytime",
+          "Ice Cream",
+          "Instant Coffee",
+          "Kellogg's",
+          "Monster Energy",
+          "Morning Fresh Dishwashing Liquid",
+          "Mouthwash",
+          "Nappies",
+          "Nappy Pants",
+          "Nescafé",
+          "Nescafe Blend 43",
+          "Potato Chips",
+          "Pringles",
+          "Red Rock Deli",
+          "Red Rock Deli Chips",
+          "Soft Drink",
+          "Streets",
+          "Streets Magnum",
+          "Tim Tam Deluxe",
+          "Toilet Cleaner",
+          "White King",
+          "White King Toilet Gel"
+        ]
       },
       {
         "title": "½ Price: Cobram Estate Extra Virgin Olive Oil 750mL $12.50 at Coles + 197 More @ Coles and Woolworths",
@@ -762,25 +1339,37 @@
         "title": "TurtleWax Hybrid Solutions Ceramic Spray Coating Wax 473ml $31.84 Delivered @ Sparesbox via Amazon AU",
         "link": "https://www.ozbargain.com.au/node/951900",
         "price": 31.84,
-        "date": "2026-03-16"
+        "date": "2026-03-16",
+        "tags": [
+          "Automotive"
+        ]
       },
       {
         "title": "Turtle Wax Hybrid Solutions Ceramic Spray Coating Wax 500ml $34.79 + Delivery ($0 with Prime/ $59 Spend) @ Amazon AU",
         "link": "https://www.ozbargain.com.au/node/941946",
         "price": 34.79,
-        "date": "2025-12-26"
+        "date": "2025-12-26",
+        "tags": [
+          "Automotive"
+        ]
       },
       {
         "title": "[Prime] Turtle Wax Hybrid Solutions Ceramic Spray Coating Wax 500ml $24.81 Delivered @ Amazon UK via AU",
         "link": "https://www.ozbargain.com.au/node/915058",
         "price": 24.81,
-        "date": "2025-07-11"
+        "date": "2025-07-11",
+        "tags": [
+          "Automotive"
+        ]
       },
       {
         "title": "Turtle Wax Hybrid Solutions Ceramic Spray Coating Wax 473ml $24.97 + Delivery ($0 with Prime/ $59 Spend) @ Amazon US via AU",
         "link": "https://www.ozbargain.com.au/node/887923",
         "price": 24.97,
-        "date": "2025-01-07"
+        "date": "2025-01-07",
+        "tags": [
+          "Automotive"
+        ]
       },
       {
         "title": "Turtle Wax Hybrid Solutions Ceramic Spray Coating Wax 473ml $24.75 + Delivery ($0 with Prime/ $59 Spend) @ Amazon AU",
@@ -882,7 +1471,10 @@
         "title": "adidas Men's Ultraboost 5 Running Shoes - White / Glory Grey / Lucid Pink $125 + Delivery ($0 with OnePass) @ Catch",
         "link": "https://www.ozbargain.com.au/node/892503",
         "price": 125.0,
-        "date": "2025-02-07"
+        "date": "2025-02-07",
+        "tags": [
+          "Sports & Outdoors"
+        ]
       }
     ]
   },
@@ -893,49 +1485,110 @@
         "link": "https://www.ozbargain.com.au/node/990800",
         "price": 125.0,
         "date": "2026-12-27",
-        "image": "https://files.ozbargain.com.au/n/00/990800l.jpg?h=4770e78a"
+        "image": "https://files.ozbargain.com.au/n/00/990800l.jpg?h=4770e78a",
+        "tags": [
+          "Other",
+          "Electricity",
+          "Gas",
+          "Gift Card"
+        ]
       },
       {
         "title": "Switch & Stay 45 Days for Bonus Prepaid Visa eGift Card: Electricity $200, Gas $125, Internet $100 @ Econnex (Excl NT, Ergon Q)",
         "link": "https://www.ozbargain.com.au/node/989941",
         "price": 200.0,
         "date": "2026-12-22",
-        "image": null
+        "image": null,
+        "tags": [
+          "Home & Garden",
+          "Broadband",
+          "Comparison Service",
+          "Electricity",
+          "Energy Supply",
+          "FTTP",
+          "Gas Supply",
+          "nbn"
+        ]
       },
       {
         "title": "Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $120 Broadband, $340 Electricity+Gas @ TopCashback AU",
         "link": "https://www.ozbargain.com.au/node/989512",
         "price": 120.0,
         "date": "2026-12-18",
-        "image": "https://files.ozbargain.com.au/n/12/989512l.jpg?h=e1ea34a2"
+        "image": "https://files.ozbargain.com.au/n/12/989512l.jpg?h=e1ea34a2",
+        "tags": [
+          "Internet",
+          "Broadband",
+          "Comparison Service",
+          "Electricity",
+          "Energy Supply",
+          "Gas Supply",
+          "nbn"
+        ]
       },
       {
         "title": "Switch with Econnex (Stay Connected 45 Days) for Cashback: $220 Electricity @ TopCashback AU",
         "link": "https://www.ozbargain.com.au/node/989442",
         "price": 220.0,
         "date": "2026-12-18",
-        "image": "https://files.ozbargain.com.au/n/42/989442l.jpg?h=e1ea34a2"
+        "image": "https://files.ozbargain.com.au/n/42/989442l.jpg?h=e1ea34a2",
+        "tags": [
+          "Other",
+          "Broadband",
+          "Cashback",
+          "Comparison Service",
+          "Electricity",
+          "Energy Supply",
+          "Gas Supply"
+        ]
       },
       {
         "title": "Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $200 Electricity, $120 Gas, $150 Broadband @ TopCashback AU",
         "link": "https://www.ozbargain.com.au/node/988564",
         "price": 200.0,
         "date": "2026-12-12",
-        "image": "https://files.ozbargain.com.au/n/64/988564l.jpg?h=e1ea34a2"
+        "image": "https://files.ozbargain.com.au/n/64/988564l.jpg?h=e1ea34a2",
+        "tags": [
+          "Home & Garden",
+          "Broadband",
+          "Cashback",
+          "Comparison Service",
+          "Electricity",
+          "Energy Supply",
+          "Gas Supply",
+          "nbn"
+        ]
       },
       {
         "title": "[VIC] $200 Electricity + $200 Gas Bill Credits for New and Moving VIC Customers @ EnergyAustralia",
         "link": "https://www.ozbargain.com.au/node/987833",
         "price": 200.0,
         "date": "2026-12-07",
-        "image": "https://files.ozbargain.com.au/n/33/987833l.jpg?h=0ef4c024"
+        "image": "https://files.ozbargain.com.au/n/33/987833l.jpg?h=0ef4c024",
+        "tags": [
+          "Home & Garden",
+          "Black Friday",
+          "Electricity",
+          "Energy Supply",
+          "Gas Supply",
+          "Store Credit"
+        ]
       },
       {
         "title": "[NSW, VIC, QLD, SA] Refer Friend to OVO Energy Plan & Get $120 Bill Credits (Paid over 12 Months) @ OVO Energy",
         "link": "https://www.ozbargain.com.au/node/985760",
         "price": 120.0,
         "date": "2026-11-26",
-        "image": "https://files.ozbargain.com.au/n/60/985760l.jpg?h=aefa82f8"
+        "image": "https://files.ozbargain.com.au/n/60/985760l.jpg?h=aefa82f8",
+        "tags": [
+          "Home & Garden",
+          "Electric Vehicle Charging",
+          "Electricity",
+          "Energy Plan",
+          "OVO",
+          "Referral Credit",
+          "Store Credit"
+        ]
       },
       {
         "title": "Momentum Energy Switch: up to $1,050 eGift Cards ($250 Resi Elec, $200 Resi Gas VIC, $350 SME Elec, $250 SME Gas) @ Econnex",
@@ -1009,14 +1662,32 @@
         "link": "https://www.ozbargain.com.au/node/962555",
         "price": 2039.15,
         "date": "2026-06-08",
-        "image": "https://files.ozbargain.com.au/n/55/962555l.jpg?h=1f46e070"
+        "image": "https://files.ozbargain.com.au/n/55/962555l.jpg?h=1f46e070",
+        "tags": [
+          "Electrical & Electronics",
+          "Bar Fridge",
+          "End of Financial Year Sale",
+          "Refrigerator",
+          "Wine Cooler"
+        ]
       },
       {
         "title": "15% off Wine Fridges, Cooler Bags & Glassware + Delivery @ DIVIN Australia",
         "link": "https://www.ozbargain.com.au/node/901424",
         "price": null,
         "date": "2025-04-11",
-        "image": "https://files.ozbargain.com.au/n/24/901424.jpg?h=21550322"
+        "image": "https://files.ozbargain.com.au/n/24/901424.jpg?h=21550322",
+        "tags": [
+          "Electrical & Electronics",
+          "Decanter",
+          "Drinkware",
+          "Easter",
+          "Glassware",
+          "Refrigerator",
+          "Wine Accessories",
+          "Wine Cooler",
+          "Wine Glass"
+        ]
       },
       {
         "title": "15% off Wine Fridges, Cooler Bags & Glassware + Delivery @ DIVIN Australia",
