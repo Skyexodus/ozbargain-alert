@@ -633,9 +633,9 @@ class DashboardHandler(BaseHTTPRequestHandler):
         self.wfile.write(body)
 
     def local(self):
-        """Only this computer's own page may use the API (blocks other websites and DNS rebinding)."""
-        port = self.server.server_port
-        ok = self.headers.get("Host") in (f"localhost:{port}", f"127.0.0.1:{port}")
+        """Only this computer's own page, or your Tailscale address, may use the API (blocks DNS rebinding)."""
+        port, host = self.server.server_port, self.headers.get("Host") or ""
+        ok = host in (f"localhost:{port}", f"127.0.0.1:{port}") or re.fullmatch(r"[\w.-]+\.ts\.net(:\d+)?", host)
         if not ok:
             self.reply(403, {"error": "Forbidden"})
         return ok
@@ -728,7 +728,7 @@ class DashboardServer(ThreadingHTTPServer):
 def cmd_dashboard(args):
     url = f"http://localhost:{args.port}"
     try:
-        server = DashboardServer(("127.0.0.1", args.port), DashboardHandler)
+        server = DashboardServer((args.host, args.port), DashboardHandler)
     except OSError:
         print(f"Port {args.port} is busy; the dashboard may already be open at {url}")
         webbrowser.open(url)
@@ -799,6 +799,7 @@ def main():
 
     d = sub.add_parser("dashboard", help="see and edit your watchlist in the browser")
     d.add_argument("-p", "--port", type=int, default=8765)
+    d.add_argument("--host", default="127.0.0.1", help="there is no login: only use 0.0.0.0 inside a container")
     d.add_argument("--no-open", action="store_true", help="don't open the browser")
     d.set_defaults(func=cmd_dashboard)
 

@@ -146,7 +146,8 @@ async function api(path, body) {
   try {
     res = await fetch(path, body && { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
   } catch {
-    throw new Error("The dashboard has stopped. Open Dashboard.bat again.");
+    throw new Error(location.hostname === "localhost" ? "The dashboard has stopped. Open Dashboard.bat again."
+      : "Can't reach the dashboard. Check that Tailscale is on.");
   }
   const data = await res.json();
   if (!res.ok) throw new Error(data.error);
