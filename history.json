@@ -883,6 +883,21 @@
   "Games": {
     "deals": [
       {
+        "title": "[PC, Epic] Free - Alien: Isolation @ Epic Games",
+        "link": "https://www.ozbargain.com.au/node/990933",
+        "price": null,
+        "date": "2026-12-29",
+        "image": "https://files.ozbargain.com.au/n/33/990933l.jpg?h=323fb7b5",
+        "tags": [
+          "Gaming",
+          "Alien: Isolation",
+          "Epic Store Game",
+          "PC Game",
+          "SEGA",
+          "Video Game"
+        ]
+      },
+      {
         "title": "[PS4, PS5] It Takes Two $11.99 @ PlayStation Store",
         "link": "https://www.ozbargain.com.au/node/990891",
         "price": 11.99,
@@ -1028,19 +1043,6 @@
           "Android Game",
           "iOS App",
           "iOS Game"
-        ]
-      },
-      {
-        "title": "[PC, Epic] Free - UNBEATABLE @ Epic Games",
-        "link": "https://www.ozbargain.com.au/node/990699",
-        "price": null,
-        "date": "2026-12-27",
-        "image": "https://files.ozbargain.com.au/n/99/990699l.jpg?h=98e66834",
-        "tags": [
-          "Gaming",
-          "Epic Store Game",
-          "PC Game",
-          "Video Game"
         ]
       }
     ]
