@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-27 22:04 (UTC)_
+_Last checked: 2026-12-28 02:05 (UTC)_
 
 ## Specific items
 
@@ -52,6 +52,7 @@ _Last checked: 2026-12-27 22:04 (UTC)_
 
 ### SSD
 
+- 2026-12-28 · $430.50 · [Crucial T705 2TB Gen5 M.2 NVMe SSD $430.50 Delivered @ Amazon Germany via Amazon AU](https://www.ozbargain.com.au/node/990823)
 - 2026-12-27 · $817.99 · [CORSAIR MP700 PRO SE 4TB M.2 PCIe Gen5 x4 NVMe 2.0 SSD $817.99 Delivered @ Amazon UK via AU](https://www.ozbargain.com.au/node/990745)
 - 2026-12-27 · $296.65 · [Acer Predator GM9 M.2 Gen5 SSD 1TB, up to 14000 MB/s $296.65 (RRP $349) Delivered @ Red Flame Tech Amazon](https://www.ozbargain.com.au/node/990740)
 - 2026-12-26 · $1,141.36 · [MSI Modern 14S AI+, Core Ultra 7 355 Processor, DDR5 16GB RAM, 512GB SSD Laptop G3MG-028AU $1,141.36 C&C or Delivered @ Bing Lee](https://www.ozbargain.com.au/node/990684)
@@ -61,7 +62,6 @@ _Last checked: 2026-12-27 22:04 (UTC)_
 - 2026-12-24 · $329.00 · [Lexar NQ7A1 2TB M.2 2280 NVMe PCIe 4.0 SSD $329 Delivered/C&C @ Scorptec](https://www.ozbargain.com.au/node/990317)
 - 2026-12-24 · $500.00 · [$100 off Minimum $500 Spend at Samsung & 4 Bonus Yello Points Per $1 Spend @ CommBank Yello (App Required)](https://www.ozbargain.com.au/node/990316)
 - 2026-12-23 · $229.30 · [SanDisk E30 Portable SSD 2TB $229.30 Delivered @ Amazon Germany via AU](https://www.ozbargain.com.au/node/990122)
-- 2026-12-22 · $669.00 · [KLEVV CRAS C910 4TB PCIe 4.0 NVMe M.2 SSD $669 + $10 Delivery @ Radium PCs](https://www.ozbargain.com.au/node/989988)
 
 ### NBN (home)
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-27 22:04 (UTC)_
 
 ### Games
 
+- 2026-12-28 · $4.99 · [(PC, Steam) Sniper Ghost Warrior Contracts 2 $4.99 @ Steam](https://www.ozbargain.com.au/node/990838)
 - 2026-12-28 · $4.39 · [(PC Steam) HITMAN World of Assassination Part One $4.39 @ Steam](https://www.ozbargain.com.au/node/990822)
 - 2026-12-28 · price n/a · [[PC, Epic] Free - Monument Valley 3 @ Epic Games](https://www.ozbargain.com.au/node/990810)
 - 2026-12-27 · $15.00 · [[PS5] Marvel’s Guardians of the Galaxy $15 + Delivery ($0 C&C/ in-Store/ OnePass/ $60 Order) @ Target](https://www.ozbargain.com.au/node/990798)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-27 22:04 (UTC)_
 - 2026-12-27 · $3.75 · [[Switch] Blasphemous $3.75 @ Nintendo eShop](https://www.ozbargain.com.au/node/990749)
 - 2026-12-27 · $2.99 · [[PC, Steam] Wingspan $2.99 @ Steam](https://www.ozbargain.com.au/node/990736)
 - 2026-12-27 · price n/a · [[Android, iOS] Free: Dungeon Landlord: Roguelike (Was $5.99) @ Google Play & Apple App Store](https://www.ozbargain.com.au/node/990714)
-- 2026-12-27 · price n/a · [[PC, Epic] Free - UNBEATABLE @ Epic Games](https://www.ozbargain.com.au/node/990699)
 
 ### Drinks
 
