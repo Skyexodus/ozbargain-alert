@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-28 02:05 (UTC)_
+_Last checked: 2026-12-28 15:01 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-28 02:05 (UTC)_
 
 ### Games
 
+- 2026-12-28 · $32.00 · [Harmonies Board Game $32 + Delivery ($0 with Prime/ $59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/990856)
 - 2026-12-28 · $4.99 · [(PC, Steam) Sniper Ghost Warrior Contracts 2 $4.99 @ Steam](https://www.ozbargain.com.au/node/990838)
 - 2026-12-28 · $4.39 · [(PC Steam) HITMAN World of Assassination Part One $4.39 @ Steam](https://www.ozbargain.com.au/node/990822)
 - 2026-12-28 · price n/a · [[PC, Epic] Free - Monument Valley 3 @ Epic Games](https://www.ozbargain.com.au/node/990810)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-28 02:05 (UTC)_
 - 2026-12-27 · $39.00 · [[Switch] UFO 50 $39 (Physical) + Delivery ($0 C&C) | $27.5 (Digital) @ JB Hifi | Nintendo eShop](https://www.ozbargain.com.au/node/990757)
 - 2026-12-27 · $3.75 · [[Switch] Blasphemous $3.75 @ Nintendo eShop](https://www.ozbargain.com.au/node/990749)
 - 2026-12-27 · $2.99 · [[PC, Steam] Wingspan $2.99 @ Steam](https://www.ozbargain.com.au/node/990736)
-- 2026-12-27 · price n/a · [[Android, iOS] Free: Dungeon Landlord: Roguelike (Was $5.99) @ Google Play & Apple App Store](https://www.ozbargain.com.au/node/990714)
 
 ### Drinks
 
@@ -104,6 +104,7 @@ _Last checked: 2026-12-28 02:05 (UTC)_
 
 ### Students
 
+- 2026-12-28 · $30.00 · [20x Everyday Rewards Points on Selected Ultimate Gift Cards (Excl. Variable Load & $30 Students, In-Store Only) @ Woolworths](https://www.ozbargain.com.au/node/990851)
 - 2026-12-28 · price n/a · [8% off Ultimate Her, Students, Baby & Mum, Shopping, Active & Wellness, Eats, Beauty & Spa eGift Cards @ Amazon AU](https://www.ozbargain.com.au/node/990801)
 - 2026-12-20 · $100.00 · [10% off Gift Cards: $100 Uber, UberEats / $50 Ultimate Students, Her, Baby & Mum, Beauty & Spa (Max 1 Per Brand) @ Afterpay App](https://www.ozbargain.com.au/node/989713)
 - 2026-11-29 · $138.00 · [[Digital Code] Adobe Creative Cloud Pro Student & Teacher 1 Year Subscription $138 @ Amazon AU](https://www.ozbargain.com.au/node/986344)
