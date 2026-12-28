@@ -719,6 +719,16 @@
   "NBN (home)": {
     "deals": [
       {
+        "title": "1st Energy NBN 500/50: $52/mth for 6 Months ($96/mth After) + $75 Visa Gift Card (New Customers) @ Finder",
+        "link": "https://www.ozbargain.com.au/node/990901",
+        "price": 52.0,
+        "date": "2026-12-28",
+        "image": "https://files.ozbargain.com.au/n/01/990901l.jpg?h=4cf87c98",
+        "tags": [
+          "Internet"
+        ]
+      },
+      {
         "title": "New Customers: nbn FTTP/HFC 500/50, $79.99/M, $84.99/M (eero) for 24-M + 30% off for 3-M + Free 750/50 to 31/1 @ ARCTEL",
         "link": "https://www.ozbargain.com.au/node/990187",
         "price": 79.99,
@@ -867,13 +877,6 @@
         "price": 60.99,
         "date": "2026-11-16",
         "image": "https://files.ozbargain.com.au/n/86/983386l.jpg?h=24d42560"
-      },
-      {
-        "title": "nbn FFTP/HFC: 500/50 $69/M, 1000/100 $99/M for 6 Months (New & Existing Upgrading Customers) @ Aussie Broadband",
-        "link": "https://www.ozbargain.com.au/node/983280",
-        "price": 69.0,
-        "date": "2026-11-16",
-        "image": "https://files.ozbargain.com.au/n/80/983280l.jpg?h=6528acc3"
       }
     ]
   },

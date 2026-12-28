@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-28 07:55 (UTC)_
+_Last checked: 2026-12-28 08:02 (UTC)_
 
 ## Specific items
 
@@ -65,6 +65,7 @@ _Last checked: 2026-12-28 07:55 (UTC)_
 
 ### NBN (home)
 
+- 2026-12-28 · $52.00 · [1st Energy NBN 500/50: $52/mth for 6 Months ($96/mth After) + $75 Visa Gift Card (New Customers) @ Finder](https://www.ozbargain.com.au/node/990901)
 - 2026-12-24 · $79.99 · [New Customers: nbn FTTP/HFC 500/50, $79.99/M, $84.99/M (eero) for 24-M + 30% off for 3-M + Free 750/50 to 31/1 @ ARCTEL](https://www.ozbargain.com.au/node/990187)
 - 2026-12-22 · $69.00 · [nbn FTTP or HFC 500/50 $69/Month, 750/50 $89/Month, 1000/100 $99/Month for 6 Months (New Customers) @ Telstra](https://www.ozbargain.com.au/node/990059)
 - 2026-12-20 · $68.90 · [nbn 100/20 or 500/50 $68.90/Month for 12 Months (New Customers, $85.90/Month Ongoing) @ Kogan Internet](https://www.ozbargain.com.au/node/989752)
@@ -74,7 +75,6 @@ _Last checked: 2026-12-28 07:55 (UTC)_
 - 2026-12-12 · $200.00 · [Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $200 Electricity, $120 Gas, $150 Broadband @ TopCashback AU](https://www.ozbargain.com.au/node/988564)
 - 2026-12-07 · $40.00 · [nbn 25/10 $40/M, 500/50 $60/M, 750/50 $70/M, 1000/100 $80/M for 4-Months, eero 7 $0 After 18-Months (New Customers) @ Arctel](https://www.ozbargain.com.au/node/987817)
 - 2026-12-04 · $75.00 · [Switch to an Eligible 1st Energy nbn Plan and Get a $75 Digital Gift Card After 90 Days (New Customers) @ Finder](https://www.ozbargain.com.au/node/987395)
-- 2026-12-04 · $300.00 · [Optus: Stay Connected for 90 Days, Get $300 Cashback on 5G Internet, $250 NBN, $85 Postpaid Mobile (New Customers) @ ShopBack](https://www.ozbargain.com.au/node/987380)
 
 ### Games
 
