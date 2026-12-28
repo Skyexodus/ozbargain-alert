@@ -880,6 +880,16 @@
   "Games": {
     "deals": [
       {
+        "title": "[PS4, PS5] It Takes Two $11.99 @ PlayStation Store",
+        "link": "https://www.ozbargain.com.au/node/990891",
+        "price": 11.99,
+        "date": "2026-12-28",
+        "image": "https://files.ozbargain.com.au/n/91/990891l.jpg?h=5164914e",
+        "tags": [
+          "Gaming"
+        ]
+      },
+      {
         "title": "Cephalofair Games Frosthaven Board Game $269.99 Delivered (Free C&C) @ HobbyCo",
         "link": "https://www.ozbargain.com.au/node/990869",
         "price": 269.99,
@@ -1027,22 +1037,6 @@
           "Gaming",
           "Epic Store Game",
           "PC Game",
-          "Video Game"
-        ]
-      },
-      {
-        "title": "[PC, Epic] Together After Dark Free @ Epic Games Store",
-        "link": "https://www.ozbargain.com.au/node/990679",
-        "price": null,
-        "date": "2026-12-26",
-        "image": "https://files.ozbargain.com.au/n/79/990679l.jpg?h=8d04af74",
-        "tags": [
-          "Gaming",
-          "ALMNHALI",
-          "Boxing Day",
-          "Epic Store Game",
-          "PC Game",
-          "Together after Dark",
           "Video Game"
         ]
       }
