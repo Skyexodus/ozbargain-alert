@@ -16,6 +16,7 @@ Usage:
   python ozb_alert.py add "SSD" -a tag/ssd ssd nvme -m 150
   python ozb_alert.py add "Games" -a cat/gaming
   python ozb_alert.py add "NBN" -a tag/nbn nbn -x cat/mobile sim esim
+  python ozb_alert.py dashboard        # see and edit your watchlist in the browser
   python ozb_alert.py list
   python ozb_alert.py remove "Games"
   python ozb_alert.py check            # check the feed once
@@ -27,16 +28,20 @@ Usage:
 import argparse
 import base64
 import json
+import math
 import os
 import re
 import subprocess
 import sys
+import threading
 import time
 import urllib.error
 import urllib.request
+import webbrowser
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta
 from email.utils import parsedate_to_datetime
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from html import unescape
 from xml.sax.saxutils import escape
@@ -393,16 +398,29 @@ def has_remote():
 
 
 def sync_pull():
-    if has_remote():
-        git("pull", "--rebase", "--autostash", "-q")
+    """Returns False if GitHub couldn't be reached or the pull conflicted (which is undone)."""
+    if not has_remote():
+        return True
+    if git("pull", "--rebase", "--autostash", "-q").returncode == 0:
+        return True
+    git("rebase", "--abort")
+    return False
 
 
 def sync_push(msg):
-    if has_remote():
-        git("add", "watchlist.json", "history.json")
-        git("commit", "-q", "-m", msg)
+    """Returns False if the change didn't reach GitHub."""
+    if not has_remote():
+        return True
+    git("add", "watchlist.json", "history.json")
+    c = git("commit", "-q", "-m", msg)
+    if c.returncode and git("diff", "--staged", "--quiet").returncode:  # failed, not just "nothing to commit"
+        print(f"Commit failed: {c.stderr.strip()}")
+        return False
+    r = git("push", "-q")
+    if r.returncode and sync_pull():  # the cloud bot pushed in between: rebase and retry once
         r = git("push", "-q")
-        print("Synced to GitHub." if r.returncode == 0 else f"Push failed: {r.stderr.strip()}")
+    print("Synced to GitHub." if r.returncode == 0 else f"Push failed: {r.stderr.strip()}")
+    return r.returncode == 0
 
 
 # ---------- commands ----------
@@ -524,6 +542,152 @@ def cmd_list(_args):
     print(f"Telegram: {'connected' if all(telegram_config()) else 'not set (run: python ozb_alert.py telegram TOKEN)'}")
 
 
+# ---------- dashboard ----------
+
+EDIT_LOCK = threading.Lock()
+
+
+def clean_watch(data):
+    """Validate a watch sent by the dashboard. Raises ValueError with a message for the user."""
+    def terms(key):
+        value = data.get(key) or []
+        if not isinstance(value, list) or not all(isinstance(t, str) for t in value):
+            raise ValueError(f"'{key}' must be a list of words.")
+        value = [t.strip().lower() for t in value if t.strip()]
+        for t in value:
+            if not all(re.search(r"[a-z0-9]", part) for part in t.split("+")):
+                raise ValueError(f"'{t}' isn't a usable search word.")
+        return value
+
+    name = str(data.get("name") or "").strip()
+    if not name:
+        raise ValueError("Give it a name.")
+    price = data.get("max_price")
+    if price is not None and (type(price) not in (int, float) or not math.isfinite(price) or price <= 0):
+        raise ValueError("The price limit must be a number above 0.")
+    return {"name": name, "type": "item" if data.get("type") == "item" else "group",
+            "match": terms("match") or [name.lower()], "exclude": terms("exclude"), "max_price": price}
+
+
+def save_watch(watch, original=None):
+    """Add a watch, or replace the one called `original` in place. Returns False if GitHub didn't get it."""
+    found = {}
+    backfill(found, watch)  # slow, so do it before pulling: less time for the cloud bot to push in between
+    if not sync_pull():
+        raise ValueError("Couldn't get the latest list from GitHub. Nothing was changed.")
+    config, history = load_watchlist(), load_json(HISTORY, {})
+    names = [w["name"] for w in config["items"]]
+    if original is not None and original not in names:
+        raise ValueError(f"'{original}' is no longer on your list. Refresh the page.")
+    if watch["name"].lower() in [n.lower() for n in names if n != original]:
+        raise ValueError(f"You already have '{watch['name']}' on your list.")
+    if original is None:
+        config["items"].append(watch)
+    else:
+        config["items"][names.index(original)] = watch
+    old = history.pop(original, None)
+    # Lookup found nothing (or OzBargain was unreachable): keep the deals we already had.
+    if found or old:
+        history[watch["name"]] = found.get(watch["name"]) or old
+    save_json(WATCHLIST, config)
+    save_json(HISTORY, history)
+    return sync_push(f"Watch {watch['name']}")
+
+
+def remove_watch(name):
+    """Returns False if GitHub didn't get the change."""
+    if not sync_pull():
+        raise ValueError("Couldn't get the latest list from GitHub. Nothing was changed.")
+    config, history = load_watchlist(), load_json(HISTORY, {})
+    config["items"] = [w for w in config["items"] if w["name"] != name]
+    history.pop(name, None)
+    save_json(WATCHLIST, config)
+    save_json(HISTORY, history)
+    return sync_push(f"Unwatch {name}")
+
+
+def dashboard_data():
+    synced = sync_pull()
+    history = load_json(HISTORY, {})
+    status = STATUS.read_text(encoding="utf-8") if STATUS.exists() else ""
+    checked = re.search(r"Last checked: (\S+) (\S+)", status)
+    return {"synced": synced, "checked": f"{checked[1]}T{checked[2]}Z" if checked else None,
+            "items": [{**w, "deals": history.get(w["name"], {}).get("deals", []),
+                       "lowest": stats(history.get(w["name"], {}))["lowest"]} for w in load_watchlist()["items"]]}
+
+
+class DashboardHandler(BaseHTTPRequestHandler):
+    def reply(self, code, body, ctype="application/json"):
+        body = body if isinstance(body, bytes) else json.dumps(body).encode("utf-8")
+        self.send_response(code)
+        self.send_header("Content-Type", f"{ctype}; charset=utf-8")
+        self.send_header("Content-Length", str(len(body)))
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
+        self.wfile.write(body)
+
+    def local(self):
+        """Only this computer's own page may use the API (blocks other websites and DNS rebinding)."""
+        port = self.server.server_port
+        ok = self.headers.get("Host") in (f"localhost:{port}", f"127.0.0.1:{port}")
+        if not ok:
+            self.reply(403, {"error": "Forbidden"})
+        return ok
+
+    def do_GET(self):
+        if not self.local():
+            return
+        if self.path == "/":
+            self.reply(200, (HERE / "dashboard.html").read_bytes(), "text/html")
+        elif self.path == "/api/data":
+            with EDIT_LOCK:
+                data = dashboard_data()
+            self.reply(200, data)
+        else:
+            self.reply(404, {"error": "Not found"})
+
+    def do_POST(self):
+        if not self.local():
+            return
+        # Other sites can't send JSON here without a CORS preflight, which this server never answers.
+        if self.headers.get("Content-Type") != "application/json":
+            return self.reply(415, {"error": "Expected JSON"})
+        try:
+            data = json.loads(self.rfile.read(int(self.headers.get("Content-Length", 0))))
+            if not isinstance(data, dict):
+                raise ValueError("Expected an object.")
+            with EDIT_LOCK:
+                if self.path == "/api/save":
+                    synced = save_watch(clean_watch(data), data.get("original"))
+                elif self.path == "/api/remove":
+                    synced = remove_watch(data.get("name"))
+                else:
+                    return self.reply(404, {"error": "Not found"})
+        except ValueError as e:
+            return self.reply(400, {"error": str(e)})
+        self.reply(200, {"synced": synced})
+
+    def log_message(self, *_args):
+        pass
+
+
+def cmd_dashboard(args):
+    url = f"http://localhost:{args.port}"
+    try:
+        server = ThreadingHTTPServer(("127.0.0.1", args.port), DashboardHandler)
+    except OSError:
+        print(f"Port {args.port} is busy; the dashboard may already be open at {url}")
+        webbrowser.open(url)
+        return
+    print(f"Dashboard: {url}  (close this window or press Ctrl+C to stop)")
+    if not args.no_open:
+        webbrowser.open(url)
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        pass
+
+
 def cmd_telegram(args):
     """Find your chat with the bot, save it locally and as GitHub secrets, and send a test message."""
     token = args.token.strip()
@@ -576,6 +740,11 @@ def main():
     sub.add_parser("list", help="show watchlist and lowest prices").set_defaults(func=cmd_list)
     sub.add_parser("check", help="check the feed once").set_defaults(func=cmd_check)
     sub.add_parser("test", help="send a test notification").set_defaults(func=cmd_test)
+
+    d = sub.add_parser("dashboard", help="see and edit your watchlist in the browser")
+    d.add_argument("-p", "--port", type=int, default=8765)
+    d.add_argument("--no-open", action="store_true", help="don't open the browser")
+    d.set_defaults(func=cmd_dashboard)
 
     w = sub.add_parser("watch", help="check repeatedly (local)")
     w.add_argument("-i", "--interval", type=float, default=10, help="minutes between checks")
