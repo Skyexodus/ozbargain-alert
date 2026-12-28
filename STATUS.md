@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-28 05:09 (UTC)_
+_Last checked: 2026-12-28 05:19 (UTC)_
 
 ## Specific items
 
@@ -13,6 +13,7 @@ _Last checked: 2026-12-28 05:09 (UTC)_
 
 ### Whisky
 
+- 2026-12-28 · $119.99 · [Bladnoch Dragon Series IV Whisky 700mL $119.99 + Delivery ($0 VIC C&C) @ Nicks](https://www.ozbargain.com.au/node/990871)
 - 2026-12-27 · $99.00 · [The Balvenie DoubleWood 12 Year Old Single Malt Scotch Whisky 700ml $99 (C&C/+ Delivery) @ BWS](https://www.ozbargain.com.au/node/990694)
 - 2026-12-26 · $43.90 · [Jim Beam White Label Kentucky Straight Bourbon Whiskey 700ml $43.90 + Delivery ($0 C&C) @ Dan Murphy's](https://www.ozbargain.com.au/node/990528)
 - 2026-12-26 · $74.00 · [Glenmorangie 12 Years Old The Original $74, Glenfiddich 12yo Whisky 700ml $76 + $10 Delivery ($0 C&C / $99 Order) @ BWS](https://www.ozbargain.com.au/node/990461)
@@ -22,7 +23,6 @@ _Last checked: 2026-12-28 05:09 (UTC)_
 - 2026-12-19 · $99.00 · [Kilchoman Sanaig Islay Single Malt 700mL $99 (Was $152) + Delivery ($0 C&C) @ Liquorland + Up to 8% Cashback](https://www.ozbargain.com.au/node/989571)
 - 2026-12-18 · $99.00 · [Starward Fortis Single Malt Whisky 700 ml $99 (RRP $150.99) Delivered @ Amazon AU Amazon](https://www.ozbargain.com.au/node/989454)
 - 2026-12-17 · $79.99 · [[Back Order] Laphroaig 10 Year Old Islay Single Malt Scotch Whiskey 700ml $79.99 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/989352)
-- 2026-12-12 · $209.99 · [Johnnie Walker Blue Label Whisky 700ml $209.99 + Shipping ($0 to Metro) @ Kent Street Cellars](https://www.ozbargain.com.au/node/988598)
 
 ### NAS
 
