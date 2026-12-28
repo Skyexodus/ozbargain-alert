@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-28 04:59 (UTC)_
+_Last checked: 2026-12-28 05:09 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-28 04:59 (UTC)_
 
 ### Games
 
+- 2026-12-28 · $269.99 · [Cephalofair Games Frosthaven Board Game $269.99 Delivered (Free C&C) @ HobbyCo](https://www.ozbargain.com.au/node/990869)
 - 2026-12-28 · price n/a · [[PC, Epic] Free - Two Skateboards Driving Simulator @ Epic Games](https://www.ozbargain.com.au/node/990864)
 - 2026-12-28 · $32.00 · [Harmonies Board Game $32 + Delivery ($0 with Prime/ $59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/990856)
 - 2026-12-28 · $4.99 · [(PC, Steam) Sniper Ghost Warrior Contracts 2 $4.99 @ Steam](https://www.ozbargain.com.au/node/990838)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-28 04:59 (UTC)_
 - 2026-12-27 · $28.00 · [Sony PlayStation VR2 Sense Controller Charging Station $28 + Delivery ($0 C&C/In-Store) @ Harvey Norman](https://www.ozbargain.com.au/node/990769)
 - 2026-12-27 · $6.99 · [Portal: Companion Collection (Portal 1 & 2) $6.99 @ Nintendo eShop](https://www.ozbargain.com.au/node/990759)
 - 2026-12-27 · $39.00 · [[Switch] UFO 50 $39 (Physical) + Delivery ($0 C&C) | $27.5 (Digital) @ JB Hifi | Nintendo eShop](https://www.ozbargain.com.au/node/990757)
-- 2026-12-27 · $3.75 · [[Switch] Blasphemous $3.75 @ Nintendo eShop](https://www.ozbargain.com.au/node/990749)
 
 ### Drinks
 
