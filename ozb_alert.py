@@ -16,7 +16,7 @@ Usage:
   python ozb_alert.py add "SSD" -a tag/ssd ssd nvme -m 150
   python ozb_alert.py add "Games" -a cat/gaming
   python ozb_alert.py add "NBN" -a tag/nbn nbn -x cat/mobile sim esim
-  python ozb_alert.py dashboard        # see and edit your watchlist in the browser
+  python ozb_alert.py dashboard        # see and edit your watchlist in the browser; also checks every 10 min
   python ozb_alert.py list
   python ozb_alert.py remove "Games"
   python ozb_alert.py check            # check the feed once
@@ -54,6 +54,8 @@ SEEN = HERE / "seen.json"
 HISTORY = HERE / "history.json"
 STATUS = HERE / "STATUS.md"
 TELEGRAM_FILE = HERE / ".telegram"
+CHECKER = HERE / ".checker"  # separate clone for background checks, so they never touch your working files
+CHECK_MINUTES = 10
 OZB_NS = "{https://www.ozbargain.com.au}"
 MEDIA_NS = "{http://search.yahoo.com/mrss/}"
 PRICE_RE = re.compile(r"\$\s?([\d,]+(?:\.\d{1,2})?)")
@@ -186,6 +188,7 @@ def record(history, watch, deal):
     before = stats(h)
     if all(d["link"] != deal["link"] for d in h["deals"]):
         entry = {k: deal.get(k) for k in ("title", "link", "price", "date", "image")}
+        entry["tags"] = deal.get("categories", [])
         deals = sorted([entry] + h["deals"], key=lambda d: d["date"], reverse=True)
         deals = [d for d in deals if d["date"] >= cutoff()]
         h["deals"] = deals if is_item(watch) else deals[:RECENT_KEEP]
@@ -225,7 +228,9 @@ def fetch_history(path, max_pages=8):
             deals.append({
                 "id": nid.group(1), "title": title, "link": f"{BASE}/node/{nid.group(1)}",
                 "date": f"{when.group(3)}-{when.group(2)}-{when.group(1)}",
-                "categories": [], "paths": re.findall(r'href="/((?:cat|tag|brand|product)/[\w-]+)"', b) + [path],
+                "categories": list(dict.fromkeys(unescape(n).strip() for n in re.findall(
+                    r'href="/(?:cat|tag|brand|product)/[\w-]+"[^>]*>([^<]+)<', b))),
+                "paths": re.findall(r'href="/((?:cat|tag|brand|product)/[\w-]+)"', b) + [path],
                 "price": parse_price(title),
                 "image": unescape(img.group(1)) if img else None,
             })
@@ -390,7 +395,8 @@ def write_status(config, history):
 # ---------- git sync (so local watchlist edits reach the cloud) ----------
 
 def git(*args):
-    return subprocess.run(["git", "-C", str(HERE), *args], capture_output=True, text=True)
+    return subprocess.run(["git", "-C", str(HERE), *args], capture_output=True, text=True,
+                          creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
 
 
 def has_remote():
@@ -671,14 +677,64 @@ class DashboardHandler(BaseHTTPRequestHandler):
         pass
 
 
+def checker_git(*args):
+    r = subprocess.run(["git", "-C", str(CHECKER), "-c", "user.name=ozb-alert", "-c", "user.email=ozb-alert@localhost", *args],
+                       capture_output=True, text=True, errors="replace", timeout=120,
+                       env={**os.environ, "GIT_TERMINAL_PROMPT": "0"},
+                       creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
+    if r.returncode:
+        raise RuntimeError(f"git {args[0]}: {r.stderr.strip()}")
+
+
+def background_check():
+    """One check in the separate clone. Shares seen.json with the GitHub job, so deals aren't alerted twice."""
+    if not (CHECKER / ".git").exists():
+        CHECKER.mkdir(exist_ok=True)
+        checker_git("clone", "-q", git("remote", "get-url", "origin").stdout.strip(), ".")
+    checker_git("fetch", "-q")
+    try:
+        checker_git("rebase", "-q", "--autostash", "origin/main")  # keeps a result that failed to push last time
+    except RuntimeError:  # GitHub's job recorded a check at the same moment: take its version
+        try:
+            checker_git("rebase", "--abort")
+        except RuntimeError:
+            pass
+        checker_git("reset", "-q", "--hard", "origin/main")
+    token, chat = telegram_config()
+    # CI=1 means Telegram only, and times are UTC, like the GitHub job. UTF-8 so odd characters in titles can't crash the check.
+    r = subprocess.run([sys.executable, str(CHECKER / "ozb_alert.py"), "check"], capture_output=True, encoding="utf-8",
+                       timeout=300, creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
+                       env={**os.environ, "CI": "1", "TZ": "UTC0", "PYTHONUTF8": "1", "TELEGRAM_TOKEN": token, "TELEGRAM_CHAT_ID": chat})
+    if "Checked " in r.stdout:
+        checker_git("commit", "-q", "--allow-empty", "-m", "Update deal state [skip ci]", "--", "seen.json", "history.json", "STATUS.md")
+        checker_git("push", "-q", "origin", "HEAD:main")
+    return r.stdout + r.stderr
+
+
+def check_loop():
+    while True:
+        try:
+            result = background_check()
+        except Exception as e:  # offline, GitHub down...: try again next time
+            result = f"Check failed: {e}"
+        (HERE / ".checker.log").write_text(f"{datetime.now():%Y-%m-%d %H:%M}\n{result}", encoding="utf-8")
+        time.sleep(CHECK_MINUTES * 60)
+
+
+class DashboardServer(ThreadingHTTPServer):
+    allow_reuse_address = os.name != "nt"  # on Windows this would let two dashboards share the port
+
+
 def cmd_dashboard(args):
     url = f"http://localhost:{args.port}"
     try:
-        server = ThreadingHTTPServer(("127.0.0.1", args.port), DashboardHandler)
+        server = DashboardServer(("127.0.0.1", args.port), DashboardHandler)
     except OSError:
         print(f"Port {args.port} is busy; the dashboard may already be open at {url}")
         webbrowser.open(url)
         return
+    if has_remote():
+        threading.Thread(target=check_loop, daemon=True).start()
     print(f"Dashboard: {url}  (close this window or press Ctrl+C to stop)")
     if not args.no_open:
         webbrowser.open(url)

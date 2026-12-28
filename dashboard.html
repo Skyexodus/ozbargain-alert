@@ -15,6 +15,7 @@
   --pick: light-dark(#e3e9e5, #2a332e);
   --bad: light-dark(#a4261d, #ff9d92);
   --tag: #ffd91a;
+  --hot: light-dark(#c2410c, #ff9a4d);
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.45 "Segoe UI", system-ui, sans-serif; }
@@ -43,14 +44,24 @@ main { padding: 22px 24px 60px; min-width: 0; }
 h2 { font-size: 24px; line-height: 1.2; margin: 0 auto 0 0; overflow-wrap: anywhere; }
 .rules { margin: 10px 0 0; color: var(--muted); overflow-wrap: anywhere; }
 .rules b { color: var(--ink); font-weight: 600; }
-.deals { list-style: none; margin: 18px 0 0; padding: 0; }
-.deals li { display: grid; grid-template-columns: 112px 56px minmax(0, 1fr); gap: 14px; align-items: center; padding: 12px 0; border-top: 1px solid var(--line); }
-.price { justify-self: start; background: var(--tag); color: #18211d; font-weight: 700; font-size: 16px; padding: 3px 9px; border-radius: 3px; font-variant-numeric: tabular-nums; }
-.price.none { background: none; color: var(--muted); font-weight: 400; font-size: 14px; padding-left: 0; }
-.pic { width: 56px; height: 56px; background: #fff; border-radius: 4px; object-fit: contain; }
-.deals a { color: inherit; text-decoration: none; font-weight: 500; overflow-wrap: anywhere; }
+h3 { font-size: 17px; margin: 26px 0 12px; }
+.deals { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; }
+.deals li { display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.deals li.new { border-color: var(--hot); box-shadow: 0 0 0 2px var(--hot); }
+.pic { position: relative; height: 210px; background: #fff; color: #5a6761; display: grid; place-items: center; }
+.pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #fff; }
+.price { background: var(--tag); color: #18211d; font-weight: 700; font-size: 19px; padding: 2px 10px; border-radius: 3px; font-variant-numeric: tabular-nums; }
+.price.none { background: none; color: var(--muted); font-weight: 400; font-size: 15px; padding: 5px 0; }
+.text { display: flex; flex-direction: column; gap: 9px; padding: 12px 14px 14px; flex: 1; }
+.line { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.badge { background: var(--hot); color: light-dark(#fff, #18211d); font-weight: 700; font-size: 13px; padding: 2px 8px; border-radius: 3px; white-space: nowrap; }
+.deals a { color: inherit; text-decoration: none; font-weight: 600; overflow-wrap: anywhere; }
 .deals a:hover { text-decoration: underline; }
 .meta { color: var(--muted); font-size: 13px; }
+.tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: auto; }
+.tags > * { font-size: 13px; line-height: 1.4; padding: 2px 8px; border-radius: 4px; border: 1px solid var(--line); overflow-wrap: anywhere; }
+.tags button { background: var(--pick); font-weight: 600; }
+.tags button:hover { border-color: var(--muted); }
 .empty { color: var(--muted); padding: 30px 0; }
 dialog { width: min(520px, calc(100vw - 24px)); border: 1px solid var(--line); border-radius: 10px; background: var(--panel); color: var(--ink); padding: 24px; }
 dialog::backdrop { background: rgb(0 0 0 / .45); }
@@ -70,10 +81,6 @@ fieldset label { font-weight: 400; margin-top: 5px; }
   nav { display: flex; flex-wrap: wrap; gap: 4px; padding: 12px 16px 0; }
   nav button { width: auto; border-color: var(--line); }
   main { padding: 18px 16px 40px; }
-  .deals li { grid-template-columns: 48px minmax(0, 1fr); }
-  .deals .price { grid-column: 2; }
-  .deals .pic { width: 48px; height: 48px; grid-row: 1 / 3; grid-column: 1; }
-  .deals .text { grid-column: 2; }
 }
 </style>
 </head>
@@ -172,16 +179,30 @@ function allDeals() {
   return [...byLink.values()].sort((a, b) => b.date.localeCompare(a.date));
 }
 
+const isoDay = daysAgo => { const d = new Date(); d.setDate(d.getDate() - daysAgo); return d.toLocaleDateString("en-CA"); };
+const newCount = deals => deals.filter(d => d.date >= isoDay(0)).length;
+
+function sections(deals) {
+  let rest = deals;
+  return [["Today", isoDay(0)], ["Yesterday", isoDay(1)], ["Last 7 days", isoDay(7)], ["Older", ""]].flatMap(([label, from]) => {
+    const group = rest.filter(d => d.date >= from);
+    rest = rest.filter(d => d.date < from);
+    return group.length ? [el("h3", { textContent: label }), el("ul", { className: "deals" }, ...group.map(dealCard))] : [];
+  });
+}
+
 function render() {
   const everything = allDeals();
-  const link = (name, label, count) => {
+  const link = (name, label, deals) => {
+    const fresh = newCount(deals);
     const b = el("button", { onclick: () => { selected = name; render(); } },
-      el("span", { textContent: label }), el("span", { className: "count", textContent: count }));
+      el("span", { textContent: label }), ...(fresh ? [el("span", { className: "badge", textContent: fresh + " new" })] : []),
+      el("span", { className: "count", textContent: deals.length }));
     b.setAttribute("aria-current", selected === name);
     return b;
   };
-  $("nav").replaceChildren(link(null, "All deals", everything.length),
-    ...items.map(w => link(w.name, w.name, w.deals.length)));
+  $("nav").replaceChildren(link(null, "All deals", everything),
+    ...items.map(w => link(w.name, w.name, w.deals)));
 
   const w = items.find(w => w.name === selected);
   const top = el("div", { className: "top" }, el("h2", { textContent: w ? w.name : "All deals" }));
@@ -197,21 +218,26 @@ function render() {
     parts.push(rules);
   }
   const deals = w ? w.deals : everything;
-  parts.push(deals.length ? el("ul", { className: "deals" }, ...deals.map(dealRow))
-    : el("p", { className: "empty", textContent: items.length ? "No deals yet. New ones appear here when the bot finds them." : "Your watchlist is empty. Add something to start getting alerts." }));
+  parts.push(...deals.length ? sections(deals) : [el("p", { className: "empty", textContent: items.length ? "No deals yet. New ones appear here when the bot finds them." : "Your watchlist is empty. Add something to start getting alerts." })]);
   $("main").replaceChildren(...parts);
 }
 
-function dealRow(d) {
-  const pic = d.image?.startsWith("https://")
-    ? el("img", { className: "pic", src: d.image, alt: "", loading: "lazy", onerror() { this.style.visibility = "hidden"; } }) : el("span", { className: "pic", style: "visibility:hidden" });
+function dealCard(d) {
+  const pic = el("div", { className: "pic" }, "No picture");
+  if (d.image?.startsWith("https://")) pic.append(el("img", { src: d.image, alt: "", loading: "lazy", onerror() { this.remove(); } }));
   const title = el("a", { textContent: d.title, target: "_blank", rel: "noopener" });
   if (d.link.startsWith("https://www.ozbargain.com.au/")) title.href = d.link;
-  return el("li", {},
-    el("span", { className: d.price == null ? "price none" : "price", textContent: d.price == null ? "No price" : money(d.price) }),
-    pic,
-    el("div", { className: "text" }, title,
-      el("div", { className: "meta", textContent: day(d.date) + (d.names ? " · " + d.names.join(", ") : "") })));
+  const isNew = d.date >= isoDay(0);
+  // In "All deals", first show which of your watches found it; click to see just that one.
+  const watches = (d.names || []).map(n => el("button", { textContent: n, title: "Show only " + n, onclick: () => { selected = n; render(); scrollTo(0, 0); } }));
+  const tags = (d.tags || []).filter(t => !d.names?.includes(t)).slice(0, 6).map(t => el("span", { textContent: t }));
+  return el("li", { className: isNew ? "new" : "" }, pic,
+    el("div", { className: "text" },
+      el("div", { className: "line" },
+        el("span", { className: d.price == null ? "price none" : "price", textContent: d.price == null ? "No price" : money(d.price) }),
+        isNew ? el("span", { className: "badge", textContent: "New today" }) : el("span", { className: "meta", textContent: day(d.date) })),
+      title,
+      el("div", { className: "tags" }, ...watches, ...tags)));
 }
 
 function openForm(w) {
