@@ -902,6 +902,21 @@
   "Games": {
     "deals": [
       {
+        "title": "[PC, Epic] Free - The Survivalists @ Epic Games",
+        "link": "https://www.ozbargain.com.au/node/991046",
+        "price": null,
+        "date": "2026-12-30",
+        "image": "https://files.ozbargain.com.au/n/46/991046l.jpg?h=1dd9af00",
+        "tags": [
+          "Gaming",
+          "Epic Store Game",
+          "PC Game",
+          "Team17",
+          "The Survivalists",
+          "Video Game"
+        ]
+      },
+      {
         "title": "Logitech G RS50 System for Xbox/PC $598 + Delivery ($0 C&C/in-Store) @ EB Games",
         "link": "https://www.ozbargain.com.au/node/991045",
         "price": 598.0,
@@ -1063,21 +1078,6 @@
         "price": 4.39,
         "date": "2026-12-28",
         "image": "https://files.ozbargain.com.au/n/22/990822l.jpg?h=9ac2fb2c"
-      },
-      {
-        "title": "[PC, Epic] Free - Monument Valley 3 @ Epic Games",
-        "link": "https://www.ozbargain.com.au/node/990810",
-        "price": null,
-        "date": "2026-12-28",
-        "image": "https://files.ozbargain.com.au/n/10/990810l.jpg?h=323fb7b5",
-        "tags": [
-          "Gaming",
-          "Epic Store Game",
-          "Monument Valley 3",
-          "PC Game",
-          "Ustwo Games",
-          "Video Game"
-        ]
       }
     ]
   },

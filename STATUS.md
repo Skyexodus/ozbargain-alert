@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-29 14:59 (UTC)_
+_Last checked: 2026-12-29 15:09 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-29 14:59 (UTC)_
 
 ### Games
 
+- 2026-12-30 · price n/a · [[PC, Epic] Free - The Survivalists @ Epic Games](https://www.ozbargain.com.au/node/991046)
 - 2026-12-30 · $598.00 · [Logitech G RS50 System for Xbox/PC $598 + Delivery ($0 C&C/in-Store) @ EB Games](https://www.ozbargain.com.au/node/991045)
 - 2026-12-29 · $44.09 · [[PC, GOG] Gothic 1 Remake $44.09 (was $73.50) @ GOG](https://www.ozbargain.com.au/node/991036)
 - 2026-12-29 · $40.99 · [[PC, GOG] Tainted Grail: The Fall of Avalon - Excalibur Edition $40.99 (was $99.95) @ GOG](https://www.ozbargain.com.au/node/991035)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-29 14:59 (UTC)_
 - 2026-12-29 · $300.99 · [Gravastar Mercury V75 Keyboard $300.99 (RRP $429.99) Delivered @ Clever House Online Amazon](https://www.ozbargain.com.au/node/990967)
 - 2026-12-29 · price n/a · [[PC, Epic] Free - Alien: Isolation @ Epic Games](https://www.ozbargain.com.au/node/990933)
 - 2026-12-28 · $11.99 · [[PS4, PS5] It Takes Two $11.99 @ PlayStation Store](https://www.ozbargain.com.au/node/990891)
-- 2026-12-28 · $269.99 · [Cephalofair Games Frosthaven Board Game $269.99 Delivered (Free C&C) @ HobbyCo](https://www.ozbargain.com.au/node/990869)
 
 ### Drinks
 
