@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-29 01:21 (UTC)_
+_Last checked: 2026-12-29 01:31 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-29 01:21 (UTC)_
 
 ### Games
 
+- 2026-12-29 · $2.24 · [[Switch] Death Squared $2.24, Super One More Jump $1.50 @ Nintendo eShop](https://www.ozbargain.com.au/node/990972)
 - 2026-12-29 · $300.99 · [Gravastar Mercury V75 Keyboard $300.99 (RRP $429.99) Delivered @ Clever House Online Amazon](https://www.ozbargain.com.au/node/990967)
 - 2026-12-29 · price n/a · [[PC, Epic] Free - Alien: Isolation @ Epic Games](https://www.ozbargain.com.au/node/990933)
 - 2026-12-28 · $11.99 · [[PS4, PS5] It Takes Two $11.99 @ PlayStation Store](https://www.ozbargain.com.au/node/990891)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-29 01:21 (UTC)_
 - 2026-12-28 · $4.99 · [(PC, Steam) Sniper Ghost Warrior Contracts 2 $4.99 @ Steam](https://www.ozbargain.com.au/node/990838)
 - 2026-12-28 · $4.39 · [(PC Steam) HITMAN World of Assassination Part One $4.39 @ Steam](https://www.ozbargain.com.au/node/990822)
 - 2026-12-28 · price n/a · [[PC, Epic] Free - Monument Valley 3 @ Epic Games](https://www.ozbargain.com.au/node/990810)
-- 2026-12-27 · $15.00 · [[PS5] Marvel’s Guardians of the Galaxy $15 + Delivery ($0 C&C/ in-Store/ OnePass/ $60 Order) @ Target](https://www.ozbargain.com.au/node/990798)
 
 ### Drinks
 
