@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-29 05:34 (UTC)_
+_Last checked: 2026-12-29 05:44 (UTC)_
 
 ## Specific items
 
@@ -26,6 +26,7 @@ _Last checked: 2026-12-29 05:34 (UTC)_
 
 ### NAS
 
+- 2026-12-29 · price n/a · [[iOS] PhotoWoven: Personal Lifetime Free (Was $14.99) - One Photo Timeline for iPhone, NAS and Cloud @ Apple App Store](https://www.ozbargain.com.au/node/991009)
 - 2026-12-26 · $176.28 · [Western Digital WD Red Plus 4TB 3.5" SATA III NAS Hard Drive $176.28 (RRP $319.44) Delivered @ Amazon US via AU](https://www.ozbargain.com.au/node/990555)
 - 2026-12-24 · $639.00 · [Ugreen DXP2800 GT 2-Bay NAS $639 Delivered/C&C @ Scorptec](https://www.ozbargain.com.au/node/990203)
 - 2026-11-26 · $39.20 · [20-50% off Unraid Licences: Starter US$39.20, Unleashed US$81.25, Starter to Unleashed Upgrade US$48.30 @ Unraid](https://www.ozbargain.com.au/node/985549)
@@ -35,7 +36,6 @@ _Last checked: 2026-12-29 05:34 (UTC)_
 - 2026-10-15 · $1,000.00 · [Unifi & NAS Specials under $1,000: UCG-Max $408, U7 Pro XGS $534, Synology DS225+ $598 + Shipping @ Atomic Networks](https://www.ozbargain.com.au/node/979030)
 - 2026-10-06 · $164.78 · [Western Digital WD Red Plus 4TB 3.5" NAS HDD SATA III NAS Hard Drive $164.78 Delivered @ Amazon US via AU](https://www.ozbargain.com.au/node/977933)
 - 2026-10-04 · $1,124.99 · [TERRAMASTER F8 SSD Plus NAS - 8Bay All SSD NAS Storage Core i3 8… $1,124.99 (RRP $1,499.99) Delivered @ Amazon AU](https://www.ozbargain.com.au/node/977702)
-- 2026-09-30 · $824.99 · [[Prime] Terramaster F4-425 Plus NAS Storage $824.99 Delivered (RRP $1,099.99) Delivered @ TerraMaster via Amazon AU](https://www.ozbargain.com.au/node/977105)
 
 ### HDD
 

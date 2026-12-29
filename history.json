@@ -177,6 +177,17 @@
   "NAS": {
     "deals": [
       {
+        "title": "[iOS] PhotoWoven: Personal Lifetime Free (Was $14.99) - One Photo Timeline for iPhone, NAS and Cloud @ Apple App Store",
+        "link": "https://www.ozbargain.com.au/node/991009",
+        "price": null,
+        "date": "2026-12-29",
+        "image": "https://files.ozbargain.com.au/n/09/991009l.jpg?h=54313ed9",
+        "tags": [
+          "Mobile",
+          "iOS App"
+        ]
+      },
+      {
         "title": "Western Digital WD Red Plus 4TB 3.5\" SATA III NAS Hard Drive $176.28 (RRP $319.44) Delivered @ Amazon US via AU",
         "link": "https://www.ozbargain.com.au/node/990555",
         "price": 176.28,
@@ -358,12 +369,6 @@
         "link": "https://www.ozbargain.com.au/node/973533",
         "price": 599.0,
         "date": "2026-09-01"
-      },
-      {
-        "title": "Youyeetoo Nest Disk NAS Mini PC w/ N150 & 12GB LPDDR5 US$260.36 with PayPal (~A$367) Delivered @  youyeetoo Official AliExpress",
-        "link": "https://www.ozbargain.com.au/node/971828",
-        "price": 260.36,
-        "date": "2026-08-18"
       }
     ]
   },
