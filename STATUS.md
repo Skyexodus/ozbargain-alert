@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-29 06:34 (UTC)_
+_Last checked: 2026-12-29 06:44 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-29 06:34 (UTC)_
 
 ### Games
 
+- 2026-12-29 · $69.00 · [Star Fox - Nintendo Switch 2 | $69 (RRP $99.95) Delivered @ Amazon AU Amazon](https://www.ozbargain.com.au/node/991017)
 - 2026-12-29 · $1.75 · [[Switch] Limbo $1.75 @ Nintendo eShop](https://www.ozbargain.com.au/node/990988)
 - 2026-12-29 · $2.24 · [[Switch] Death Squared $2.24, Super One More Jump $1.50 @ Nintendo eShop](https://www.ozbargain.com.au/node/990972)
 - 2026-12-29 · $300.99 · [Gravastar Mercury V75 Keyboard $300.99 (RRP $429.99) Delivered @ Clever House Online Amazon](https://www.ozbargain.com.au/node/990967)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-29 06:34 (UTC)_
 - 2026-12-28 · price n/a · [[PC, Epic] Free - Two Skateboards Driving Simulator @ Epic Games](https://www.ozbargain.com.au/node/990864)
 - 2026-12-28 · $32.00 · [Harmonies Board Game $32 + Delivery ($0 with Prime/ $59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/990856)
 - 2026-12-28 · $4.99 · [(PC, Steam) Sniper Ghost Warrior Contracts 2 $4.99 @ Steam](https://www.ozbargain.com.au/node/990838)
-- 2026-12-28 · $4.39 · [(PC Steam) HITMAN World of Assassination Part One $4.39 @ Steam](https://www.ozbargain.com.au/node/990822)
 
 ### Drinks
 
