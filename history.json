@@ -883,6 +883,22 @@
   "Games": {
     "deals": [
       {
+        "title": "[Switch] Limbo $1.75 @ Nintendo eShop",
+        "link": "https://www.ozbargain.com.au/node/990988",
+        "price": 1.75,
+        "date": "2026-12-29",
+        "image": "https://files.ozbargain.com.au/n/88/990988l.jpg?h=cca74938",
+        "tags": [
+          "Gaming",
+          "LIMBO",
+          "Nintendo",
+          "Playdead",
+          "Power Switch",
+          "Video Game",
+          "Xbox Game Studios"
+        ]
+      },
+      {
         "title": "[Switch] Death Squared $2.24, Super One More Jump $1.50 @ Nintendo eShop",
         "link": "https://www.ozbargain.com.au/node/990972",
         "price": 2.24,
@@ -1029,20 +1045,6 @@
         "price": 39.0,
         "date": "2026-12-27",
         "image": "https://files.ozbargain.com.au/n/57/990757l.jpg?h=160a4e8b"
-      },
-      {
-        "title": "[Switch] Blasphemous $3.75 @ Nintendo eShop",
-        "link": "https://www.ozbargain.com.au/node/990749",
-        "price": 3.75,
-        "date": "2026-12-27",
-        "image": "https://files.ozbargain.com.au/n/49/990749l.jpg?h=3579cbbf",
-        "tags": [
-          "Gaming",
-          "Blasphemous",
-          "Switch Game",
-          "Team17",
-          "Video Game"
-        ]
       }
     ]
   },
