@@ -902,6 +902,18 @@
   "Games": {
     "deals": [
       {
+        "title": "[PC, GOG] Tainted Grail: The Fall of Avalon - Excalibur Edition $40.99 (was $99.95) @ GOG",
+        "link": "https://www.ozbargain.com.au/node/991035",
+        "price": 40.99,
+        "date": "2026-12-29",
+        "image": "https://files.ozbargain.com.au/n/35/991035l.jpg?h=b8a7b6d4",
+        "tags": [
+          "Gaming",
+          "PC Game",
+          "Video Game"
+        ]
+      },
+      {
         "title": "Star Fox - Nintendo Switch 2 | $69 (RRP $99.95) Delivered @ Amazon AU Amazon",
         "link": "https://www.ozbargain.com.au/node/991017",
         "price": 69.0,
@@ -1060,19 +1072,6 @@
         "price": 28.0,
         "date": "2026-12-27",
         "image": "https://files.ozbargain.com.au/n/69/990769l.jpg?h=f3a93a22"
-      },
-      {
-        "title": "Portal: Companion Collection (Portal 1 & 2) $6.99 @ Nintendo eShop",
-        "link": "https://www.ozbargain.com.au/node/990759",
-        "price": 6.99,
-        "date": "2026-12-27",
-        "image": "https://files.ozbargain.com.au/n/59/990759l.jpg?h=bfd3cac5",
-        "tags": [
-          "Gaming",
-          "Switch 2 Game",
-          "Switch Game",
-          "Video Game"
-        ]
       }
     ]
   },
