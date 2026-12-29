@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-29 11:37 (UTC)_
+_Last checked: 2026-12-29 11:47 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-29 11:37 (UTC)_
 
 ### Games
 
+- 2026-12-29 · $44.09 · [[PC, GOG] Gothic 1 Remake $44.09 (was $73.50) @ GOG](https://www.ozbargain.com.au/node/991036)
 - 2026-12-29 · $40.99 · [[PC, GOG] Tainted Grail: The Fall of Avalon - Excalibur Edition $40.99 (was $99.95) @ GOG](https://www.ozbargain.com.au/node/991035)
 - 2026-12-29 · $69.00 · [Star Fox - Nintendo Switch 2 | $69 (RRP $99.95) Delivered @ Amazon AU Amazon](https://www.ozbargain.com.au/node/991017)
 - 2026-12-29 · $1.75 · [[Switch] Limbo $1.75 @ Nintendo eShop](https://www.ozbargain.com.au/node/990988)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-29 11:37 (UTC)_
 - 2026-12-28 · $11.99 · [[PS4, PS5] It Takes Two $11.99 @ PlayStation Store](https://www.ozbargain.com.au/node/990891)
 - 2026-12-28 · $269.99 · [Cephalofair Games Frosthaven Board Game $269.99 Delivered (Free C&C) @ HobbyCo](https://www.ozbargain.com.au/node/990869)
 - 2026-12-28 · price n/a · [[PC, Epic] Free - Two Skateboards Driving Simulator @ Epic Games](https://www.ozbargain.com.au/node/990864)
-- 2026-12-28 · $32.00 · [Harmonies Board Game $32 + Delivery ($0 with Prime/ $59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/990856)
 
 ### Drinks
 
