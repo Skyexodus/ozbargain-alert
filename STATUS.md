@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-30 14:01 (UTC)_
+_Last checked: 2026-12-30 14:11 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-30 14:01 (UTC)_
 
 ### Games
 
+- 2026-12-31 · price n/a · [[PC] Free -  Anna's Quest @ GOG](https://www.ozbargain.com.au/node/991158)
 - 2026-12-30 · price n/a · [[iOS] Decadio: Guess the Song (Party Game) - Free Lifetime Unlock of All 64 Decks (Was $19.99) @ Apple App Store](https://www.ozbargain.com.au/node/991150)
 - 2026-12-30 · $33.35 · [[Switch] Mario&Luigi: Brothership $33.35, [Switch 2] MonsterHunter Stories3 for $62.96 + 2x small items + Delivered @ digiDirect](https://www.ozbargain.com.au/node/991130)
 - 2026-12-30 · price n/a · [[iOS] Free: Cookie Keep Tower Defense Full Game (Was $4.99) @ Apple App Store](https://www.ozbargain.com.au/node/991116)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-30 14:01 (UTC)_
 - 2026-12-30 · $598.00 · [Logitech G RS50 System for Xbox/PC $598 + Delivery ($0 C&C/in-Store) @ EB Games](https://www.ozbargain.com.au/node/991045)
 - 2026-12-29 · $44.09 · [[PC, GOG] Gothic 1 Remake $44.09 (was $73.50) @ GOG](https://www.ozbargain.com.au/node/991036)
 - 2026-12-29 · $40.99 · [[PC, GOG] Tainted Grail: The Fall of Avalon - Excalibur Edition $40.99 (was $99.95) @ GOG](https://www.ozbargain.com.au/node/991035)
-- 2026-12-29 · $69.00 · [Star Fox - Nintendo Switch 2 | $69 (RRP $99.95) Delivered @ Amazon AU Amazon](https://www.ozbargain.com.au/node/991017)
 
 ### Drinks
 

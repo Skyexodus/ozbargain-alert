@@ -907,6 +907,18 @@
   "Games": {
     "deals": [
       {
+        "title": "[PC] Free -  Anna's Quest @ GOG",
+        "link": "https://www.ozbargain.com.au/node/991158",
+        "price": null,
+        "date": "2026-12-31",
+        "image": "https://files.ozbargain.com.au/n/58/991158l.jpg?h=9438f587",
+        "tags": [
+          "Gaming",
+          "PC Game",
+          "Video Game"
+        ]
+      },
+      {
         "title": "[iOS] Decadio: Guess the Song (Party Game) - Free Lifetime Unlock of All 64 Decks (Was $19.99) @ Apple App Store",
         "link": "https://www.ozbargain.com.au/node/991150",
         "price": null,
@@ -1082,16 +1094,6 @@
           "PC Game",
           "SEGA",
           "Video Game"
-        ]
-      },
-      {
-        "title": "[PS4, PS5] It Takes Two $11.99 @ PlayStation Store",
-        "link": "https://www.ozbargain.com.au/node/990891",
-        "price": 11.99,
-        "date": "2026-12-28",
-        "image": "https://files.ozbargain.com.au/n/91/990891l.jpg?h=5164914e",
-        "tags": [
-          "Gaming"
         ]
       }
     ]
