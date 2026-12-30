@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-30 20:55 (UTC)_
+_Last checked: 2026-12-30 21:05 (UTC)_
 
 ## Specific items
 
@@ -65,6 +65,7 @@ _Last checked: 2026-12-30 20:55 (UTC)_
 
 ### NBN (home)
 
+- 2026-12-31 · $57.99 · [nbn 25/10 @ 38.99 for 6M, 500/50 @ $57.99 for 6M, still the best-ongoing prices in market! New customers! Plus eero 7 @ ARCTEL](https://www.ozbargain.com.au/node/991167)
 - 2026-12-30 · $59.00 · [nbn Fttp 500/50 $59/Month for 6 Months Ongoing $95/110 (Non AGL Energy Customer)](https://www.ozbargain.com.au/node/991118)
 - 2026-12-28 · $52.00 · [1st Energy NBN 500/50: $52/mth for 6 Months ($96/mth After) + $75 Visa Gift Card (New Customers) @ Finder](https://www.ozbargain.com.au/node/990901)
 - 2026-12-24 · $79.99 · [New Customers: nbn FTTP/HFC 500/50, $79.99/M, $84.99/M (eero) for 24-M + 30% off for 3-M + Free 750/50 to 31/1 @ ARCTEL](https://www.ozbargain.com.au/node/990187)
@@ -74,7 +75,6 @@ _Last checked: 2026-12-30 20:55 (UTC)_
 - 2026-12-17 · $79.99 · [nbn FTTP/HFC 500/50 $79.99/M for 24-M, 50% off for 2-Months, 750/50 Until 31/1 (Existing Exetel & Superloop Customers) @ Arctel](https://www.ozbargain.com.au/node/989396)
 - 2026-12-15 · $51.99 · [Further Discount on 12 Month NBN Plans in December (e.g. Up to $25.81 off 25/10 $51.99 Plan for 1 Month) @ ARCTEL](https://www.ozbargain.com.au/node/989083)
 - 2026-12-12 · $200.00 · [Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $200 Electricity, $120 Gas, $150 Broadband @ TopCashback AU](https://www.ozbargain.com.au/node/988564)
-- 2026-12-07 · $40.00 · [nbn 25/10 $40/M, 500/50 $60/M, 750/50 $70/M, 1000/100 $80/M for 4-Months, eero 7 $0 After 18-Months (New Customers) @ Arctel](https://www.ozbargain.com.au/node/987817)
 
 ### Games
 
