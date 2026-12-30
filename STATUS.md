@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-30 01:24 (UTC)_
+_Last checked: 2026-12-30 01:34 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-30 01:24 (UTC)_
 
 ### Games
 
+- 2026-12-30 · price n/a · [Free Energy Drinks Delivered @ Gamersupps](https://www.ozbargain.com.au/node/991072)
 - 2026-12-30 · price n/a · [[PC, Epic] Free - The Survivalists @ Epic Games](https://www.ozbargain.com.au/node/991046)
 - 2026-12-30 · $598.00 · [Logitech G RS50 System for Xbox/PC $598 + Delivery ($0 C&C/in-Store) @ EB Games](https://www.ozbargain.com.au/node/991045)
 - 2026-12-29 · $44.09 · [[PC, GOG] Gothic 1 Remake $44.09 (was $73.50) @ GOG](https://www.ozbargain.com.au/node/991036)
@@ -87,10 +88,10 @@ _Last checked: 2026-12-30 01:24 (UTC)_
 - 2026-12-29 · $2.24 · [[Switch] Death Squared $2.24, Super One More Jump $1.50 @ Nintendo eShop](https://www.ozbargain.com.au/node/990972)
 - 2026-12-29 · $300.99 · [Gravastar Mercury V75 Keyboard $300.99 (RRP $429.99) Delivered @ Clever House Online Amazon](https://www.ozbargain.com.au/node/990967)
 - 2026-12-29 · price n/a · [[PC, Epic] Free - Alien: Isolation @ Epic Games](https://www.ozbargain.com.au/node/990933)
-- 2026-12-28 · $11.99 · [[PS4, PS5] It Takes Two $11.99 @ PlayStation Store](https://www.ozbargain.com.au/node/990891)
 
 ### Drinks
 
+- 2026-12-30 · price n/a · [Free Energy Drinks Delivered @ Gamersupps](https://www.ozbargain.com.au/node/991072)
 - 2026-12-20 · $11.30 · [50% off HOYTS Regular Combo $11.30 @ NAB Goodies (NAB Payment & App Required)](https://www.ozbargain.com.au/node/989717)
 - 2026-12-17 · $10.00 · [Free Reg Chips & 375ml Drink with $10 Spend @ Oporto (App and Account Required)](https://www.ozbargain.com.au/node/989351)
 - 2026-12-16 · $39.99 · [[NSW, ACT] 1/2 Price: Wagyu Porterhouse $39.99/kg, Kettle Chips $2.99, Arnott's Shapes $1.99, Cold Power 2L $11.99 @ Supabarn](https://www.ozbargain.com.au/node/989214)
@@ -100,7 +101,6 @@ _Last checked: 2026-12-30 01:24 (UTC)_
 - 2026-12-08 · $0.99 · [Aldi Brand 1.25L Soft Drinks $0.99 (Cola, Lemonade, Lemon, Orange, Soda Water, Tonic Water) @ ALDI](https://www.ozbargain.com.au/node/988004)
 - 2026-12-07 · $8.75 · [½ Price: Monster Energy Drink 4x500mL $8.75 at Woolworths + 198 More @ Coles and Woolworths](https://www.ozbargain.com.au/node/987799)
 - 2026-11-30 · $12.50 · [½ Price: Cobram Estate Extra Virgin Olive Oil 750mL $12.50 at Coles + 197 More @ Coles and Woolworths](https://www.ozbargain.com.au/node/986633)
-- 2026-11-24 · $15.99 · [Kirks Creamy Soda, Lemon Squash, Pasito, SF Pasito 20x 375ml $15.99 ($15.19 S&S) + Del ($0 with Prime/ $59 Spend) @ Amazon AU](https://www.ozbargain.com.au/node/985196)
 
 ### Students
 
