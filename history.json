@@ -738,6 +738,18 @@
   "NBN (home)": {
     "deals": [
       {
+        "title": "nbn Fttp 500/50 $59/Month for 6 Months Ongoing $95/110 (Non AGL Energy Customer)",
+        "link": "https://www.ozbargain.com.au/node/991118",
+        "price": 59.0,
+        "date": "2026-12-30",
+        "image": "https://files.ozbargain.com.au/n/18/991118l.jpg?h=246bb932",
+        "tags": [
+          "Internet",
+          "Broadband",
+          "nbn"
+        ]
+      },
+      {
         "title": "1st Energy NBN 500/50: $52/mth for 6 Months ($96/mth After) + $75 Visa Gift Card (New Customers) @ Finder",
         "link": "https://www.ozbargain.com.au/node/990901",
         "price": 52.0,
@@ -889,13 +901,6 @@
         "price": 45.99,
         "date": "2026-11-16",
         "image": "https://files.ozbargain.com.au/n/98/983398l.jpg?h=2967c965"
-      },
-      {
-        "title": "nbn FTTP/HFC 500/50 $60.99/Month for 6 Months ($92.99 Ongoing) + $100 Visa Gift Card (New Customers) @ Dodo via Finder",
-        "link": "https://www.ozbargain.com.au/node/983386",
-        "price": 60.99,
-        "date": "2026-11-16",
-        "image": "https://files.ozbargain.com.au/n/86/983386l.jpg?h=24d42560"
       }
     ]
   },
