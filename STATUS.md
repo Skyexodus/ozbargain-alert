@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-30 08:48 (UTC)_
+_Last checked: 2026-12-30 08:58 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-30 08:48 (UTC)_
 
 ### Games
 
+- 2026-12-30 · $33.35 · [[Switch] Mario&Luigi: Brothership $33.35, [Switch 2] MonsterHunter Stories3 for $62.96 + 2x small items + Delivered @ digiDirect](https://www.ozbargain.com.au/node/991130)
 - 2026-12-30 · price n/a · [[iOS] Free: Cookie Keep Tower Defense Full Game (Was $4.99) @ Apple App Store](https://www.ozbargain.com.au/node/991116)
 - 2026-12-30 · $11.18 · [[PC Steam/Battle.net] Humble Choice December 2026 (9 Games Inc. Doom: The Dark Ages) $11.18 AUD (Was $20.95 AUD) @ Humble Bundle](https://www.ozbargain.com.au/node/991079)
 - 2026-12-30 · price n/a · [Free Energy Drinks Delivered @ Gamersupps](https://www.ozbargain.com.au/node/991072)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-30 08:48 (UTC)_
 - 2026-12-29 · $40.99 · [[PC, GOG] Tainted Grail: The Fall of Avalon - Excalibur Edition $40.99 (was $99.95) @ GOG](https://www.ozbargain.com.au/node/991035)
 - 2026-12-29 · $69.00 · [Star Fox - Nintendo Switch 2 | $69 (RRP $99.95) Delivered @ Amazon AU Amazon](https://www.ozbargain.com.au/node/991017)
 - 2026-12-29 · $1.75 · [[Switch] Limbo $1.75 @ Nintendo eShop](https://www.ozbargain.com.au/node/990988)
-- 2026-12-29 · $2.24 · [[Switch] Death Squared $2.24, Super One More Jump $1.50 @ Nintendo eShop](https://www.ozbargain.com.au/node/990972)
 
 ### Drinks
 
