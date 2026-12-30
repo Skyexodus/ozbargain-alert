@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-30 01:55 (UTC)_
+_Last checked: 2026-12-30 02:05 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-30 01:55 (UTC)_
 
 ### Games
 
+- 2026-12-30 · $11.18 · [[PC Steam/Battle.net] Humble Choice December 2026 (9 Games Inc. Doom: The Dark Ages) $11.18 AUD (Was $20.95 AUD) @ Humble Bundle](https://www.ozbargain.com.au/node/991079)
 - 2026-12-30 · price n/a · [Free Energy Drinks Delivered @ Gamersupps](https://www.ozbargain.com.au/node/991072)
 - 2026-12-30 · price n/a · [[PC, Epic] Free - The Survivalists @ Epic Games](https://www.ozbargain.com.au/node/991046)
 - 2026-12-30 · $598.00 · [Logitech G RS50 System for Xbox/PC $598 + Delivery ($0 C&C/in-Store) @ EB Games](https://www.ozbargain.com.au/node/991045)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-30 01:55 (UTC)_
 - 2026-12-29 · $1.75 · [[Switch] Limbo $1.75 @ Nintendo eShop](https://www.ozbargain.com.au/node/990988)
 - 2026-12-29 · $2.24 · [[Switch] Death Squared $2.24, Super One More Jump $1.50 @ Nintendo eShop](https://www.ozbargain.com.au/node/990972)
 - 2026-12-29 · $300.99 · [Gravastar Mercury V75 Keyboard $300.99 (RRP $429.99) Delivered @ Clever House Online Amazon](https://www.ozbargain.com.au/node/990967)
-- 2026-12-29 · price n/a · [[PC, Epic] Free - Alien: Isolation @ Epic Games](https://www.ozbargain.com.au/node/990933)
 
 ### Drinks
 
