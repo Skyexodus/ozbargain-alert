@@ -907,6 +907,21 @@
   "Games": {
     "deals": [
       {
+        "title": "[PC, Epic] Free - Another Crab's Treasure @ Epic Games",
+        "link": "https://www.ozbargain.com.au/node/991161",
+        "price": null,
+        "date": "2026-12-31",
+        "image": "https://files.ozbargain.com.au/n/61/991161l.jpg?h=4573b56d",
+        "tags": [
+          "Gaming",
+          "Aggro Crab Games",
+          "Another Crab's Treasure",
+          "Epic Store Game",
+          "PC Game",
+          "Video Game"
+        ]
+      },
+      {
         "title": "[PC] Free -  Anna's Quest @ GOG",
         "link": "https://www.ozbargain.com.au/node/991158",
         "price": null,
@@ -1079,21 +1094,6 @@
           "Boxing Day",
           "Computer Peripheral",
           "Keyboard"
-        ]
-      },
-      {
-        "title": "[PC, Epic] Free - Alien: Isolation @ Epic Games",
-        "link": "https://www.ozbargain.com.au/node/990933",
-        "price": null,
-        "date": "2026-12-29",
-        "image": "https://files.ozbargain.com.au/n/33/990933l.jpg?h=323fb7b5",
-        "tags": [
-          "Gaming",
-          "Alien: Isolation",
-          "Epic Store Game",
-          "PC Game",
-          "SEGA",
-          "Video Game"
         ]
       }
     ]
