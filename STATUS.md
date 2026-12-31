@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-31 01:47 (UTC)_
+_Last checked: 2026-12-31 01:57 (UTC)_
 
 ## Specific items
 
@@ -52,6 +52,7 @@ _Last checked: 2026-12-31 01:47 (UTC)_
 
 ### SSD
 
+- 2026-12-31 · $699.00 · [HP OmniDesk Slim Desktop Win 11 Home Intel i7-14700 16GB 256GB SSD $699 Delivered Using 20% off Code HPDEC26 @HP eBay](https://www.ozbargain.com.au/node/991195)
 - 2026-12-28 · $430.50 · [Crucial T705 2TB Gen5 M.2 NVMe SSD $430.50 Delivered @ Amazon Germany via Amazon AU](https://www.ozbargain.com.au/node/990823)
 - 2026-12-27 · $817.99 · [CORSAIR MP700 PRO SE 4TB M.2 PCIe Gen5 x4 NVMe 2.0 SSD $817.99 Delivered @ Amazon UK via AU](https://www.ozbargain.com.au/node/990745)
 - 2026-12-27 · $296.65 · [Acer Predator GM9 M.2 Gen5 SSD 1TB, up to 14000 MB/s $296.65 (RRP $349) Delivered @ Red Flame Tech Amazon](https://www.ozbargain.com.au/node/990740)
@@ -61,7 +62,6 @@ _Last checked: 2026-12-31 01:47 (UTC)_
 - 2026-12-25 · $79.00 · [Biwin Black Opal NV3500 512GB PCIe Gen 3 M.2 SSD $79.00 / Samsung OLED G5 27" $419 + Delivery (Free C&C/In-Store) @ Centre Com](https://www.ozbargain.com.au/node/990449)
 - 2026-12-24 · $329.00 · [Lexar NQ7A1 2TB M.2 2280 NVMe PCIe 4.0 SSD $329 Delivered/C&C @ Scorptec](https://www.ozbargain.com.au/node/990317)
 - 2026-12-24 · $500.00 · [$100 off Minimum $500 Spend at Samsung & 4 Bonus Yello Points Per $1 Spend @ CommBank Yello (App Required)](https://www.ozbargain.com.au/node/990316)
-- 2026-12-23 · $229.30 · [SanDisk E30 Portable SSD 2TB $229.30 Delivered @ Amazon Germany via AU](https://www.ozbargain.com.au/node/990122)
 
 ### NBN (home)
 

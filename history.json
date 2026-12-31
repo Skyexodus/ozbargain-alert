@@ -553,6 +553,18 @@
   "SSD": {
     "deals": [
       {
+        "title": "HP OmniDesk Slim Desktop Win 11 Home Intel i7-14700 16GB 256GB SSD $699 Delivered Using 20% off Code HPDEC26 @HP eBay",
+        "link": "https://www.ozbargain.com.au/node/991195",
+        "price": 699.0,
+        "date": "2026-12-31",
+        "image": "https://files.ozbargain.com.au/n/95/991195l.jpg?h=d29298c5",
+        "tags": [
+          "Electrical & Electronics",
+          "Computer",
+          "HP"
+        ]
+      },
+      {
         "title": "Crucial T705 2TB Gen5 M.2 NVMe SSD $430.50 Delivered @ Amazon Germany via Amazon AU",
         "link": "https://www.ozbargain.com.au/node/990823",
         "price": 430.5,
@@ -725,13 +737,6 @@
         "price": 639.2,
         "date": "2026-12-19",
         "image": "https://files.ozbargain.com.au/n/70/989570.jpg?h=39370c73"
-      },
-      {
-        "title": "[Refurb] Lenovo ThinkCentre M70q Tiny PC (i5-10400t, 16GB RAM, 256GB NVMe SSD, Win 11 Pro) $240 Delivered @ Bufferstock",
-        "link": "https://www.ozbargain.com.au/node/989491",
-        "price": 240.0,
-        "date": "2026-12-18",
-        "image": "https://files.ozbargain.com.au/n/91/989491l.jpg?h=ccab5ba1"
       }
     ]
   },
