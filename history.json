@@ -743,6 +743,24 @@
   "NBN (home)": {
     "deals": [
       {
+        "title": "nbn 25/10 @ 38.99 for 6M, 500/50 @ $57.99 for 6M, new customers, eero 7 option (18M minimum) @ ARCTEL",
+        "link": "https://www.ozbargain.com.au/node/991254",
+        "price": 57.99,
+        "date": "2027-01-01",
+        "image": "https://files.ozbargain.com.au/n/54/991254l.jpg?h=2be5dfd1",
+        "tags": [
+          "Internet",
+          "Amazon",
+          "Broadband",
+          "eero 7",
+          "Mesh Network",
+          "nbn",
+          "Wi-Fi",
+          "Wi-Fi 7",
+          "Wireless Router"
+        ]
+      },
+      {
         "title": "nbn 25/10 @ 38.99 for 6M, 500/50 @ $57.99 for 6M, still the best-ongoing prices in market! New customers! Plus eero 7 @ ARCTEL",
         "link": "https://www.ozbargain.com.au/node/991167",
         "price": 57.99,
@@ -910,13 +928,6 @@
         "price": 35.0,
         "date": "2026-11-26",
         "image": "https://files.ozbargain.com.au/n/35/985735l.jpg?h=b9b5fe39"
-      },
-      {
-        "title": "nbn FTTP or HFC 500/50 $69/month for 6 Months  (New Customers, $99/Month Ongoing) @ Superloop",
-        "link": "https://www.ozbargain.com.au/node/983857",
-        "price": 69.0,
-        "date": "2026-11-18",
-        "image": "https://files.ozbargain.com.au/n/57/983857l.jpg?h=3d8203c4"
       }
     ]
   },
