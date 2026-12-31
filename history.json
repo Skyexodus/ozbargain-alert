@@ -923,6 +923,16 @@
   "Games": {
     "deals": [
       {
+        "title": "[PC, Steam] Deus Ex: Mankind Divided $4.49 @ Steam",
+        "link": "https://www.ozbargain.com.au/node/991249",
+        "price": 4.49,
+        "date": "2027-01-01",
+        "image": "https://files.ozbargain.com.au/n/49/991249l.jpg?h=aed2cb06",
+        "tags": [
+          "Gaming"
+        ]
+      },
+      {
         "title": "[Android, Epic] Free - Mark of the Deep @ Epic Games",
         "link": "https://www.ozbargain.com.au/node/991246",
         "price": null,
@@ -1101,21 +1111,6 @@
         "tags": [
           "Gaming",
           "Energy Drink"
-        ]
-      },
-      {
-        "title": "[PC, Epic] Free - The Survivalists @ Epic Games",
-        "link": "https://www.ozbargain.com.au/node/991046",
-        "price": null,
-        "date": "2026-12-30",
-        "image": "https://files.ozbargain.com.au/n/46/991046l.jpg?h=1dd9af00",
-        "tags": [
-          "Gaming",
-          "Epic Store Game",
-          "PC Game",
-          "Team17",
-          "The Survivalists",
-          "Video Game"
         ]
       }
     ]
