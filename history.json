@@ -923,6 +923,16 @@
   "Games": {
     "deals": [
       {
+        "title": "(PC, Steam) Just Cause 3 $3.44 @ Steam",
+        "link": "https://www.ozbargain.com.au/node/991226",
+        "price": 3.44,
+        "date": "2026-12-31",
+        "image": "https://files.ozbargain.com.au/n/26/991226l.jpg?h=43d58b1b",
+        "tags": [
+          "Gaming"
+        ]
+      },
+      {
         "title": "[PC, Steam] Thunder Wolves $2.24 @ Steam",
         "link": "https://www.ozbargain.com.au/node/991216",
         "price": 2.24,
@@ -1100,18 +1110,6 @@
         "image": "https://files.ozbargain.com.au/n/36/991036l.jpg?h=9d49b16e",
         "tags": [
           "Gaming"
-        ]
-      },
-      {
-        "title": "[PC, GOG] Tainted Grail: The Fall of Avalon - Excalibur Edition $40.99 (was $99.95) @ GOG",
-        "link": "https://www.ozbargain.com.au/node/991035",
-        "price": 40.99,
-        "date": "2026-12-29",
-        "image": "https://files.ozbargain.com.au/n/35/991035l.jpg?h=b8a7b6d4",
-        "tags": [
-          "Gaming",
-          "PC Game",
-          "Video Game"
         ]
       }
     ]
