@@ -923,6 +923,19 @@
   "Games": {
     "deals": [
       {
+        "title": "[Android, Epic] Free - Mark of the Deep @ Epic Games",
+        "link": "https://www.ozbargain.com.au/node/991246",
+        "price": null,
+        "date": "2027-01-01",
+        "image": "https://files.ozbargain.com.au/n/46/991246l.jpg?h=62d6aed1",
+        "tags": [
+          "Gaming",
+          "Android App",
+          "Android Game",
+          "Epic App Store Game"
+        ]
+      },
+      {
         "title": "[PC, Epic] Free - PAYDAY 3 @ Epic Games",
         "link": "https://www.ozbargain.com.au/node/991245",
         "price": null,
@@ -1103,16 +1116,6 @@
           "Team17",
           "The Survivalists",
           "Video Game"
-        ]
-      },
-      {
-        "title": "Logitech G RS50 System for Xbox/PC $598 + Delivery ($0 C&C/in-Store) @ EB Games",
-        "link": "https://www.ozbargain.com.au/node/991045",
-        "price": 598.0,
-        "date": "2026-12-30",
-        "image": null,
-        "tags": [
-          "Gaming"
         ]
       }
     ]
