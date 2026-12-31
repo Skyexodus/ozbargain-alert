@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2026-12-31 02:38 (UTC)_
+_Last checked: 2026-12-31 02:48 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2026-12-31 02:38 (UTC)_
 
 ### Games
 
+- 2026-12-31 · $5.49 · [[PC, Steam] Stronghold: Warlords $5.49 (-90%) @ Steam](https://www.ozbargain.com.au/node/991200)
 - 2026-12-31 · $931.92 · [Logitech G RS50 McLaren Racing Bundle for PlayStation, Black $931.92 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/991191)
 - 2026-12-31 · $2.49 · [[PC, Steam] Yakuza Kiwami $2.49 @ Steam](https://www.ozbargain.com.au/node/991183)
 - 2026-12-31 · price n/a · [[PC, Epic] Free - Another Crab's Treasure @ Epic Games](https://www.ozbargain.com.au/node/991161)
@@ -87,7 +88,6 @@ _Last checked: 2026-12-31 02:38 (UTC)_
 - 2026-12-30 · price n/a · [[iOS] Free: Cookie Keep Tower Defense Full Game (Was $4.99) @ Apple App Store](https://www.ozbargain.com.au/node/991116)
 - 2026-12-30 · $11.18 · [[PC Steam/Battle.net] Humble Choice December 2026 (9 Games Inc. Doom: The Dark Ages) $11.18 AUD (Was $20.95 AUD) @ Humble Bundle](https://www.ozbargain.com.au/node/991079)
 - 2026-12-30 · price n/a · [Free Energy Drinks Delivered @ Gamersupps](https://www.ozbargain.com.au/node/991072)
-- 2026-12-30 · price n/a · [[PC, Epic] Free - The Survivalists @ Epic Games](https://www.ozbargain.com.au/node/991046)
 
 ### Drinks
 
