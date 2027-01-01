@@ -934,6 +934,18 @@
   "Games": {
     "deals": [
       {
+        "title": "[iOS] Free Lifetime Unlock: Pivots, Color Match Puzzle (Was $22.99) @ Apple App Store",
+        "link": "https://www.ozbargain.com.au/node/991272",
+        "price": null,
+        "date": "2027-01-01",
+        "image": "https://files.ozbargain.com.au/n/72/991272l.jpg?h=54313ed9",
+        "tags": [
+          "Gaming",
+          "iOS App",
+          "Puzzle"
+        ]
+      },
+      {
         "title": "[PC, Steam] Deus Ex: Mankind Divided $4.49 @ Steam",
         "link": "https://www.ozbargain.com.au/node/991249",
         "price": 4.49,
@@ -1111,17 +1123,6 @@
         "image": "https://files.ozbargain.com.au/n/79/991079l.jpg?h=2ed980c9",
         "tags": [
           "Gaming"
-        ]
-      },
-      {
-        "title": "Free Energy Drinks Delivered @ Gamersupps",
-        "link": "https://www.ozbargain.com.au/node/991072",
-        "price": null,
-        "date": "2026-12-30",
-        "image": null,
-        "tags": [
-          "Gaming",
-          "Energy Drink"
         ]
       }
     ]

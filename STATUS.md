@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2027-01-01 00:39 (UTC)_
+_Last checked: 2027-01-01 00:49 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2027-01-01 00:39 (UTC)_
 
 ### Games
 
+- 2027-01-01 · price n/a · [[iOS] Free Lifetime Unlock: Pivots, Color Match Puzzle (Was $22.99) @ Apple App Store](https://www.ozbargain.com.au/node/991272)
 - 2027-01-01 · $4.49 · [[PC, Steam] Deus Ex: Mankind Divided $4.49 @ Steam](https://www.ozbargain.com.au/node/991249)
 - 2027-01-01 · price n/a · [[Android, Epic] Free - Mark of the Deep @ Epic Games](https://www.ozbargain.com.au/node/991246)
 - 2027-01-01 · price n/a · [[PC, Epic] Free - PAYDAY 3 @ Epic Games](https://www.ozbargain.com.au/node/991245)
@@ -87,7 +88,6 @@ _Last checked: 2027-01-01 00:39 (UTC)_
 - 2026-12-31 · $931.92 · [Logitech G RS50 McLaren Racing Bundle for PlayStation, Black $931.92 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/991191)
 - 2026-12-31 · $2.49 · [[PC, Steam] Yakuza Kiwami $2.49 @ Steam](https://www.ozbargain.com.au/node/991183)
 - 2026-12-31 · price n/a · [[PC, Epic] Free - Another Crab's Treasure @ Epic Games](https://www.ozbargain.com.au/node/991161)
-- 2026-12-31 · price n/a · [[PC] Free -  Anna's Quest @ GOG](https://www.ozbargain.com.au/node/991158)
 
 ### Drinks
 
