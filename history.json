@@ -940,6 +940,21 @@
   "Games": {
     "deals": [
       {
+        "title": "[PC, Steam] 70% off - Kingdom Come: Deliverance II $26.98 (Was $89.95) @ Steam",
+        "link": "https://www.ozbargain.com.au/node/991294",
+        "price": 26.98,
+        "date": "2027-01-01",
+        "image": "https://files.ozbargain.com.au/n/94/991294l.jpg?h=a6dcc0c6",
+        "tags": [
+          "Gaming",
+          "Deep Silver",
+          "Kingdom Come: Deliverance II",
+          "PC Game",
+          "Steam Game",
+          "Video Game"
+        ]
+      },
+      {
         "title": "[PC, Steam] Sniper Elite 3 $5.71 @ Steam",
         "link": "https://www.ozbargain.com.au/node/991288",
         "price": 5.71,
@@ -1114,19 +1129,6 @@
           "Gaming",
           "PC Game",
           "Video Game"
-        ]
-      },
-      {
-        "title": "[iOS] Decadio: Guess the Song (Party Game) - Free Lifetime Unlock of All 64 Decks (Was $19.99) @ Apple App Store",
-        "link": "https://www.ozbargain.com.au/node/991150",
-        "price": null,
-        "date": "2026-12-30",
-        "image": "https://files.ozbargain.com.au/n/50/991150l.jpg?h=44eeefa5",
-        "tags": [
-          "Gaming",
-          "iOS App",
-          "iOS Game",
-          "Party Game"
         ]
       }
     ]
