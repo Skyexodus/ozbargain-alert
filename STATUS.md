@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2027-01-01 00:29 (UTC)_
+_Last checked: 2027-01-01 00:39 (UTC)_
 
 ## Specific items
 
@@ -117,6 +117,7 @@ _Last checked: 2027-01-01 00:29 (UTC)_
 
 ### Electricity
 
+- 2027-01-01 · $8.00 · [[VIC, NSW, QLD, SA] $8 Electricity Credit in Feb for $5 @ Powershop](https://www.ozbargain.com.au/node/991271)
 - 2026-12-29 · $175.00 · [Switch & Stay 45 Days for Bonus Prepaid Visa eGift Card: Electricity $175, Gas $100, Internet $100 @ Econnex (Excl NT, Ergon Q)](https://www.ozbargain.com.au/node/990941)
 - 2026-12-27 · $125.00 · [Up to $200 Digital Visa Gift Cards ($125 Electricity, $75 Gas) for Eligible New AGL Customers @ Finder](https://www.ozbargain.com.au/node/990800)
 - 2026-12-22 · $200.00 · [Switch & Stay 45 Days for Bonus Prepaid Visa eGift Card: Electricity $200, Gas $125, Internet $100 @ Econnex (Excl NT, Ergon Q)](https://www.ozbargain.com.au/node/989941)
@@ -126,7 +127,6 @@ _Last checked: 2027-01-01 00:29 (UTC)_
 - 2026-12-07 · $200.00 · [[VIC] $200 Electricity + $200 Gas Bill Credits for New and Moving VIC Customers @ EnergyAustralia](https://www.ozbargain.com.au/node/987833)
 - 2026-11-26 · $120.00 · [[NSW, VIC, QLD, SA] Refer Friend to OVO Energy Plan & Get $120 Bill Credits (Paid over 12 Months) @ OVO Energy](https://www.ozbargain.com.au/node/985760)
 - 2026-11-24 · $250.00 · [Momentum Energy Switch: up to $1,050 eGift Cards ($250 Resi Elec, $200 Resi Gas VIC, $350 SME Elec, $250 SME Gas) @ Econnex](https://www.ozbargain.com.au/node/985207)
-- 2026-11-20 · $1.00 · [Up to 15,000 Bonus Qantas Points with Qantas Red Saver Plan (New Connections) + 2 Points/$1 Paid On Time @ Red Energy](https://www.ozbargain.com.au/node/984423)
 
 ### Wine fridge
 

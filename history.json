@@ -1572,6 +1572,20 @@
   "Electricity": {
     "deals": [
       {
+        "title": "[VIC, NSW, QLD, SA] $8 Electricity Credit in Feb for $5 @ Powershop",
+        "link": "https://www.ozbargain.com.au/node/991271",
+        "price": 8.0,
+        "date": "2027-01-01",
+        "image": null,
+        "tags": [
+          "Home & Garden",
+          "Electricity",
+          "Energy Supply",
+          "Gas Supply",
+          "Store Credit"
+        ]
+      },
+      {
         "title": "Switch & Stay 45 Days for Bonus Prepaid Visa eGift Card: Electricity $175, Gas $100, Internet $100 @ Econnex (Excl NT, Ergon Q)",
         "link": "https://www.ozbargain.com.au/node/990941",
         "price": 175.0,
@@ -1739,13 +1753,6 @@
         "price": 300.0,
         "date": "2026-11-13",
         "image": "https://files.ozbargain.com.au/n/51/982851l.jpg?h=65891f07"
-      },
-      {
-        "title": "[NSW, QLD, VIC] AGL $150 Bill Credits Per Fuel with Smart Saver Plan (90 Days) + $200 Prepaid GC (30 Days) @ Westpac Rewards",
-        "link": "https://www.ozbargain.com.au/node/982084",
-        "price": 150.0,
-        "date": "2026-11-08",
-        "image": "https://files.ozbargain.com.au/n/84/982084l.jpg?h=53e100c4"
       }
     ]
   },
