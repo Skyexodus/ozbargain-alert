@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2027-01-01 02:20 (UTC)_
+_Last checked: 2027-01-01 02:30 (UTC)_
 
 ## Specific items
 
@@ -52,6 +52,7 @@ _Last checked: 2027-01-01 02:20 (UTC)_
 
 ### SSD
 
+- 2027-01-01 · $1,029.00 · [HP 15.6-Inch Core Ultra 5-225u/24GB/512GB SSD Next Gen AI PC Laptop $1029 Delivered @ Hub by Triforce](https://www.ozbargain.com.au/node/991282)
 - 2026-12-31 · $699.00 · [HP OmniDesk Slim Desktop Win 11 Home Intel i7-14700 16GB 256GB SSD $699 Delivered Using 20% off Code HPDEC26 @HP eBay](https://www.ozbargain.com.au/node/991195)
 - 2026-12-28 · $430.50 · [Crucial T705 2TB Gen5 M.2 NVMe SSD $430.50 Delivered @ Amazon Germany via Amazon AU](https://www.ozbargain.com.au/node/990823)
 - 2026-12-27 · $817.99 · [CORSAIR MP700 PRO SE 4TB M.2 PCIe Gen5 x4 NVMe 2.0 SSD $817.99 Delivered @ Amazon UK via AU](https://www.ozbargain.com.au/node/990745)
@@ -61,7 +62,6 @@ _Last checked: 2027-01-01 02:20 (UTC)_
 - 2026-12-26 · $566.10 · [Acer Aspire Go 15 15.6" Laptop: Intel Core 5, 8GB RAM, 512GB SSD $566.10 (via Payless & Code) + Delivery / C&C @ The Good Guys](https://www.ozbargain.com.au/node/990626)
 - 2026-12-25 · $79.00 · [Biwin Black Opal NV3500 512GB PCIe Gen 3 M.2 SSD $79.00 / Samsung OLED G5 27" $419 + Delivery (Free C&C/In-Store) @ Centre Com](https://www.ozbargain.com.au/node/990449)
 - 2026-12-24 · $329.00 · [Lexar NQ7A1 2TB M.2 2280 NVMe PCIe 4.0 SSD $329 Delivered/C&C @ Scorptec](https://www.ozbargain.com.au/node/990317)
-- 2026-12-24 · $500.00 · [$100 off Minimum $500 Spend at Samsung & 4 Bonus Yello Points Per $1 Spend @ CommBank Yello (App Required)](https://www.ozbargain.com.au/node/990316)
 
 ### NBN (home)
 
