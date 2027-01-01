@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2027-01-01 02:51 (UTC)_
+_Last checked: 2027-01-01 03:01 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,7 @@ _Last checked: 2027-01-01 02:51 (UTC)_
 
 ### Games
 
+- 2027-01-01 · $11.60 · [[PC, Steam] Ghostrunner Game Bundle $11.6 @ Steam](https://www.ozbargain.com.au/node/991284)
 - 2027-01-01 · price n/a · [Shift Code for All Borderlands Franchise Games - 5 Golden/Skeleton Keys @ Gearbox Software](https://www.ozbargain.com.au/node/991277)
 - 2027-01-01 · price n/a · [[iOS] Free Lifetime Unlock: Pivots, Color Match Puzzle (Was $22.99) @ Apple App Store](https://www.ozbargain.com.au/node/991272)
 - 2027-01-01 · $4.49 · [[PC, Steam] Deus Ex: Mankind Divided $4.49 @ Steam](https://www.ozbargain.com.au/node/991249)
@@ -87,7 +88,6 @@ _Last checked: 2027-01-01 02:51 (UTC)_
 - 2026-12-31 · $2.24 · [[PC, Steam] Thunder Wolves $2.24 @ Steam](https://www.ozbargain.com.au/node/991216)
 - 2026-12-31 · $5.49 · [[PC, Steam] Stronghold: Warlords $5.49 (-90%) @ Steam](https://www.ozbargain.com.au/node/991200)
 - 2026-12-31 · $931.92 · [Logitech G RS50 McLaren Racing Bundle for PlayStation, Black $931.92 Delivered @ Amazon AU](https://www.ozbargain.com.au/node/991191)
-- 2026-12-31 · $2.49 · [[PC, Steam] Yakuza Kiwami $2.49 @ Steam](https://www.ozbargain.com.au/node/991183)
 
 ### Drinks
 
