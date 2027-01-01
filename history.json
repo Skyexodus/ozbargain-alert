@@ -553,6 +553,18 @@
   "SSD": {
     "deals": [
       {
+        "title": "Gaming PC, Ryzen 5 7500F, RX 9070 XT 16GB, 32GB DDR5, 1TB Gen4 NVMe, B650M Wi-Fi $2,949 + Del (Est. $26–$88) @ NexusPCs",
+        "link": "https://www.ozbargain.com.au/node/991335",
+        "price": 2949.0,
+        "date": "2027-01-02",
+        "image": "https://files.ozbargain.com.au/n/35/991335l.jpg?h=c747436e",
+        "tags": [
+          "Computing",
+          "Computer",
+          "Desktop Computer"
+        ]
+      },
+      {
         "title": "HP 15.6-Inch Core Ultra 5-225u/24GB/512GB SSD Next Gen AI PC Laptop $1029 Delivered @ Hub by Triforce",
         "link": "https://www.ozbargain.com.au/node/991282",
         "price": 1029.0,
@@ -736,13 +748,6 @@
         "price": 2543.0,
         "date": "2026-12-20",
         "image": "https://files.ozbargain.com.au/n/32/989732l.jpg?h=6ed0c04a"
-      },
-      {
-        "title": "HP HyperX OMEN 35L Gaming PC: Intel Ultra 7 270K CPU, 32GB RAM, 1TB SSD, RTX 5070 Ti GPU $3699.20 Delivered @ HP eBay",
-        "link": "https://www.ozbargain.com.au/node/989726",
-        "price": 3699.2,
-        "date": "2026-12-20",
-        "image": "https://files.ozbargain.com.au/n/26/989726l.jpg?h=cfbb133f"
       }
     ]
   },
