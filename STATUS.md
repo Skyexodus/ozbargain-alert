@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2027-01-02 09:27 (UTC)_
+_Last checked: 2027-01-02 09:37 (UTC)_
 
 ## Specific items
 
@@ -65,6 +65,7 @@ _Last checked: 2027-01-02 09:27 (UTC)_
 
 ### NBN (home)
 
+- 2027-01-02 · price n/a · [Save $240 over 12 Months ($20 off) on All Dodo nbn Plans](https://www.ozbargain.com.au/node/991408)
 - 2027-01-01 · $57.99 · [nbn 25/10 @ 38.99 for 6M, 500/50 @ $57.99 for 6M, new customers, eero 7 option (18M minimum) @ ARCTEL](https://www.ozbargain.com.au/node/991254)
 - 2026-12-31 · $57.99 · [nbn 25/10 @ 38.99 for 6M, 500/50 @ $57.99 for 6M, still the best-ongoing prices in market! New customers! Plus eero 7 @ ARCTEL](https://www.ozbargain.com.au/node/991167)
 - 2026-12-30 · $59.00 · [nbn Fttp 500/50 $59/Month for 6 Months Ongoing $95/110 (Non AGL Energy Customer)](https://www.ozbargain.com.au/node/991118)
@@ -74,7 +75,6 @@ _Last checked: 2027-01-02 09:27 (UTC)_
 - 2026-12-20 · $68.90 · [nbn 100/20 or 500/50 $68.90/Month for 12 Months (New Customers, $85.90/Month Ongoing) @ Kogan Internet](https://www.ozbargain.com.au/node/989752)
 - 2026-12-18 · $120.00 · [Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $120 Broadband, $340 Electricity+Gas @ TopCashback AU](https://www.ozbargain.com.au/node/989512)
 - 2026-12-17 · $79.99 · [nbn FTTP/HFC 500/50 $79.99/M for 24-M, 50% off for 2-Months, 750/50 Until 31/1 (Existing Exetel & Superloop Customers) @ Arctel](https://www.ozbargain.com.au/node/989396)
-- 2026-12-15 · $51.99 · [Further Discount on 12 Month NBN Plans in December (e.g. Up to $25.81 off 25/10 $51.99 Plan for 1 Month) @ ARCTEL](https://www.ozbargain.com.au/node/989083)
 
 ### Games
 

@@ -761,6 +761,18 @@
   "NBN (home)": {
     "deals": [
       {
+        "title": "Save $240 over 12 Months ($20 off) on All Dodo nbn Plans",
+        "link": "https://www.ozbargain.com.au/node/991408",
+        "price": null,
+        "date": "2027-01-02",
+        "image": null,
+        "tags": [
+          "Internet",
+          "Broadband",
+          "nbn"
+        ]
+      },
+      {
         "title": "nbn 25/10 @ 38.99 for 6M, 500/50 @ $57.99 for 6M, new customers, eero 7 option (18M minimum) @ ARCTEL",
         "link": "https://www.ozbargain.com.au/node/991254",
         "price": 57.99,
@@ -939,13 +951,6 @@
         "price": 300.0,
         "date": "2026-12-04",
         "image": "https://files.ozbargain.com.au/n/80/987380l.jpg?h=12add15e"
-      },
-      {
-        "title": "AGL Energy Customers: 50% off nbn for 3 Months: 25/10 $35/M, 100/20 or 500/50 $47/M (BYO Modem, New nbn Connections Only) @ AGL",
-        "link": "https://www.ozbargain.com.au/node/985735",
-        "price": 35.0,
-        "date": "2026-11-26",
-        "image": "https://files.ozbargain.com.au/n/35/985735l.jpg?h=b9b5fe39"
       }
     ]
   },
