@@ -952,6 +952,30 @@
   "Games": {
     "deals": [
       {
+        "title": "[PC, Gog, Steam] Stellaris: Anniversary Portraits DLC - Free @ Steam",
+        "link": "https://www.ozbargain.com.au/node/991375",
+        "price": null,
+        "date": "2027-01-02",
+        "image": "https://files.ozbargain.com.au/n/75/991375l.jpg?h=db4f2aa6",
+        "tags": [
+          "Gaming",
+          "PC Game",
+          "Steam Game",
+          "Stellaris DLC",
+          "Video Game"
+        ]
+      },
+      {
+        "title": "[PC, Steam] Battlefield V Definitive Edition $2.99 @ Steam",
+        "link": "https://www.ozbargain.com.au/node/991374",
+        "price": 2.99,
+        "date": "2027-01-02",
+        "image": "https://files.ozbargain.com.au/n/74/991374l.jpg?h=861d003f",
+        "tags": [
+          "Gaming"
+        ]
+      },
+      {
         "title": "[PC, Steam] 70% off - Kingdom Come: Deliverance II $26.98 (Was $89.95) @ Steam",
         "link": "https://www.ozbargain.com.au/node/991294",
         "price": 26.98,
@@ -1114,33 +1138,6 @@
           "Steam Winter Sale",
           "Video Game",
           "Yakuza Kiwami"
-        ]
-      },
-      {
-        "title": "[PC, Epic] Free - Another Crab's Treasure @ Epic Games",
-        "link": "https://www.ozbargain.com.au/node/991161",
-        "price": null,
-        "date": "2026-12-31",
-        "image": "https://files.ozbargain.com.au/n/61/991161l.jpg?h=4573b56d",
-        "tags": [
-          "Gaming",
-          "Aggro Crab Games",
-          "Another Crab's Treasure",
-          "Epic Store Game",
-          "PC Game",
-          "Video Game"
-        ]
-      },
-      {
-        "title": "[PC] Free -  Anna's Quest @ GOG",
-        "link": "https://www.ozbargain.com.au/node/991158",
-        "price": null,
-        "date": "2026-12-31",
-        "image": "https://files.ozbargain.com.au/n/58/991158l.jpg?h=9438f587",
-        "tags": [
-          "Gaming",
-          "PC Game",
-          "Video Game"
         ]
       }
     ]

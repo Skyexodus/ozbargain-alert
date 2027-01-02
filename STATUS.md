@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2027-01-02 03:54 (UTC)_
+_Last checked: 2027-01-02 04:04 (UTC)_
 
 ## Specific items
 
@@ -78,6 +78,8 @@ _Last checked: 2027-01-02 03:54 (UTC)_
 
 ### Games
 
+- 2027-01-02 · price n/a · [[PC, Gog, Steam] Stellaris: Anniversary Portraits DLC - Free @ Steam](https://www.ozbargain.com.au/node/991375)
+- 2027-01-02 · $2.99 · [[PC, Steam] Battlefield V Definitive Edition $2.99 @ Steam](https://www.ozbargain.com.au/node/991374)
 - 2027-01-01 · $26.98 · [[PC, Steam] 70% off - Kingdom Come: Deliverance II $26.98 (Was $89.95) @ Steam](https://www.ozbargain.com.au/node/991294)
 - 2027-01-01 · $5.71 · [[PC, Steam] Sniper Elite 3 $5.71 @ Steam](https://www.ozbargain.com.au/node/991288)
 - 2027-01-01 · $11.60 · [[PC, Steam] Ghostrunner Game Bundle $11.6 @ Steam](https://www.ozbargain.com.au/node/991284)
@@ -86,8 +88,6 @@ _Last checked: 2027-01-02 03:54 (UTC)_
 - 2027-01-01 · $4.49 · [[PC, Steam] Deus Ex: Mankind Divided $4.49 @ Steam](https://www.ozbargain.com.au/node/991249)
 - 2027-01-01 · price n/a · [[Android, Epic] Free - Mark of the Deep @ Epic Games](https://www.ozbargain.com.au/node/991246)
 - 2027-01-01 · price n/a · [[PC, Epic] Free - PAYDAY 3 @ Epic Games](https://www.ozbargain.com.au/node/991245)
-- 2026-12-31 · $3.44 · [(PC, Steam) Just Cause 3 $3.44 @ Steam](https://www.ozbargain.com.au/node/991226)
-- 2026-12-31 · $2.24 · [[PC, Steam] Thunder Wolves $2.24 @ Steam](https://www.ozbargain.com.au/node/991216)
 
 ### Drinks
 
