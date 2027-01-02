@@ -1,6 +1,6 @@
 # OzBargain watchlist
 
-_Last checked: 2027-01-02 03:34 (UTC)_
+_Last checked: 2027-01-02 03:44 (UTC)_
 
 ## Specific items
 
@@ -13,6 +13,7 @@ _Last checked: 2027-01-02 03:34 (UTC)_
 
 ### Whisky
 
+- 2027-01-02 · $110.00 · [Glenfiddich 16 Aston Martin F1 700mL $110 (Was $177) Delivered ($0 C&C) @ Liquorland](https://www.ozbargain.com.au/node/991371)
 - 2026-12-29 · $899.00 · [Glendronach 29 Year Old Single Malt Scotch Whisky $899 (RRP $1225) + Delivery @ Whiskymofo](https://www.ozbargain.com.au/node/990996)
 - 2026-12-28 · $119.99 · [Bladnoch Dragon Series IV Whisky 700mL $119.99 + Delivery ($0 VIC C&C) @ Nicks](https://www.ozbargain.com.au/node/990871)
 - 2026-12-27 · $99.00 · [The Balvenie DoubleWood 12 Year Old Single Malt Scotch Whisky 700ml $99 (C&C/+ Delivery) @ BWS](https://www.ozbargain.com.au/node/990694)
@@ -22,7 +23,6 @@ _Last checked: 2027-01-02 03:34 (UTC)_
 - 2026-12-22 · $279.99 · [Up to 54% off: Apple AirPods Pro 3 $279.99 (RRP $429) & More @ Costco (Membership Required)](https://www.ozbargain.com.au/node/990036)
 - 2026-12-22 · $52.82 · [Johnnie Walker Double Black Whisky 700ml $52.82, 2 for $91.89 Delivered @ Dan Murphy's via Uber Eats](https://www.ozbargain.com.au/node/990000)
 - 2026-12-19 · $99.00 · [Kilchoman Sanaig Islay Single Malt 700mL $99 (Was $152) + Delivery ($0 C&C) @ Liquorland + Up to 8% Cashback](https://www.ozbargain.com.au/node/989571)
-- 2026-12-18 · $99.00 · [Starward Fortis Single Malt Whisky 700 ml $99 (RRP $150.99) Delivered @ Amazon AU Amazon](https://www.ozbargain.com.au/node/989454)
 
 ### NAS
 

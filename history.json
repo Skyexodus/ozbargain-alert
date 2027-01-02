@@ -2,6 +2,20 @@
   "Whisky": {
     "deals": [
       {
+        "title": "Glenfiddich 16 Aston Martin F1 700mL $110 (Was $177) Delivered ($0 C&C) @ Liquorland",
+        "link": "https://www.ozbargain.com.au/node/991371",
+        "price": 110.0,
+        "date": "2027-01-02",
+        "image": "https://files.ozbargain.com.au/n/71/991371l.jpg?h=7a6fc243",
+        "tags": [
+          "Alcohol",
+          "Glenfiddich",
+          "Liquor",
+          "Scotch Whisky",
+          "Whisky"
+        ]
+      },
+      {
         "title": "Glendronach 29 Year Old Single Malt Scotch Whisky $899 (RRP $1225) + Delivery @ Whiskymofo",
         "link": "https://www.ozbargain.com.au/node/990996",
         "price": 899.0,
@@ -164,13 +178,6 @@
         "price": 95.0,
         "date": "2026-12-05",
         "image": "https://files.ozbargain.com.au/n/44/987544l.jpg?h=aaf405bc"
-      },
-      {
-        "title": "Lark Distillery Classic Cask Export Australian Single Malt Whisky 500ml $99 (Was $200)",
-        "link": "https://www.ozbargain.com.au/node/986186",
-        "price": 99.0,
-        "date": "2026-11-28",
-        "image": "https://files.ozbargain.com.au/n/86/986186l.jpg?h=0c2bb09b"
       }
     ]
   },
